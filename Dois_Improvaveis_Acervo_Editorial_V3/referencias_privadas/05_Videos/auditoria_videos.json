@@ -1,0 +1,13 @@
+{
+  "videos": 12,
+  "duracao_total_segundos": 134.128,
+  "com_audio": 8,
+  "sem_audio": 4,
+  "orientacao_vertical": 11,
+  "orientacao_horizontal": 1,
+  "origem": "WhatsApp Chat - Erick.zip",
+  "envio_exportado": "2026-12-11T09:12:32",
+  "vinculos_com_envio_suplementar": 12,
+  "vinculos_confirmados_conversa_casal": 0,
+  "metodologia": "FFprobe, três quadros por vídeo, hashes SHA-256; originais preservados. Apenas linhas de envio relevantes incluídas. Contatos VCF e mensagens alheias excluídos. Não confirma data da gravação, autoria da filmagem, contexto romântico ou direitos do áudio."
+}

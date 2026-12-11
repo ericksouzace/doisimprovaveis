@@ -1,0 +1,67 @@
+{
+  "registros": 46035,
+  "autores": {
+    "Larissa": 20422,
+    "Erick": 25613
+  },
+  "tipos": {
+    "sistema": 2,
+    "midia_ou_omissao": 8420,
+    "texto": 37613
+  },
+  "dias": 39,
+  "sessoes": 351,
+  "fotos": 550,
+  "vinculos_foto_validados": 550,
+  "hashes_arquivo_unicos": 550,
+  "hashes_visuais_distintos": 546,
+  "pranchas": 11,
+  "registros_sinalizados_privacidade": 122,
+  "temas_contagens": {
+    "humor": 3917,
+    "free_fire": 218,
+    "encontro_planos": 256,
+    "cotidiano": 797,
+    "familia": 158,
+    "fe": 522,
+    "coracao": 109,
+    "aniversario": 196,
+    "carinho": 1882,
+    "foto": 411,
+    "gostamo": 37,
+    "amor": 721
+  },
+  "metodo": "Análise estrutural integral, correspondência exata de anexos e janelas de contexto por sessão. Temas por padrões lexicais, não classificação semântica humana; hash visual igual não confirma duplicata. A curadoria de imagem e sentido de cada diálogo ainda exige revisão. Não autoriza publicação.",
+  "triagem_visual_miniaturas": 550,
+  "categorias_visuais_aparentes": {
+    "Free Fire / jogo": 16,
+    "captura de tela / texto": 103,
+    "animal ou desenho de animal": 5,
+    "objeto, detalhe ou ambiente cotidiano": 70,
+    "paisagem / local": 75,
+    "evento, museu ou ambiente cultural": 23,
+    "deslocamento / viagem": 14,
+    "comida / bebida": 61,
+    "documento, estudo ou dado potencialmente privado": 17,
+    "retrato / roupa / selfie": 73,
+    "gesto de coração ou gesto afetivo candidato": 63,
+    "colagem de retratos": 5,
+    "terceiros ou imagem familiar/infância": 14,
+    "bolo / doce / presente candidato": 6,
+    "ilustração / arte do casal ou personagem": 5
+  },
+  "limites": "Classificação por miniaturas, não revisão em tamanho integral. Nenhuma autorização automática de publicação. Classificação semântica do texto não realizada de forma manual em todos os registros.",
+  "videos_complementares_v3": {
+    "videos": 12,
+    "duracao_total_segundos": 134.128,
+    "com_audio": 8,
+    "sem_audio": 4,
+    "orientacao_vertical": 11,
+    "orientacao_horizontal": 1,
+    "origem": "WhatsApp Chat - Erick.zip",
+    "envio_exportado": "2026-12-11T09:12:32",
+    "vinculos_com_envio_suplementar": 12,
+    "vinculos_confirmados_conversa_casal": 0,
+    "metodologia": "FFprobe, três quadros por vídeo, hashes SHA-256; originais preservados. Apenas linhas de envio relevantes incluídas. Contatos VCF e mensagens alheias excluídos. Não confirma data da gravação, autoria da filmagem, contexto romântico ou direitos do áudio."
+  }
+}

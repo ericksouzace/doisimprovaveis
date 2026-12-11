@@ -1,0 +1,7255 @@
+[
+  {
+    "sessao": 1,
+    "data": "2026-11-01",
+    "inicio": "00:45:44",
+    "primeiro_id": 1,
+    "temas": {
+      "humor": 150,
+      "free_fire": 19,
+      "encontro_planos": 6,
+      "cotidiano": 29,
+      "familia": 2,
+      "fe": 5,
+      "coracao": 5,
+      "aniversario": 2,
+      "carinho": 11,
+      "foto": 2
+    },
+    "autores": {
+      "Larissa": 616,
+      "Erick": 667
+    },
+    "fotos": [
+      "00000546-PHOTO-2026-11-01-02-11-14.jpg",
+      "00000558-PHOTO-2026-11-01-02-14-17.jpg",
+      "00000916-PHOTO-2026-11-01-03-10-43.jpg",
+      "00000947-PHOTO-2026-11-01-03-15-42.jpg",
+      "00001038-PHOTO-2026-11-01-03-29-35.jpg",
+      "00001190-PHOTO-2026-11-01-03-52-45.jpg"
+    ],
+    "fim": "04:07:02",
+    "ultimo_id": 1283
+  },
+  {
+    "sessao": 2,
+    "data": "2026-11-01",
+    "inicio": "09:25:18",
+    "primeiro_id": 1284,
+    "temas": {
+      "cotidiano": 1
+    },
+    "autores": {
+      "Larissa": 3
+    },
+    "fotos": [],
+    "fim": "09:25:24",
+    "ultimo_id": 1286
+  },
+  {
+    "sessao": 3,
+    "data": "2026-11-01",
+    "inicio": "10:06:41",
+    "primeiro_id": 1287,
+    "temas": {
+      "humor": 1,
+      "cotidiano": 2
+    },
+    "autores": {
+      "Erick": 4
+    },
+    "fotos": [],
+    "fim": "10:07:04",
+    "ultimo_id": 1290
+  },
+  {
+    "sessao": 4,
+    "data": "2026-11-01",
+    "inicio": "11:13:56",
+    "primeiro_id": 1291,
+    "temas": {
+      "cotidiano": 13,
+      "humor": 48,
+      "encontro_planos": 7,
+      "foto": 3,
+      "fe": 5,
+      "familia": 2,
+      "free_fire": 1,
+      "coracao": 1,
+      "carinho": 1
+    },
+    "autores": {
+      "Larissa": 221,
+      "Erick": 234
+    },
+    "fotos": [
+      "00001351-PHOTO-2026-11-01-12-17-47.jpg",
+      "00001627-PHOTO-2026-11-01-13-28-57.jpg",
+      "00001628-PHOTO-2026-11-01-13-28-58.jpg"
+    ],
+    "fim": "13:58:16",
+    "ultimo_id": 1745
+  },
+  {
+    "sessao": 5,
+    "data": "2026-11-01",
+    "inicio": "16:25:48",
+    "primeiro_id": 1746,
+    "temas": {
+      "humor": 15,
+      "cotidiano": 5,
+      "free_fire": 1,
+      "fe": 1,
+      "familia": 1
+    },
+    "autores": {
+      "Erick": 46,
+      "Larissa": 49
+    },
+    "fotos": [
+      "00001774-PHOTO-2026-11-01-16-46-14.jpg",
+      "00001802-PHOTO-2026-11-01-17-20-55.jpg"
+    ],
+    "fim": "17:29:23",
+    "ultimo_id": 1840
+  },
+  {
+    "sessao": 6,
+    "data": "2026-11-01",
+    "inicio": "18:00:33",
+    "primeiro_id": 1841,
+    "temas": {
+      "humor": 3
+    },
+    "autores": {
+      "Erick": 5,
+      "Larissa": 4
+    },
+    "fotos": [
+      "00001843-PHOTO-2026-11-01-18-01-00.jpg"
+    ],
+    "fim": "18:38:08",
+    "ultimo_id": 1849
+  },
+  {
+    "sessao": 7,
+    "data": "2026-11-01",
+    "inicio": "20:41:26",
+    "primeiro_id": 1850,
+    "temas": {
+      "foto": 1
+    },
+    "autores": {
+      "Larissa": 4
+    },
+    "fotos": [],
+    "fim": "20:41:58",
+    "ultimo_id": 1853
+  },
+  {
+    "sessao": 8,
+    "data": "2026-11-01",
+    "inicio": "21:20:41",
+    "primeiro_id": 1854,
+    "temas": {
+      "humor": 1,
+      "fe": 1,
+      "cotidiano": 1
+    },
+    "autores": {
+      "Erick": 5,
+      "Larissa": 10
+    },
+    "fotos": [],
+    "fim": "22:14:30",
+    "ultimo_id": 1868
+  },
+  {
+    "sessao": 9,
+    "data": "2026-11-01",
+    "inicio": "22:55:15",
+    "primeiro_id": 1869,
+    "temas": {
+      "humor": 25,
+      "free_fire": 2,
+      "encontro_planos": 1,
+      "foto": 2,
+      "fe": 4,
+      "carinho": 1,
+      "cotidiano": 3
+    },
+    "autores": {
+      "Erick": 124,
+      "Larissa": 107
+    },
+    "fotos": [],
+    "fim": "23:59:55",
+    "ultimo_id": 2099
+  },
+  {
+    "sessao": 10,
+    "data": "2026-11-02",
+    "inicio": "00:00:22",
+    "primeiro_id": 2100,
+    "temas": {
+      "aniversario": 4,
+      "humor": 31,
+      "encontro_planos": 7,
+      "familia": 2,
+      "cotidiano": 5,
+      "fe": 1,
+      "foto": 1
+    },
+    "autores": {
+      "Larissa": 127,
+      "Erick": 135
+    },
+    "fotos": [
+      "00002299-PHOTO-2026-11-02-00-46-47.jpg",
+      "00002344-PHOTO-2026-11-02-00-52-42.jpg"
+    ],
+    "fim": "00:55:12",
+    "ultimo_id": 2361
+  },
+  {
+    "sessao": 11,
+    "data": "2026-11-02",
+    "inicio": "05:59:10",
+    "primeiro_id": 2362,
+    "temas": {
+      "cotidiano": 1
+    },
+    "autores": {
+      "Erick": 1
+    },
+    "fotos": [],
+    "fim": "05:59:10",
+    "ultimo_id": 2362
+  },
+  {
+    "sessao": 12,
+    "data": "2026-11-02",
+    "inicio": "07:01:35",
+    "primeiro_id": 2363,
+    "temas": {
+      "cotidiano": 3,
+      "humor": 35,
+      "fe": 3,
+      "foto": 5,
+      "familia": 2,
+      "encontro_planos": 1
+    },
+    "autores": {
+      "Larissa": 184,
+      "Erick": 233
+    },
+    "fotos": [
+      "00002385-PHOTO-2026-11-02-07-31-01.jpg",
+      "00002467-PHOTO-2026-11-02-08-29-45.jpg",
+      "00002468-PHOTO-2026-11-02-08-41-35.jpg",
+      "00002543-PHOTO-2026-11-02-09-44-33.jpg",
+      "00002714-PHOTO-2026-11-02-11-22-35.jpg",
+      "00002736-PHOTO-2026-11-02-12-18-40.jpg",
+      "00002737-PHOTO-2026-11-02-12-19-39.jpg",
+      "00002738-PHOTO-2026-11-02-12-20-54.jpg"
+    ],
+    "fim": "13:26:22",
+    "ultimo_id": 2779
+  },
+  {
+    "sessao": 13,
+    "data": "2026-11-02",
+    "inicio": "13:59:00",
+    "primeiro_id": 2780,
+    "temas": {},
+    "autores": {
+      "Erick": 4
+    },
+    "fotos": [
+      "00002781-PHOTO-2026-11-02-13-59-00.jpg",
+      "00002782-PHOTO-2026-11-02-13-59-01.jpg"
+    ],
+    "fim": "13:59:11",
+    "ultimo_id": 2783
+  },
+  {
+    "sessao": 14,
+    "data": "2026-11-02",
+    "inicio": "17:16:08",
+    "primeiro_id": 2784,
+    "temas": {},
+    "autores": {
+      "Larissa": 5
+    },
+    "fotos": [],
+    "fim": "17:16:50",
+    "ultimo_id": 2788
+  },
+  {
+    "sessao": 15,
+    "data": "2026-11-02",
+    "inicio": "18:16:43",
+    "primeiro_id": 2789,
+    "temas": {
+      "humor": 4,
+      "cotidiano": 1
+    },
+    "autores": {
+      "Erick": 11,
+      "Larissa": 10
+    },
+    "fotos": [],
+    "fim": "19:10:11",
+    "ultimo_id": 2809
+  },
+  {
+    "sessao": 16,
+    "data": "2026-11-02",
+    "inicio": "19:51:35",
+    "primeiro_id": 2810,
+    "temas": {
+      "humor": 46,
+      "fe": 2,
+      "cotidiano": 4,
+      "free_fire": 1,
+      "encontro_planos": 4,
+      "foto": 1,
+      "carinho": 1
+    },
+    "autores": {
+      "Larissa": 151,
+      "Erick": 135
+    },
+    "fotos": [
+      "00002820-PHOTO-2026-11-02-20-12-00.jpg",
+      "00002892-PHOTO-2026-11-02-21-30-37.jpg",
+      "00002940-PHOTO-2026-11-02-22-02-40.jpg",
+      "00003075-PHOTO-2026-11-02-23-08-51.jpg"
+    ],
+    "fim": "23:18:05",
+    "ultimo_id": 3095
+  },
+  {
+    "sessao": 17,
+    "data": "2026-11-03",
+    "inicio": "03:30:24",
+    "primeiro_id": 3096,
+    "temas": {
+      "humor": 1,
+      "cotidiano": 1
+    },
+    "autores": {
+      "Erick": 5
+    },
+    "fotos": [],
+    "fim": "03:31:26",
+    "ultimo_id": 3100
+  },
+  {
+    "sessao": 18,
+    "data": "2026-11-03",
+    "inicio": "09:04:06",
+    "primeiro_id": 3101,
+    "temas": {
+      "cotidiano": 1
+    },
+    "autores": {
+      "Erick": 1
+    },
+    "fotos": [],
+    "fim": "09:04:06",
+    "ultimo_id": 3101
+  },
+  {
+    "sessao": 19,
+    "data": "2026-11-03",
+    "inicio": "10:36:25",
+    "primeiro_id": 3102,
+    "temas": {
+      "humor": 2
+    },
+    "autores": {
+      "Larissa": 8,
+      "Erick": 1
+    },
+    "fotos": [],
+    "fim": "10:51:41",
+    "ultimo_id": 3110
+  },
+  {
+    "sessao": 20,
+    "data": "2026-11-03",
+    "inicio": "11:49:36",
+    "primeiro_id": 3111,
+    "temas": {
+      "humor": 16,
+      "cotidiano": 7,
+      "familia": 1,
+      "carinho": 2,
+      "encontro_planos": 2
+    },
+    "autores": {
+      "Erick": 35,
+      "Larissa": 47
+    },
+    "fotos": [
+      "00003182-PHOTO-2026-11-03-14-56-18.jpg",
+      "00003186-PHOTO-2026-11-03-14-57-52.jpg",
+      "00003189-PHOTO-2026-11-03-15-14-46.jpg"
+    ],
+    "fim": "15:30:00",
+    "ultimo_id": 3192
+  },
+  {
+    "sessao": 21,
+    "data": "2026-11-03",
+    "inicio": "17:49:14",
+    "primeiro_id": 3193,
+    "temas": {
+      "humor": 1
+    },
+    "autores": {
+      "Erick": 3
+    },
+    "fotos": [
+      "00003197-PHOTO-2026-11-03-17-49-30.jpg"
+    ],
+    "fim": "17:49:30",
+    "ultimo_id": 3195
+  },
+  {
+    "sessao": 22,
+    "data": "2026-11-03",
+    "inicio": "18:29:33",
+    "primeiro_id": 3196,
+    "temas": {},
+    "autores": {
+      "Larissa": 4
+    },
+    "fotos": [],
+    "fim": "18:30:10",
+    "ultimo_id": 3199
+  },
+  {
+    "sessao": 23,
+    "data": "2026-11-03",
+    "inicio": "19:45:31",
+    "primeiro_id": 3200,
+    "temas": {
+      "humor": 2
+    },
+    "autores": {
+      "Erick": 7
+    },
+    "fotos": [],
+    "fim": "19:46:18",
+    "ultimo_id": 3206
+  },
+  {
+    "sessao": 24,
+    "data": "2026-11-03",
+    "inicio": "20:27:03",
+    "primeiro_id": 3207,
+    "temas": {
+      "humor": 6,
+      "fe": 1,
+      "foto": 2,
+      "cotidiano": 2
+    },
+    "autores": {
+      "Larissa": 22,
+      "Erick": 17
+    },
+    "fotos": [
+      "00003226-PHOTO-2026-11-03-20-31-18.jpg",
+      "00003227-PHOTO-2026-11-03-20-31-20.jpg",
+      "00003237-PHOTO-2026-11-03-20-34-26.jpg",
+      "00003238-PHOTO-2026-11-03-20-34-42.jpg"
+    ],
+    "fim": "20:39:01",
+    "ultimo_id": 3245
+  },
+  {
+    "sessao": 25,
+    "data": "2026-11-03",
+    "inicio": "21:14:06",
+    "primeiro_id": 3246,
+    "temas": {
+      "humor": 22,
+      "aniversario": 1,
+      "free_fire": 2,
+      "cotidiano": 3,
+      "foto": 1,
+      "fe": 1
+    },
+    "autores": {
+      "Larissa": 92,
+      "Erick": 82
+    },
+    "fotos": [
+      "00003253-PHOTO-2026-11-03-21-16-13.jpg",
+      "00003278-PHOTO-2026-11-03-22-26-33.jpg"
+    ],
+    "fim": "23:55:24",
+    "ultimo_id": 3419
+  },
+  {
+    "sessao": 26,
+    "data": "2026-11-04",
+    "inicio": "00:37:29",
+    "primeiro_id": 3420,
+    "temas": {
+      "humor": 7,
+      "cotidiano": 4,
+      "fe": 2
+    },
+    "autores": {
+      "Erick": 22,
+      "Larissa": 19
+    },
+    "fotos": [],
+    "fim": "00:59:28",
+    "ultimo_id": 3460
+  },
+  {
+    "sessao": 27,
+    "data": "2026-11-04",
+    "inicio": "05:27:48",
+    "primeiro_id": 3461,
+    "temas": {},
+    "autores": {
+      "Erick": 1
+    },
+    "fotos": [],
+    "fim": "05:27:48",
+    "ultimo_id": 3461
+  },
+  {
+    "sessao": 28,
+    "data": "2026-11-04",
+    "inicio": "08:00:59",
+    "primeiro_id": 3462,
+    "temas": {},
+    "autores": {
+      "Larissa": 3
+    },
+    "fotos": [],
+    "fim": "08:02:00",
+    "ultimo_id": 3464
+  },
+  {
+    "sessao": 29,
+    "data": "2026-11-04",
+    "inicio": "11:25:34",
+    "primeiro_id": 3465,
+    "temas": {
+      "cotidiano": 2,
+      "humor": 8
+    },
+    "autores": {
+      "Erick": 26,
+      "Larissa": 26
+    },
+    "fotos": [],
+    "fim": "11:58:12",
+    "ultimo_id": 3516
+  },
+  {
+    "sessao": 30,
+    "data": "2026-11-04",
+    "inicio": "12:48:50",
+    "primeiro_id": 3517,
+    "temas": {
+      "humor": 2
+    },
+    "autores": {
+      "Erick": 3,
+      "Larissa": 6
+    },
+    "fotos": [
+      "00003527-PHOTO-2026-11-04-12-53-23.jpg"
+    ],
+    "fim": "12:53:23",
+    "ultimo_id": 3525
+  },
+  {
+    "sessao": 31,
+    "data": "2026-11-04",
+    "inicio": "13:31:43",
+    "primeiro_id": 3526,
+    "temas": {},
+    "autores": {
+      "Erick": 9,
+      "Larissa": 6
+    },
+    "fotos": [],
+    "fim": "13:59:20",
+    "ultimo_id": 3540
+  },
+  {
+    "sessao": 32,
+    "data": "2026-11-04",
+    "inicio": "16:54:02",
+    "primeiro_id": 3541,
+    "temas": {
+      "carinho": 1,
+      "humor": 16,
+      "fe": 5,
+      "aniversario": 1,
+      "coracao": 1,
+      "encontro_planos": 1,
+      "cotidiano": 6
+    },
+    "autores": {
+      "Larissa": 55,
+      "Erick": 58
+    },
+    "fotos": [
+      "00003631-PHOTO-2026-11-04-18-33-51.jpg"
+    ],
+    "fim": "18:57:43",
+    "ultimo_id": 3653
+  },
+  {
+    "sessao": 33,
+    "data": "2026-11-04",
+    "inicio": "20:05:08",
+    "primeiro_id": 3654,
+    "temas": {
+      "humor": 24,
+      "foto": 2,
+      "cotidiano": 2,
+      "aniversario": 1,
+      "familia": 2,
+      "free_fire": 3,
+      "carinho": 1,
+      "fe": 1
+    },
+    "autores": {
+      "Erick": 67,
+      "Larissa": 77
+    },
+    "fotos": [
+      "00003657-PHOTO-2026-11-04-20-05-14.jpg",
+      "00003787-PHOTO-2026-11-04-22-50-32.jpg",
+      "00003788-PHOTO-2026-11-04-22-50-33.jpg"
+    ],
+    "fim": "23:00:50",
+    "ultimo_id": 3797
+  },
+  {
+    "sessao": 34,
+    "data": "2026-11-05",
+    "inicio": "00:09:56",
+    "primeiro_id": 3798,
+    "temas": {
+      "humor": 6,
+      "cotidiano": 4,
+      "fe": 1
+    },
+    "autores": {
+      "Erick": 24,
+      "Larissa": 17
+    },
+    "fotos": [],
+    "fim": "00:35:34",
+    "ultimo_id": 3838
+  },
+  {
+    "sessao": 35,
+    "data": "2026-11-05",
+    "inicio": "02:16:09",
+    "primeiro_id": 3839,
+    "temas": {},
+    "autores": {
+      "Larissa": 3
+    },
+    "fotos": [],
+    "fim": "02:16:26",
+    "ultimo_id": 3841
+  },
+  {
+    "sessao": 36,
+    "data": "2026-11-05",
+    "inicio": "06:26:37",
+    "primeiro_id": 3842,
+    "temas": {
+      "cotidiano": 1
+    },
+    "autores": {
+      "Erick": 2
+    },
+    "fotos": [],
+    "fim": "06:26:41",
+    "ultimo_id": 3843
+  },
+  {
+    "sessao": 37,
+    "data": "2026-11-05",
+    "inicio": "09:20:43",
+    "primeiro_id": 3844,
+    "temas": {},
+    "autores": {
+      "Larissa": 2
+    },
+    "fotos": [],
+    "fim": "09:21:40",
+    "ultimo_id": 3845
+  },
+  {
+    "sessao": 38,
+    "data": "2026-11-05",
+    "inicio": "11:03:01",
+    "primeiro_id": 3846,
+    "temas": {
+      "cotidiano": 11,
+      "humor": 20,
+      "carinho": 1,
+      "familia": 1,
+      "encontro_planos": 1,
+      "free_fire": 2,
+      "foto": 3
+    },
+    "autores": {
+      "Erick": 70,
+      "Larissa": 94
+    },
+    "fotos": [
+      "00004006-PHOTO-2026-11-05-13-09-13.jpg"
+    ],
+    "fim": "13:19:27",
+    "ultimo_id": 4009
+  },
+  {
+    "sessao": 39,
+    "data": "2026-11-05",
+    "inicio": "13:53:50",
+    "primeiro_id": 4010,
+    "temas": {},
+    "autores": {
+      "Larissa": 3
+    },
+    "fotos": [],
+    "fim": "13:54:07",
+    "ultimo_id": 4012
+  },
+  {
+    "sessao": 40,
+    "data": "2026-11-05",
+    "inicio": "14:25:26",
+    "primeiro_id": 4013,
+    "temas": {
+      "humor": 2
+    },
+    "autores": {
+      "Erick": 6,
+      "Larissa": 3
+    },
+    "fotos": [
+      "00004023-PHOTO-2026-11-05-14-30-55.jpg"
+    ],
+    "fim": "14:30:55",
+    "ultimo_id": 4021
+  },
+  {
+    "sessao": 41,
+    "data": "2026-11-05",
+    "inicio": "15:07:03",
+    "primeiro_id": 4022,
+    "temas": {
+      "fe": 2,
+      "humor": 7,
+      "free_fire": 3,
+      "cotidiano": 1
+    },
+    "autores": {
+      "Larissa": 20,
+      "Erick": 24
+    },
+    "fotos": [],
+    "fim": "16:36:24",
+    "ultimo_id": 4065
+  },
+  {
+    "sessao": 42,
+    "data": "2026-11-05",
+    "inicio": "17:17:28",
+    "primeiro_id": 4066,
+    "temas": {
+      "free_fire": 2,
+      "humor": 6,
+      "cotidiano": 2
+    },
+    "autores": {
+      "Erick": 21,
+      "Larissa": 11
+    },
+    "fotos": [],
+    "fim": "17:27:43",
+    "ultimo_id": 4097
+  },
+  {
+    "sessao": 43,
+    "data": "2026-11-05",
+    "inicio": "17:59:01",
+    "primeiro_id": 4098,
+    "temas": {
+      "humor": 9,
+      "cotidiano": 1,
+      "free_fire": 1,
+      "encontro_planos": 1
+    },
+    "autores": {
+      "Erick": 47,
+      "Larissa": 42
+    },
+    "fotos": [
+      "00004101-PHOTO-2026-11-05-17-59-08.jpg",
+      "00004159-PHOTO-2026-11-05-18-38-20.jpg"
+    ],
+    "fim": "18:42:26",
+    "ultimo_id": 4186
+  },
+  {
+    "sessao": 44,
+    "data": "2026-11-05",
+    "inicio": "19:21:08",
+    "primeiro_id": 4187,
+    "temas": {
+      "cotidiano": 7,
+      "humor": 27,
+      "fe": 6,
+      "foto": 1,
+      "encontro_planos": 1
+    },
+    "autores": {
+      "Erick": 62,
+      "Larissa": 96
+    },
+    "fotos": [],
+    "fim": "20:02:21",
+    "ultimo_id": 4344
+  },
+  {
+    "sessao": 45,
+    "data": "2026-11-05",
+    "inicio": "21:18:22",
+    "primeiro_id": 4345,
+    "temas": {
+      "encontro_planos": 1,
+      "humor": 2
+    },
+    "autores": {
+      "Larissa": 6,
+      "Erick": 5
+    },
+    "fotos": [],
+    "fim": "21:33:35",
+    "ultimo_id": 4355
+  },
+  {
+    "sessao": 46,
+    "data": "2026-11-05",
+    "inicio": "22:20:16",
+    "primeiro_id": 4356,
+    "temas": {
+      "humor": 7,
+      "encontro_planos": 1
+    },
+    "autores": {
+      "Erick": 18,
+      "Larissa": 20
+    },
+    "fotos": [
+      "00004365-PHOTO-2026-11-05-22-46-36.jpg"
+    ],
+    "fim": "23:10:04",
+    "ultimo_id": 4393
+  },
+  {
+    "sessao": 47,
+    "data": "2026-11-05",
+    "inicio": "23:57:42",
+    "primeiro_id": 4394,
+    "temas": {
+      "cotidiano": 1
+    },
+    "autores": {
+      "Larissa": 2
+    },
+    "fotos": [],
+    "fim": "23:57:45",
+    "ultimo_id": 4395
+  },
+  {
+    "sessao": 48,
+    "data": "2026-11-06",
+    "inicio": "00:07:25",
+    "primeiro_id": 4396,
+    "temas": {
+      "fe": 6,
+      "humor": 16,
+      "carinho": 3,
+      "encontro_planos": 4,
+      "cotidiano": 6,
+      "foto": 2,
+      "free_fire": 1,
+      "aniversario": 2,
+      "familia": 1
+    },
+    "autores": {
+      "Erick": 84,
+      "Larissa": 64
+    },
+    "fotos": [],
+    "fim": "01:02:10",
+    "ultimo_id": 4543
+  },
+  {
+    "sessao": 49,
+    "data": "2026-11-06",
+    "inicio": "02:21:32",
+    "primeiro_id": 4544,
+    "temas": {
+      "humor": 2,
+      "cotidiano": 2,
+      "carinho": 1
+    },
+    "autores": {
+      "Erick": 18
+    },
+    "fotos": [],
+    "fim": "02:24:53",
+    "ultimo_id": 4561
+  },
+  {
+    "sessao": 50,
+    "data": "2026-11-06",
+    "inicio": "04:56:16",
+    "primeiro_id": 4562,
+    "temas": {},
+    "autores": {
+      "Erick": 1
+    },
+    "fotos": [],
+    "fim": "04:56:16",
+    "ultimo_id": 4562
+  },
+  {
+    "sessao": 51,
+    "data": "2026-11-06",
+    "inicio": "10:12:52",
+    "primeiro_id": 4563,
+    "temas": {
+      "coracao": 1,
+      "humor": 15,
+      "cotidiano": 5
+    },
+    "autores": {
+      "Larissa": 49,
+      "Erick": 42
+    },
+    "fotos": [],
+    "fim": "11:51:16",
+    "ultimo_id": 4653
+  },
+  {
+    "sessao": 52,
+    "data": "2026-11-06",
+    "inicio": "12:45:05",
+    "primeiro_id": 4654,
+    "temas": {
+      "humor": 35,
+      "fe": 4,
+      "cotidiano": 3,
+      "encontro_planos": 2,
+      "familia": 1,
+      "carinho": 2
+    },
+    "autores": {
+      "Larissa": 105,
+      "Erick": 111
+    },
+    "fotos": [
+      "00004659-PHOTO-2026-11-06-12-47-00.jpg",
+      "00004666-PHOTO-2026-11-06-13-01-38.jpg",
+      "00004759-PHOTO-2026-11-06-13-11-32.jpg",
+      "00004813-PHOTO-2026-11-06-14-05-02.jpg"
+    ],
+    "fim": "14:09:53",
+    "ultimo_id": 4869
+  },
+  {
+    "sessao": 53,
+    "data": "2026-11-06",
+    "inicio": "16:58:32",
+    "primeiro_id": 4870,
+    "temas": {
+      "humor": 10,
+      "carinho": 1,
+      "cotidiano": 5,
+      "coracao": 2,
+      "fe": 2,
+      "free_fire": 1
+    },
+    "autores": {
+      "Erick": 73,
+      "Larissa": 69
+    },
+    "fotos": [],
+    "fim": "17:20:23",
+    "ultimo_id": 5011
+  },
+  {
+    "sessao": 54,
+    "data": "2026-11-06",
+    "inicio": "18:31:48",
+    "primeiro_id": 5012,
+    "temas": {
+      "humor": 2
+    },
+    "autores": {
+      "Erick": 4,
+      "Larissa": 6
+    },
+    "fotos": [],
+    "fim": "18:32:58",
+    "ultimo_id": 5021
+  },
+  {
+    "sessao": 55,
+    "data": "2026-11-06",
+    "inicio": "20:15:26",
+    "primeiro_id": 5022,
+    "temas": {
+      "humor": 2,
+      "free_fire": 1,
+      "cotidiano": 1
+    },
+    "autores": {
+      "Erick": 8,
+      "Larissa": 6
+    },
+    "fotos": [],
+    "fim": "20:51:38",
+    "ultimo_id": 5035
+  },
+  {
+    "sessao": 56,
+    "data": "2026-11-06",
+    "inicio": "21:29:46",
+    "primeiro_id": 5036,
+    "temas": {
+      "humor": 50,
+      "fe": 5,
+      "cotidiano": 11,
+      "encontro_planos": 3,
+      "coracao": 2,
+      "familia": 4
+    },
+    "autores": {
+      "Erick": 291,
+      "Larissa": 253
+    },
+    "fotos": [
+      "00005055-PHOTO-2026-11-06-21-38-41.jpg",
+      "00005059-PHOTO-2026-11-06-21-42-35.jpg",
+      "00005219-PHOTO-2026-11-06-22-14-01.jpg"
+    ],
+    "fim": "23:42:33",
+    "ultimo_id": 5579
+  },
+  {
+    "sessao": 57,
+    "data": "2026-11-07",
+    "inicio": "00:20:32",
+    "primeiro_id": 5580,
+    "temas": {
+      "carinho": 5,
+      "fe": 9,
+      "humor": 90,
+      "cotidiano": 20,
+      "encontro_planos": 5,
+      "coracao": 1,
+      "free_fire": 3,
+      "foto": 1,
+      "familia": 2
+    },
+    "autores": {
+      "Larissa": 313,
+      "Erick": 342
+    },
+    "fotos": [
+      "00005679-PHOTO-2026-11-07-00-51-21.jpg",
+      "00005681-PHOTO-2026-11-07-00-51-43.jpg",
+      "00005730-PHOTO-2026-11-07-00-57-21.jpg"
+    ],
+    "fim": "02:14:30",
+    "ultimo_id": 6234
+  },
+  {
+    "sessao": 58,
+    "data": "2026-11-07",
+    "inicio": "06:06:20",
+    "primeiro_id": 6235,
+    "temas": {},
+    "autores": {
+      "Erick": 1
+    },
+    "fotos": [],
+    "fim": "06:06:20",
+    "ultimo_id": 6235
+  },
+  {
+    "sessao": 59,
+    "data": "2026-11-07",
+    "inicio": "07:51:09",
+    "primeiro_id": 6236,
+    "temas": {},
+    "autores": {
+      "Erick": 1
+    },
+    "fotos": [],
+    "fim": "07:51:09",
+    "ultimo_id": 6236
+  },
+  {
+    "sessao": 60,
+    "data": "2026-11-07",
+    "inicio": "08:40:26",
+    "primeiro_id": 6237,
+    "temas": {
+      "cotidiano": 8,
+      "humor": 13,
+      "fe": 1,
+      "encontro_planos": 2
+    },
+    "autores": {
+      "Larissa": 40,
+      "Erick": 27
+    },
+    "fotos": [
+      "00006257-PHOTO-2026-11-07-08-57-20.jpg",
+      "00006278-PHOTO-2026-11-07-10-03-14.jpg"
+    ],
+    "fim": "10:39:51",
+    "ultimo_id": 6303
+  },
+  {
+    "sessao": 61,
+    "data": "2026-11-07",
+    "inicio": "11:29:17",
+    "primeiro_id": 6304,
+    "temas": {
+      "humor": 1
+    },
+    "autores": {
+      "Larissa": 15
+    },
+    "fotos": [
+      "00006306-PHOTO-2026-11-07-11-29-17.jpg",
+      "00006313-PHOTO-2026-11-07-11-32-51.jpg"
+    ],
+    "fim": "11:57:37",
+    "ultimo_id": 6318
+  },
+  {
+    "sessao": 62,
+    "data": "2026-11-07",
+    "inicio": "12:28:44",
+    "primeiro_id": 6319,
+    "temas": {
+      "cotidiano": 2,
+      "humor": 7
+    },
+    "autores": {
+      "Erick": 38,
+      "Larissa": 36
+    },
+    "fotos": [
+      "00006322-PHOTO-2026-11-07-12-28-50.jpg"
+    ],
+    "fim": "13:27:22",
+    "ultimo_id": 6392
+  },
+  {
+    "sessao": 63,
+    "data": "2026-11-07",
+    "inicio": "14:05:33",
+    "primeiro_id": 6393,
+    "temas": {},
+    "autores": {
+      "Erick": 1
+    },
+    "fotos": [],
+    "fim": "14:05:33",
+    "ultimo_id": 6393
+  },
+  {
+    "sessao": 64,
+    "data": "2026-11-07",
+    "inicio": "14:41:59",
+    "primeiro_id": 6394,
+    "temas": {
+      "humor": 27,
+      "cotidiano": 2,
+      "familia": 2,
+      "foto": 1,
+      "fe": 3,
+      "free_fire": 1
+    },
+    "autores": {
+      "Larissa": 117,
+      "Erick": 109
+    },
+    "fotos": [
+      "00006396-PHOTO-2026-11-07-14-41-59.jpg",
+      "00006465-PHOTO-2026-11-07-16-02-08.jpg",
+      "00006466-PHOTO-2026-11-07-16-02-09.jpg",
+      "00006467-PHOTO-2026-11-07-16-02-09.jpg",
+      "00006468-PHOTO-2026-11-07-16-02-09.jpg",
+      "00006469-PHOTO-2026-11-07-16-02-09.jpg",
+      "00006470-PHOTO-2026-11-07-16-02-10.jpg",
+      "00006471-PHOTO-2026-11-07-16-02-10.jpg",
+      "00006472-PHOTO-2026-11-07-16-02-10.jpg",
+      "00006473-PHOTO-2026-11-07-16-02-10.jpg",
+      "00006474-PHOTO-2026-11-07-16-02-10.jpg",
+      "00006475-PHOTO-2026-11-07-16-02-11.jpg",
+      "00006476-PHOTO-2026-11-07-16-02-11.jpg",
+      "00006478-PHOTO-2026-11-07-16-02-30.jpg"
+    ],
+    "fim": "17:01:44",
+    "ultimo_id": 6619
+  },
+  {
+    "sessao": 65,
+    "data": "2026-11-07",
+    "inicio": "17:34:42",
+    "primeiro_id": 6620,
+    "temas": {
+      "cotidiano": 1
+    },
+    "autores": {
+      "Erick": 2
+    },
+    "fotos": [
+      "00006623-PHOTO-2026-11-07-17-35-01.jpg"
+    ],
+    "fim": "17:35:01",
+    "ultimo_id": 6621
+  },
+  {
+    "sessao": 66,
+    "data": "2026-11-07",
+    "inicio": "18:40:00",
+    "primeiro_id": 6622,
+    "temas": {
+      "fe": 6,
+      "humor": 39,
+      "foto": 6,
+      "encontro_planos": 1,
+      "cotidiano": 3,
+      "carinho": 3,
+      "aniversario": 1
+    },
+    "autores": {
+      "Larissa": 175,
+      "Erick": 194
+    },
+    "fotos": [
+      "00006687-PHOTO-2026-11-07-19-24-35.jpg",
+      "00006706-PHOTO-2026-11-07-19-30-30.jpg",
+      "00006739-PHOTO-2026-11-07-19-35-43.jpg",
+      "00006756-PHOTO-2026-11-07-19-38-27.jpg",
+      "00006874-PHOTO-2026-11-07-20-04-42.jpg"
+    ],
+    "fim": "20:54:08",
+    "ultimo_id": 6990
+  },
+  {
+    "sessao": 67,
+    "data": "2026-11-07",
+    "inicio": "21:36:42",
+    "primeiro_id": 6991,
+    "temas": {
+      "carinho": 4,
+      "humor": 36,
+      "fe": 3,
+      "aniversario": 1,
+      "cotidiano": 2,
+      "foto": 5,
+      "familia": 1
+    },
+    "autores": {
+      "Larissa": 137,
+      "Erick": 120
+    },
+    "fotos": [
+      "00007002-PHOTO-2026-11-07-22-00-49.jpg",
+      "00007045-PHOTO-2026-11-07-22-56-23.jpg"
+    ],
+    "fim": "23:59:59",
+    "ultimo_id": 7247
+  },
+  {
+    "sessao": 68,
+    "data": "2026-11-08",
+    "inicio": "00:00:04",
+    "primeiro_id": 7248,
+    "temas": {
+      "humor": 27,
+      "cotidiano": 14,
+      "coracao": 4,
+      "encontro_planos": 1,
+      "fe": 2,
+      "carinho": 7
+    },
+    "autores": {
+      "Larissa": 204,
+      "Erick": 222
+    },
+    "fotos": [
+      "00007309-PHOTO-2026-11-08-00-11-15.jpg"
+    ],
+    "fim": "01:14:48",
+    "ultimo_id": 7673
+  },
+  {
+    "sessao": 69,
+    "data": "2026-11-08",
+    "inicio": "08:29:23",
+    "primeiro_id": 7674,
+    "temas": {
+      "cotidiano": 3,
+      "humor": 7,
+      "foto": 1,
+      "fe": 2,
+      "carinho": 1
+    },
+    "autores": {
+      "Larissa": 31,
+      "Erick": 39
+    },
+    "fotos": [
+      "00007687-PHOTO-2026-11-08-09-13-44.jpg",
+      "00007694-PHOTO-2026-11-08-09-20-31.jpg",
+      "00007700-PHOTO-2026-11-08-09-23-07.jpg",
+      "00007713-PHOTO-2026-11-08-09-36-43.jpg"
+    ],
+    "fim": "10:21:51",
+    "ultimo_id": 7743
+  },
+  {
+    "sessao": 70,
+    "data": "2026-11-08",
+    "inicio": "11:13:39",
+    "primeiro_id": 7744,
+    "temas": {
+      "humor": 1
+    },
+    "autores": {
+      "Erick": 8,
+      "Larissa": 10
+    },
+    "fotos": [
+      "00007750-PHOTO-2026-11-08-11-14-04.jpg"
+    ],
+    "fim": "11:26:06",
+    "ultimo_id": 7761
+  },
+  {
+    "sessao": 71,
+    "data": "2026-11-08",
+    "inicio": "12:26:27",
+    "primeiro_id": 7762,
+    "temas": {},
+    "autores": {
+      "Larissa": 3
+    },
+    "fotos": [],
+    "fim": "12:27:13",
+    "ultimo_id": 7764
+  },
+  {
+    "sessao": 72,
+    "data": "2026-11-08",
+    "inicio": "13:43:27",
+    "primeiro_id": 7765,
+    "temas": {},
+    "autores": {
+      "Erick": 3
+    },
+    "fotos": [],
+    "fim": "13:45:07",
+    "ultimo_id": 7767
+  },
+  {
+    "sessao": 73,
+    "data": "2026-11-08",
+    "inicio": "16:05:24",
+    "primeiro_id": 7768,
+    "temas": {},
+    "autores": {
+      "Erick": 3
+    },
+    "fotos": [],
+    "fim": "16:05:56",
+    "ultimo_id": 7770
+  },
+  {
+    "sessao": 74,
+    "data": "2026-11-08",
+    "inicio": "18:51:28",
+    "primeiro_id": 7771,
+    "temas": {
+      "humor": 13,
+      "familia": 1,
+      "carinho": 1,
+      "foto": 2
+    },
+    "autores": {
+      "Larissa": 36,
+      "Erick": 42
+    },
+    "fotos": [
+      "00007835-PHOTO-2026-11-08-19-09-02.jpg",
+      "00007836-PHOTO-2026-11-08-19-09-02.jpg"
+    ],
+    "fim": "19:37:59",
+    "ultimo_id": 7848
+  },
+  {
+    "sessao": 75,
+    "data": "2026-11-08",
+    "inicio": "20:21:49",
+    "primeiro_id": 7849,
+    "temas": {
+      "carinho": 9,
+      "humor": 61,
+      "cotidiano": 5,
+      "fe": 1,
+      "foto": 11,
+      "coracao": 2
+    },
+    "autores": {
+      "Erick": 314,
+      "Larissa": 246
+    },
+    "fotos": [
+      "00007993-PHOTO-2026-11-08-21-42-27.jpg",
+      "00007994-PHOTO-2026-11-08-21-42-27.jpg",
+      "00007995-PHOTO-2026-11-08-21-42-27.jpg",
+      "00007996-PHOTO-2026-11-08-21-42-27.jpg",
+      "00007997-PHOTO-2026-11-08-21-42-27.jpg",
+      "00007998-PHOTO-2026-11-08-21-42-28.jpg",
+      "00008005-PHOTO-2026-11-08-21-43-52.jpg",
+      "00008043-PHOTO-2026-11-08-21-49-01.jpg",
+      "00008050-PHOTO-2026-11-08-21-49-53.jpg",
+      "00008206-PHOTO-2026-11-08-22-06-51.jpg",
+      "00008290-PHOTO-2026-11-08-22-20-56.jpg",
+      "00008325-PHOTO-2026-11-08-23-11-08.jpg",
+      "00008339-PHOTO-2026-11-08-23-14-32.jpg",
+      "00008350-PHOTO-2026-11-08-23-22-46.jpg",
+      "00008359-PHOTO-2026-11-08-23-26-04.jpg",
+      "00008408-PHOTO-2026-11-08-23-53-42.jpg"
+    ],
+    "fim": "23:54:09",
+    "ultimo_id": 8408
+  },
+  {
+    "sessao": 76,
+    "data": "2026-11-09",
+    "inicio": "00:19:07",
+    "primeiro_id": 8409,
+    "temas": {
+      "humor": 38,
+      "cotidiano": 14,
+      "fe": 4,
+      "foto": 6,
+      "coracao": 7,
+      "encontro_planos": 3,
+      "aniversario": 2,
+      "carinho": 8,
+      "familia": 3,
+      "gostamo": 6
+    },
+    "autores": {
+      "Larissa": 187,
+      "Erick": 309
+    },
+    "fotos": [
+      "00008444-PHOTO-2026-11-09-00-25-56.jpg",
+      "00008841-PHOTO-2026-11-09-01-40-41.jpg",
+      "00008847-PHOTO-2026-11-09-01-42-00.jpg",
+      "00008856-PHOTO-2026-11-09-01-43-24.jpg",
+      "00008860-PHOTO-2026-11-09-01-44-48.jpg"
+    ],
+    "fim": "01:50:29",
+    "ultimo_id": 8904
+  },
+  {
+    "sessao": 77,
+    "data": "2026-11-09",
+    "inicio": "07:30:28",
+    "primeiro_id": 8905,
+    "temas": {
+      "fe": 1,
+      "cotidiano": 1
+    },
+    "autores": {
+      "Erick": 3
+    },
+    "fotos": [],
+    "fim": "07:31:28",
+    "ultimo_id": 8907
+  },
+  {
+    "sessao": 78,
+    "data": "2026-11-09",
+    "inicio": "08:36:41",
+    "primeiro_id": 8908,
+    "temas": {},
+    "autores": {
+      "Larissa": 6
+    },
+    "fotos": [],
+    "fim": "08:38:00",
+    "ultimo_id": 8913
+  },
+  {
+    "sessao": 79,
+    "data": "2026-11-09",
+    "inicio": "10:49:07",
+    "primeiro_id": 8914,
+    "temas": {
+      "carinho": 2,
+      "cotidiano": 16,
+      "gostamo": 5,
+      "humor": 23,
+      "fe": 2,
+      "encontro_planos": 3
+    },
+    "autores": {
+      "Larissa": 147,
+      "Erick": 161
+    },
+    "fotos": [
+      "00009035-PHOTO-2026-11-09-11-25-06.jpg",
+      "00009161-PHOTO-2026-11-09-13-06-40.jpg",
+      "00009164-PHOTO-2026-11-09-13-35-11.jpg"
+    ],
+    "fim": "14:09:49",
+    "ultimo_id": 9221
+  },
+  {
+    "sessao": 80,
+    "data": "2026-11-09",
+    "inicio": "16:29:16",
+    "primeiro_id": 9222,
+    "temas": {},
+    "autores": {
+      "Larissa": 2
+    },
+    "fotos": [
+      "00009225-PHOTO-2026-11-09-16-29-16.jpg"
+    ],
+    "fim": "16:29:19",
+    "ultimo_id": 9223
+  },
+  {
+    "sessao": 81,
+    "data": "2026-11-09",
+    "inicio": "17:09:14",
+    "primeiro_id": 9224,
+    "temas": {
+      "cotidiano": 4,
+      "humor": 9,
+      "carinho": 1,
+      "foto": 1
+    },
+    "autores": {
+      "Erick": 41,
+      "Larissa": 43
+    },
+    "fotos": [
+      "00009258-PHOTO-2026-11-09-17-26-18.jpg",
+      "00009274-PHOTO-2026-11-09-17-40-26.jpg",
+      "00009294-PHOTO-2026-11-09-17-56-55.jpg",
+      "00009295-PHOTO-2026-11-09-17-56-57.jpg",
+      "00009308-PHOTO-2026-11-09-18-04-27.jpg",
+      "00009310-PHOTO-2026-11-09-18-05-55.jpg"
+    ],
+    "fim": "18:05:55",
+    "ultimo_id": 9307
+  },
+  {
+    "sessao": 82,
+    "data": "2026-11-09",
+    "inicio": "18:41:28",
+    "primeiro_id": 9308,
+    "temas": {
+      "humor": 21,
+      "coracao": 2,
+      "foto": 3,
+      "fe": 3,
+      "familia": 2,
+      "carinho": 2,
+      "cotidiano": 3
+    },
+    "autores": {
+      "Erick": 128,
+      "Larissa": 108
+    },
+    "fotos": [
+      "00009313-PHOTO-2026-11-09-18-41-59.jpg",
+      "00009315-PHOTO-2026-11-09-18-42-46.jpg",
+      "00009321-PHOTO-2026-11-09-18-53-31.jpg",
+      "00009368-PHOTO-2026-11-09-19-04-13.jpg",
+      "00009393-PHOTO-2026-11-09-19-09-37.jpg",
+      "00009504-PHOTO-2026-11-09-19-58-50.jpg"
+    ],
+    "fim": "20:08:09",
+    "ultimo_id": 9543
+  },
+  {
+    "sessao": 83,
+    "data": "2026-11-09",
+    "inicio": "21:03:29",
+    "primeiro_id": 9544,
+    "temas": {
+      "fe": 7,
+      "carinho": 3,
+      "humor": 28,
+      "foto": 7,
+      "cotidiano": 2,
+      "amor": 1,
+      "familia": 6
+    },
+    "autores": {
+      "Larissa": 211,
+      "Erick": 294
+    },
+    "fotos": [
+      "00009548-PHOTO-2026-11-09-21-03-29.jpg",
+      "00009549-PHOTO-2026-11-09-21-03-29.jpg",
+      "00009550-PHOTO-2026-11-09-21-03-29.jpg",
+      "00009565-PHOTO-2026-11-09-21-40-07.jpg",
+      "00009571-PHOTO-2026-11-09-21-43-05.jpg",
+      "00009614-PHOTO-2026-11-09-22-07-43.jpg",
+      "00009643-PHOTO-2026-11-09-22-17-16.jpg",
+      "00009650-PHOTO-2026-11-09-22-19-22.jpg",
+      "00009674-PHOTO-2026-11-09-22-24-48.jpg",
+      "00009787-PHOTO-2026-11-09-22-55-26.jpg",
+      "00009793-PHOTO-2026-11-09-22-58-28.jpg"
+    ],
+    "fim": "23:59:43",
+    "ultimo_id": 10048
+  },
+  {
+    "sessao": 84,
+    "data": "2026-11-10",
+    "inicio": "00:00:15",
+    "primeiro_id": 10049,
+    "temas": {
+      "humor": 50,
+      "carinho": 8,
+      "foto": 1,
+      "encontro_planos": 1,
+      "aniversario": 2,
+      "fe": 3,
+      "familia": 6,
+      "amor": 1,
+      "cotidiano": 6,
+      "free_fire": 1,
+      "gostamo": 2,
+      "coracao": 1
+    },
+    "autores": {
+      "Larissa": 218,
+      "Erick": 261
+    },
+    "fotos": [
+      "00010180-PHOTO-2026-11-10-00-29-08.jpg"
+    ],
+    "fim": "01:23:53",
+    "ultimo_id": 10527
+  },
+  {
+    "sessao": 85,
+    "data": "2026-11-10",
+    "inicio": "09:20:56",
+    "primeiro_id": 10528,
+    "temas": {},
+    "autores": {
+      "Erick": 1,
+      "Larissa": 1
+    },
+    "fotos": [],
+    "fim": "09:39:03",
+    "ultimo_id": 10529
+  },
+  {
+    "sessao": 86,
+    "data": "2026-11-10",
+    "inicio": "10:29:08",
+    "primeiro_id": 10530,
+    "temas": {
+      "humor": 37,
+      "carinho": 6,
+      "fe": 4,
+      "familia": 4,
+      "encontro_planos": 5,
+      "cotidiano": 5,
+      "foto": 1,
+      "coracao": 1
+    },
+    "autores": {
+      "Erick": 223,
+      "Larissa": 183
+    },
+    "fotos": [
+      "00010699-PHOTO-2026-11-10-12-00-07.jpg",
+      "00010920-PHOTO-2026-11-10-13-36-15.jpg"
+    ],
+    "fim": "13:57:15",
+    "ultimo_id": 10935
+  },
+  {
+    "sessao": 87,
+    "data": "2026-11-10",
+    "inicio": "15:40:29",
+    "primeiro_id": 10936,
+    "temas": {
+      "humor": 37,
+      "fe": 12,
+      "foto": 4,
+      "coracao": 1,
+      "carinho": 5,
+      "encontro_planos": 1,
+      "free_fire": 4,
+      "cotidiano": 1,
+      "familia": 1,
+      "aniversario": 1
+    },
+    "autores": {
+      "Larissa": 171,
+      "Erick": 210
+    },
+    "fotos": [
+      "00010967-PHOTO-2026-11-10-15-46-24.jpg",
+      "00010989-PHOTO-2026-11-10-15-49-28.jpg",
+      "00011045-PHOTO-2026-11-10-15-57-08.jpg"
+    ],
+    "fim": "17:23:12",
+    "ultimo_id": 11316
+  },
+  {
+    "sessao": 88,
+    "data": "2026-11-10",
+    "inicio": "18:08:35",
+    "primeiro_id": 11317,
+    "temas": {
+      "humor": 64,
+      "carinho": 13,
+      "gostamo": 9,
+      "aniversario": 22,
+      "fe": 10,
+      "encontro_planos": 4,
+      "cotidiano": 4,
+      "familia": 9,
+      "coracao": 1,
+      "foto": 3,
+      "free_fire": 1
+    },
+    "autores": {
+      "Erick": 503,
+      "Larissa": 367
+    },
+    "fotos": [
+      "00011410-PHOTO-2026-11-10-18-39-12.jpg",
+      "00011658-PHOTO-2026-11-10-19-48-30.jpg",
+      "00011855-PHOTO-2026-11-10-20-20-36.jpg",
+      "00011857-PHOTO-2026-11-10-20-21-42.jpg"
+    ],
+    "fim": "22:11:20",
+    "ultimo_id": 12186
+  },
+  {
+    "sessao": 89,
+    "data": "2026-11-10",
+    "inicio": "22:57:52",
+    "primeiro_id": 12187,
+    "temas": {
+      "free_fire": 5,
+      "humor": 14,
+      "carinho": 6,
+      "fe": 5,
+      "coracao": 2
+    },
+    "autores": {
+      "Erick": 74,
+      "Larissa": 57
+    },
+    "fotos": [
+      "00012303-PHOTO-2026-11-10-23-34-51.jpg"
+    ],
+    "fim": "23:56:53",
+    "ultimo_id": 12317
+  },
+  {
+    "sessao": 90,
+    "data": "2026-11-11",
+    "inicio": "00:00:11",
+    "primeiro_id": 12318,
+    "temas": {
+      "humor": 1,
+      "foto": 2,
+      "carinho": 2,
+      "cotidiano": 1
+    },
+    "autores": {
+      "Larissa": 16
+    },
+    "fotos": [],
+    "fim": "00:41:20",
+    "ultimo_id": 12333
+  },
+  {
+    "sessao": 91,
+    "data": "2026-11-11",
+    "inicio": "01:35:27",
+    "primeiro_id": 12334,
+    "temas": {
+      "cotidiano": 1
+    },
+    "autores": {
+      "Larissa": 3
+    },
+    "fotos": [],
+    "fim": "01:35:40",
+    "ultimo_id": 12336
+  },
+  {
+    "sessao": 92,
+    "data": "2026-11-11",
+    "inicio": "08:39:33",
+    "primeiro_id": 12337,
+    "temas": {
+      "fe": 1,
+      "carinho": 2,
+      "cotidiano": 7,
+      "gostamo": 1
+    },
+    "autores": {
+      "Erick": 19
+    },
+    "fotos": [],
+    "fim": "08:43:35",
+    "ultimo_id": 12355
+  },
+  {
+    "sessao": 93,
+    "data": "2026-11-11",
+    "inicio": "09:54:32",
+    "primeiro_id": 12356,
+    "temas": {
+      "carinho": 3,
+      "cotidiano": 2,
+      "gostamo": 5,
+      "humor": 21,
+      "fe": 1,
+      "aniversario": 1,
+      "encontro_planos": 3,
+      "foto": 1,
+      "familia": 1
+    },
+    "autores": {
+      "Erick": 116,
+      "Larissa": 103
+    },
+    "fotos": [
+      "00012360-PHOTO-2026-11-11-09-54-32.jpg"
+    ],
+    "fim": "11:36:48",
+    "ultimo_id": 12574
+  },
+  {
+    "sessao": 94,
+    "data": "2026-11-11",
+    "inicio": "12:54:54",
+    "primeiro_id": 12575,
+    "temas": {
+      "cotidiano": 2,
+      "humor": 7,
+      "carinho": 3,
+      "free_fire": 1,
+      "encontro_planos": 1,
+      "fe": 1,
+      "gostamo": 2
+    },
+    "autores": {
+      "Erick": 36,
+      "Larissa": 38
+    },
+    "fotos": [],
+    "fim": "13:21:29",
+    "ultimo_id": 12648
+  },
+  {
+    "sessao": 95,
+    "data": "2026-11-11",
+    "inicio": "14:58:50",
+    "primeiro_id": 12649,
+    "temas": {
+      "humor": 39,
+      "carinho": 16,
+      "foto": 9,
+      "cotidiano": 3,
+      "coracao": 2,
+      "fe": 2,
+      "amor": 1,
+      "familia": 1,
+      "gostamo": 2,
+      "encontro_planos": 1
+    },
+    "autores": {
+      "Erick": 304,
+      "Larissa": 219
+    },
+    "fotos": [
+      "00012653-PHOTO-2026-11-11-14-58-50.jpg",
+      "00012702-PHOTO-2026-11-11-16-46-29.jpg",
+      "00012749-PHOTO-2026-11-11-17-09-13.jpg",
+      "00012771-PHOTO-2026-11-11-17-12-06.jpg",
+      "00012794-PHOTO-2026-11-11-17-30-44.jpg",
+      "00012803-PHOTO-2026-11-11-17-34-27.jpg",
+      "00012830-PHOTO-2026-11-11-18-08-48.jpg",
+      "00012877-PHOTO-2026-11-11-18-14-59.jpg",
+      "00012914-PHOTO-2026-11-11-18-25-25.jpg",
+      "00012967-PHOTO-2026-11-11-18-58-01.jpg",
+      "00012968-PHOTO-2026-11-11-18-58-02.jpg",
+      "00012969-PHOTO-2026-11-11-18-58-03.jpg",
+      "00012970-PHOTO-2026-11-11-18-58-03.jpg",
+      "00012971-PHOTO-2026-11-11-18-58-04.jpg",
+      "00012972-PHOTO-2026-11-11-18-58-05.jpg",
+      "00012981-PHOTO-2026-11-11-18-58-45.jpg",
+      "00013049-PHOTO-2026-11-11-19-35-19.jpg"
+    ],
+    "fim": "20:11:18",
+    "ultimo_id": 13171
+  },
+  {
+    "sessao": 96,
+    "data": "2026-11-11",
+    "inicio": "20:47:13",
+    "primeiro_id": 13172,
+    "temas": {
+      "coracao": 2,
+      "carinho": 14,
+      "encontro_planos": 3,
+      "humor": 30,
+      "free_fire": 1,
+      "foto": 8,
+      "cotidiano": 5,
+      "fe": 3,
+      "gostamo": 1,
+      "amor": 6
+    },
+    "autores": {
+      "Erick": 215,
+      "Larissa": 188
+    },
+    "fotos": [
+      "00013275-PHOTO-2026-11-11-21-39-37.jpg"
+    ],
+    "fim": "23:55:48",
+    "ultimo_id": 13574
+  },
+  {
+    "sessao": 97,
+    "data": "2026-11-12",
+    "inicio": "00:04:17",
+    "primeiro_id": 13575,
+    "temas": {
+      "humor": 19,
+      "carinho": 14,
+      "foto": 7,
+      "free_fire": 1,
+      "fe": 5,
+      "cotidiano": 7,
+      "amor": 5,
+      "coracao": 1
+    },
+    "autores": {
+      "Erick": 134,
+      "Larissa": 123
+    },
+    "fotos": [
+      "00013609-PHOTO-2026-11-12-00-13-06.jpg",
+      "00013621-PHOTO-2026-11-12-00-15-06.jpg",
+      "00013647-PHOTO-2026-11-12-00-40-15.jpg"
+    ],
+    "fim": "01:12:04",
+    "ultimo_id": 13831
+  },
+  {
+    "sessao": 98,
+    "data": "2026-11-12",
+    "inicio": "09:01:48",
+    "primeiro_id": 13832,
+    "temas": {},
+    "autores": {
+      "Larissa": 1
+    },
+    "fotos": [],
+    "fim": "09:01:48",
+    "ultimo_id": 13832
+  },
+  {
+    "sessao": 99,
+    "data": "2026-11-12",
+    "inicio": "10:11:05",
+    "primeiro_id": 13833,
+    "temas": {
+      "carinho": 1,
+      "humor": 1
+    },
+    "autores": {
+      "Larissa": 1
+    },
+    "fotos": [],
+    "fim": "10:11:05",
+    "ultimo_id": 13833
+  },
+  {
+    "sessao": 100,
+    "data": "2026-11-12",
+    "inicio": "11:00:15",
+    "primeiro_id": 13834,
+    "temas": {
+      "carinho": 6,
+      "cotidiano": 9,
+      "humor": 27,
+      "aniversario": 9,
+      "encontro_planos": 1,
+      "foto": 1,
+      "amor": 2
+    },
+    "autores": {
+      "Erick": 100,
+      "Larissa": 103
+    },
+    "fotos": [],
+    "fim": "13:09:15",
+    "ultimo_id": 14036
+  },
+  {
+    "sessao": 101,
+    "data": "2026-11-12",
+    "inicio": "13:57:00",
+    "primeiro_id": 14037,
+    "temas": {
+      "cotidiano": 1,
+      "humor": 1
+    },
+    "autores": {
+      "Larissa": 5,
+      "Erick": 3
+    },
+    "fotos": [
+      "00014045-PHOTO-2026-11-12-13-58-07.jpg"
+    ],
+    "fim": "14:09:31",
+    "ultimo_id": 14044
+  },
+  {
+    "sessao": 102,
+    "data": "2026-11-12",
+    "inicio": "15:35:03",
+    "primeiro_id": 14045,
+    "temas": {
+      "humor": 1,
+      "carinho": 1,
+      "free_fire": 1
+    },
+    "autores": {
+      "Larissa": 3,
+      "Erick": 9
+    },
+    "fotos": [
+      "00014051-PHOTO-2026-11-12-15-36-30.jpg"
+    ],
+    "fim": "15:46:01",
+    "ultimo_id": 14056
+  },
+  {
+    "sessao": 103,
+    "data": "2026-11-12",
+    "inicio": "16:46:39",
+    "primeiro_id": 14057,
+    "temas": {
+      "carinho": 8,
+      "humor": 14,
+      "free_fire": 4,
+      "aniversario": 1,
+      "amor": 8,
+      "fe": 2,
+      "cotidiano": 2,
+      "familia": 1
+    },
+    "autores": {
+      "Larissa": 109,
+      "Erick": 127
+    },
+    "fotos": [
+      "00014070-PHOTO-2026-11-12-16-47-56.jpg",
+      "00014210-PHOTO-2026-11-12-17-26-38.jpg",
+      "00014218-PHOTO-2026-11-12-17-35-07.jpg",
+      "00014281-PHOTO-2026-11-12-18-24-05.jpg",
+      "00014292-PHOTO-2026-11-12-18-25-02.jpg"
+    ],
+    "fim": "18:25:36",
+    "ultimo_id": 14292
+  },
+  {
+    "sessao": 104,
+    "data": "2026-11-12",
+    "inicio": "19:06:55",
+    "primeiro_id": 14293,
+    "temas": {
+      "free_fire": 1
+    },
+    "autores": {
+      "Erick": 8,
+      "Larissa": 4
+    },
+    "fotos": [],
+    "fim": "19:09:30",
+    "ultimo_id": 14304
+  },
+  {
+    "sessao": 105,
+    "data": "2026-11-12",
+    "inicio": "20:53:23",
+    "primeiro_id": 14305,
+    "temas": {
+      "amor": 5,
+      "humor": 15,
+      "free_fire": 2,
+      "carinho": 7,
+      "coracao": 3,
+      "encontro_planos": 1,
+      "foto": 3,
+      "fe": 1
+    },
+    "autores": {
+      "Erick": 103,
+      "Larissa": 86
+    },
+    "fotos": [
+      "00014368-PHOTO-2026-11-12-21-38-24.jpg",
+      "00014369-PHOTO-2026-11-12-21-39-29.jpg",
+      "00014377-PHOTO-2026-11-12-21-41-28.jpg",
+      "00014437-PHOTO-2026-11-12-22-14-27.jpg",
+      "00014489-PHOTO-2026-11-12-22-49-14.jpg"
+    ],
+    "fim": "23:08:16",
+    "ultimo_id": 14493
+  },
+  {
+    "sessao": 106,
+    "data": "2026-11-12",
+    "inicio": "23:38:34",
+    "primeiro_id": 14494,
+    "temas": {
+      "humor": 2,
+      "fe": 1
+    },
+    "autores": {
+      "Larissa": 6
+    },
+    "fotos": [],
+    "fim": "23:56:05",
+    "ultimo_id": 14499
+  },
+  {
+    "sessao": 107,
+    "data": "2026-11-13",
+    "inicio": "00:07:03",
+    "primeiro_id": 14500,
+    "temas": {
+      "humor": 46,
+      "carinho": 24,
+      "coracao": 2,
+      "amor": 11,
+      "encontro_planos": 4,
+      "foto": 5,
+      "cotidiano": 7,
+      "fe": 2,
+      "free_fire": 5
+    },
+    "autores": {
+      "Erick": 388,
+      "Larissa": 222
+    },
+    "fotos": [
+      "00014872-PHOTO-2026-11-13-01-33-06.jpg",
+      "00014886-PHOTO-2026-11-13-01-41-57.jpg"
+    ],
+    "fim": "03:00:22",
+    "ultimo_id": 15109
+  },
+  {
+    "sessao": 108,
+    "data": "2026-11-13",
+    "inicio": "09:39:25",
+    "primeiro_id": 15110,
+    "temas": {
+      "carinho": 1
+    },
+    "autores": {
+      "Larissa": 4
+    },
+    "fotos": [],
+    "fim": "09:54:15",
+    "ultimo_id": 15113
+  },
+  {
+    "sessao": 109,
+    "data": "2026-11-13",
+    "inicio": "11:00:08",
+    "primeiro_id": 15114,
+    "temas": {
+      "carinho": 4,
+      "humor": 4,
+      "amor": 2
+    },
+    "autores": {
+      "Erick": 29,
+      "Larissa": 21
+    },
+    "fotos": [],
+    "fim": "11:29:47",
+    "ultimo_id": 15163
+  },
+  {
+    "sessao": 110,
+    "data": "2026-11-13",
+    "inicio": "12:19:51",
+    "primeiro_id": 15164,
+    "temas": {
+      "encontro_planos": 1,
+      "carinho": 2,
+      "cotidiano": 1,
+      "humor": 1
+    },
+    "autores": {
+      "Larissa": 13,
+      "Erick": 32
+    },
+    "fotos": [],
+    "fim": "12:50:28",
+    "ultimo_id": 15208
+  },
+  {
+    "sessao": 111,
+    "data": "2026-11-13",
+    "inicio": "14:21:59",
+    "primeiro_id": 15209,
+    "temas": {
+      "carinho": 8,
+      "cotidiano": 2,
+      "encontro_planos": 2,
+      "foto": 3,
+      "humor": 16,
+      "amor": 5,
+      "aniversario": 2
+    },
+    "autores": {
+      "Erick": 124,
+      "Larissa": 97
+    },
+    "fotos": [
+      "00015266-PHOTO-2026-11-13-14-36-48.jpg"
+    ],
+    "fim": "15:50:00",
+    "ultimo_id": 15429
+  },
+  {
+    "sessao": 112,
+    "data": "2026-11-13",
+    "inicio": "16:20:41",
+    "primeiro_id": 15430,
+    "temas": {
+      "amor": 4,
+      "carinho": 10,
+      "humor": 15,
+      "coracao": 1,
+      "fe": 1,
+      "foto": 5,
+      "familia": 1,
+      "cotidiano": 2,
+      "encontro_planos": 1
+    },
+    "autores": {
+      "Larissa": 91,
+      "Erick": 104
+    },
+    "fotos": [
+      "00015491-PHOTO-2026-11-13-16-49-23.jpg"
+    ],
+    "fim": "17:16:18",
+    "ultimo_id": 15624
+  },
+  {
+    "sessao": 113,
+    "data": "2026-11-13",
+    "inicio": "18:52:30",
+    "primeiro_id": 15625,
+    "temas": {
+      "free_fire": 4,
+      "humor": 43,
+      "familia": 2,
+      "cotidiano": 7,
+      "carinho": 8,
+      "encontro_planos": 3,
+      "amor": 5,
+      "fe": 4,
+      "foto": 3
+    },
+    "autores": {
+      "Erick": 235,
+      "Larissa": 191
+    },
+    "fotos": [
+      "00015899-PHOTO-2026-11-13-19-53-21.jpg",
+      "00015917-PHOTO-2026-11-13-19-55-33.jpg",
+      "00015929-PHOTO-2026-11-13-19-59-56.jpg",
+      "00015944-PHOTO-2026-11-13-20-02-54.jpg",
+      "00016032-PHOTO-2026-11-13-20-29-55.jpg"
+    ],
+    "fim": "21:03:24",
+    "ultimo_id": 16050
+  },
+  {
+    "sessao": 114,
+    "data": "2026-11-13",
+    "inicio": "21:44:38",
+    "primeiro_id": 16051,
+    "temas": {
+      "carinho": 1,
+      "humor": 4
+    },
+    "autores": {
+      "Larissa": 12,
+      "Erick": 13
+    },
+    "fotos": [
+      "00016061-PHOTO-2026-11-13-21-55-57.jpg",
+      "00016066-PHOTO-2026-11-13-22-02-43.jpg"
+    ],
+    "fim": "22:24:33",
+    "ultimo_id": 16075
+  },
+  {
+    "sessao": 115,
+    "data": "2026-11-13",
+    "inicio": "22:59:25",
+    "primeiro_id": 16076,
+    "temas": {
+      "carinho": 5,
+      "cotidiano": 5,
+      "humor": 4,
+      "amor": 9,
+      "fe": 2
+    },
+    "autores": {
+      "Erick": 55,
+      "Larissa": 29
+    },
+    "fotos": [],
+    "fim": "23:19:07",
+    "ultimo_id": 16159
+  },
+  {
+    "sessao": 116,
+    "data": "2026-11-14",
+    "inicio": "09:47:53",
+    "primeiro_id": 16160,
+    "temas": {
+      "carinho": 1
+    },
+    "autores": {
+      "Larissa": 1
+    },
+    "fotos": [],
+    "fim": "09:47:53",
+    "ultimo_id": 16160
+  },
+  {
+    "sessao": 117,
+    "data": "2026-11-14",
+    "inicio": "10:39:24",
+    "primeiro_id": 16161,
+    "temas": {},
+    "autores": {
+      "Larissa": 1
+    },
+    "fotos": [],
+    "fim": "10:39:24",
+    "ultimo_id": 16161
+  },
+  {
+    "sessao": 118,
+    "data": "2026-11-14",
+    "inicio": "11:52:31",
+    "primeiro_id": 16162,
+    "temas": {
+      "carinho": 2,
+      "cotidiano": 1,
+      "humor": 2
+    },
+    "autores": {
+      "Erick": 9,
+      "Larissa": 7
+    },
+    "fotos": [],
+    "fim": "12:10:27",
+    "ultimo_id": 16177
+  },
+  {
+    "sessao": 119,
+    "data": "2026-11-14",
+    "inicio": "13:13:41",
+    "primeiro_id": 16178,
+    "temas": {
+      "humor": 5,
+      "coracao": 1,
+      "carinho": 1,
+      "fe": 1,
+      "cotidiano": 2
+    },
+    "autores": {
+      "Larissa": 37,
+      "Erick": 29
+    },
+    "fotos": [
+      "00016190-PHOTO-2026-11-14-13-27-49.jpg"
+    ],
+    "fim": "14:28:33",
+    "ultimo_id": 16243
+  },
+  {
+    "sessao": 120,
+    "data": "2026-11-14",
+    "inicio": "15:11:03",
+    "primeiro_id": 16244,
+    "temas": {
+      "carinho": 1,
+      "cotidiano": 1
+    },
+    "autores": {
+      "Erick": 3
+    },
+    "fotos": [],
+    "fim": "15:11:22",
+    "ultimo_id": 16246
+  },
+  {
+    "sessao": 121,
+    "data": "2026-11-14",
+    "inicio": "16:41:41",
+    "primeiro_id": 16247,
+    "temas": {
+      "carinho": 30,
+      "amor": 16,
+      "humor": 58,
+      "cotidiano": 8,
+      "encontro_planos": 2,
+      "fe": 9,
+      "foto": 9,
+      "coracao": 1,
+      "free_fire": 1,
+      "familia": 1
+    },
+    "autores": {
+      "Erick": 323,
+      "Larissa": 336
+    },
+    "fotos": [
+      "00016280-PHOTO-2026-11-14-17-10-08.jpg",
+      "00016329-PHOTO-2026-11-14-17-47-45.jpg",
+      "00016341-PHOTO-2026-11-14-17-49-05.jpg",
+      "00016378-PHOTO-2026-11-14-17-55-42.jpg",
+      "00016399-PHOTO-2026-11-14-18-46-51.jpg",
+      "00016447-PHOTO-2026-11-14-19-51-58.jpg",
+      "00016450-PHOTO-2026-11-14-20-07-20.jpg",
+      "00016555-PHOTO-2026-11-14-20-51-09.jpg",
+      "00016567-PHOTO-2026-11-14-20-53-49.jpg",
+      "00016572-PHOTO-2026-11-14-20-54-39.jpg",
+      "00016720-PHOTO-2026-11-14-22-32-37.jpg"
+    ],
+    "fim": "23:55:15",
+    "ultimo_id": 16905
+  },
+  {
+    "sessao": 122,
+    "data": "2026-11-15",
+    "inicio": "00:51:16",
+    "primeiro_id": 16906,
+    "temas": {
+      "cotidiano": 1
+    },
+    "autores": {
+      "Larissa": 2
+    },
+    "fotos": [],
+    "fim": "00:51:20",
+    "ultimo_id": 16907
+  },
+  {
+    "sessao": 123,
+    "data": "2026-11-15",
+    "inicio": "07:51:05",
+    "primeiro_id": 16908,
+    "temas": {
+      "carinho": 1,
+      "cotidiano": 2,
+      "amor": 1
+    },
+    "autores": {
+      "Erick": 6
+    },
+    "fotos": [],
+    "fim": "07:51:44",
+    "ultimo_id": 16913
+  },
+  {
+    "sessao": 124,
+    "data": "2026-11-15",
+    "inicio": "09:11:25",
+    "primeiro_id": 16914,
+    "temas": {
+      "carinho": 3,
+      "cotidiano": 6,
+      "humor": 8,
+      "amor": 2
+    },
+    "autores": {
+      "Larissa": 31,
+      "Erick": 37
+    },
+    "fotos": [],
+    "fim": "09:24:34",
+    "ultimo_id": 16981
+  },
+  {
+    "sessao": 125,
+    "data": "2026-11-15",
+    "inicio": "10:43:50",
+    "primeiro_id": 16982,
+    "temas": {
+      "carinho": 1,
+      "amor": 1
+    },
+    "autores": {
+      "Erick": 2,
+      "Larissa": 9
+    },
+    "fotos": [
+      "00016988-PHOTO-2026-11-15-10-44-09.jpg"
+    ],
+    "fim": "09:34:35",
+    "ultimo_id": 16992
+  },
+  {
+    "sessao": 126,
+    "data": "2026-11-15",
+    "inicio": "11:09:03",
+    "primeiro_id": 16993,
+    "temas": {
+      "humor": 3,
+      "foto": 1,
+      "carinho": 4,
+      "amor": 2,
+      "fe": 1,
+      "encontro_planos": 1
+    },
+    "autores": {
+      "Erick": 37,
+      "Larissa": 31
+    },
+    "fotos": [
+      "00017000-PHOTO-2026-11-15-11-09-12.jpg",
+      "00017014-PHOTO-2026-11-15-11-14-26.jpg",
+      "00017038-PHOTO-2026-11-15-11-16-57.jpg",
+      "00017043-PHOTO-2026-11-15-11-18-16.jpg",
+      "00017044-PHOTO-2026-11-15-11-18-18.jpg",
+      "00017063-PHOTO-2026-11-15-12-20-36.jpg"
+    ],
+    "fim": "12:24:38",
+    "ultimo_id": 17060
+  },
+  {
+    "sessao": 127,
+    "data": "2026-11-15",
+    "inicio": "17:19:51",
+    "primeiro_id": 17061,
+    "temas": {
+      "amor": 1
+    },
+    "autores": {
+      "Erick": 3
+    },
+    "fotos": [],
+    "fim": "17:20:05",
+    "ultimo_id": 17063
+  },
+  {
+    "sessao": 128,
+    "data": "2026-11-15",
+    "inicio": "18:08:43",
+    "primeiro_id": 17064,
+    "temas": {
+      "foto": 13,
+      "encontro_planos": 2,
+      "fe": 6,
+      "humor": 46,
+      "amor": 5,
+      "cotidiano": 6,
+      "carinho": 13,
+      "coracao": 2
+    },
+    "autores": {
+      "Erick": 248,
+      "Larissa": 227
+    },
+    "fotos": [
+      "00017073-PHOTO-2026-11-15-18-13-28.jpg",
+      "00017222-PHOTO-2026-11-15-19-55-36.jpg",
+      "00017273-PHOTO-2026-11-15-20-02-34.jpg",
+      "00017290-PHOTO-2026-11-15-20-53-28.jpg",
+      "00017304-PHOTO-2026-11-15-21-45-24.jpg",
+      "00017307-PHOTO-2026-11-15-22-09-45.jpg",
+      "00017535-PHOTO-2026-11-15-23-51-08.jpg",
+      "00017536-PHOTO-2026-11-15-23-52-01.jpg"
+    ],
+    "fim": "23:57:13",
+    "ultimo_id": 17538
+  },
+  {
+    "sessao": 129,
+    "data": "2026-11-16",
+    "inicio": "00:00:04",
+    "primeiro_id": 17539,
+    "temas": {
+      "carinho": 11,
+      "humor": 17,
+      "fe": 3,
+      "foto": 5,
+      "encontro_planos": 7,
+      "familia": 3,
+      "amor": 6,
+      "cotidiano": 7
+    },
+    "autores": {
+      "Erick": 172,
+      "Larissa": 101
+    },
+    "fotos": [
+      "00017579-PHOTO-2026-11-16-00-10-54.jpg",
+      "00017639-PHOTO-2026-11-16-00-21-07.jpg",
+      "00017796-PHOTO-2026-11-16-00-46-06.jpg"
+    ],
+    "fim": "00:50:00",
+    "ultimo_id": 17811
+  },
+  {
+    "sessao": 130,
+    "data": "2026-11-16",
+    "inicio": "08:34:57",
+    "primeiro_id": 17812,
+    "temas": {
+      "carinho": 1,
+      "cotidiano": 1
+    },
+    "autores": {
+      "Erick": 2
+    },
+    "fotos": [],
+    "fim": "08:35:24",
+    "ultimo_id": 17813
+  },
+  {
+    "sessao": 131,
+    "data": "2026-11-16",
+    "inicio": "09:09:42",
+    "primeiro_id": 17814,
+    "temas": {
+      "carinho": 2,
+      "amor": 2
+    },
+    "autores": {
+      "Larissa": 6,
+      "Erick": 9
+    },
+    "fotos": [],
+    "fim": "09:22:32",
+    "ultimo_id": 17828
+  },
+  {
+    "sessao": 132,
+    "data": "2026-11-16",
+    "inicio": "10:32:37",
+    "primeiro_id": 17829,
+    "temas": {
+      "cotidiano": 1
+    },
+    "autores": {
+      "Erick": 7
+    },
+    "fotos": [],
+    "fim": "10:35:22",
+    "ultimo_id": 17835
+  },
+  {
+    "sessao": 133,
+    "data": "2026-11-16",
+    "inicio": "11:14:06",
+    "primeiro_id": 17836,
+    "temas": {
+      "fe": 1
+    },
+    "autores": {
+      "Larissa": 2
+    },
+    "fotos": [],
+    "fim": "11:14:18",
+    "ultimo_id": 17837
+  },
+  {
+    "sessao": 134,
+    "data": "2026-11-16",
+    "inicio": "12:03:09",
+    "primeiro_id": 17838,
+    "temas": {
+      "carinho": 4,
+      "free_fire": 2,
+      "cotidiano": 2,
+      "encontro_planos": 1,
+      "fe": 1,
+      "humor": 2,
+      "amor": 2
+    },
+    "autores": {
+      "Erick": 39,
+      "Larissa": 34
+    },
+    "fotos": [
+      "00017855-PHOTO-2026-11-16-12-56-01.jpg",
+      "00017868-PHOTO-2026-11-16-13-23-12.jpg",
+      "00017879-PHOTO-2026-11-16-13-28-41.jpg"
+    ],
+    "fim": "13:59:54",
+    "ultimo_id": 17910
+  },
+  {
+    "sessao": 135,
+    "data": "2026-11-16",
+    "inicio": "15:25:29",
+    "primeiro_id": 17911,
+    "temas": {
+      "humor": 1
+    },
+    "autores": {
+      "Larissa": 5
+    },
+    "fotos": [],
+    "fim": "15:26:42",
+    "ultimo_id": 17915
+  },
+  {
+    "sessao": 136,
+    "data": "2026-11-16",
+    "inicio": "16:04:16",
+    "primeiro_id": 17916,
+    "temas": {
+      "humor": 26,
+      "carinho": 16,
+      "encontro_planos": 3,
+      "cotidiano": 2,
+      "fe": 3,
+      "familia": 1,
+      "foto": 1,
+      "amor": 4,
+      "free_fire": 3
+    },
+    "autores": {
+      "Larissa": 100,
+      "Erick": 184
+    },
+    "fotos": [
+      "00017972-PHOTO-2026-11-16-16-46-39.jpg",
+      "00018079-PHOTO-2026-11-16-17-21-57.jpg",
+      "00018083-PHOTO-2026-11-16-17-28-46.jpg",
+      "00018116-PHOTO-2026-11-16-18-06-02.jpg",
+      "00018124-PHOTO-2026-11-16-18-09-18.jpg"
+    ],
+    "fim": "18:51:50",
+    "ultimo_id": 18199
+  },
+  {
+    "sessao": 137,
+    "data": "2026-11-16",
+    "inicio": "19:40:18",
+    "primeiro_id": 18200,
+    "temas": {
+      "familia": 2,
+      "carinho": 3,
+      "free_fire": 1,
+      "encontro_planos": 1,
+      "humor": 2,
+      "amor": 2
+    },
+    "autores": {
+      "Erick": 32,
+      "Larissa": 21
+    },
+    "fotos": [],
+    "fim": "19:49:57",
+    "ultimo_id": 18252
+  },
+  {
+    "sessao": 138,
+    "data": "2026-11-16",
+    "inicio": "20:29:26",
+    "primeiro_id": 18253,
+    "temas": {
+      "carinho": 1,
+      "humor": 2,
+      "cotidiano": 1,
+      "foto": 1
+    },
+    "autores": {
+      "Erick": 18,
+      "Larissa": 7
+    },
+    "fotos": [],
+    "fim": "20:33:33",
+    "ultimo_id": 18277
+  },
+  {
+    "sessao": 139,
+    "data": "2026-11-16",
+    "inicio": "21:57:46",
+    "primeiro_id": 18278,
+    "temas": {
+      "humor": 37,
+      "fe": 3,
+      "carinho": 17,
+      "amor": 7,
+      "foto": 4,
+      "coracao": 2,
+      "encontro_planos": 3,
+      "cotidiano": 2
+    },
+    "autores": {
+      "Erick": 228,
+      "Larissa": 161
+    },
+    "fotos": [
+      "00018389-PHOTO-2026-11-16-22-17-49.jpg",
+      "00018393-PHOTO-2026-11-16-22-18-24.jpg",
+      "00018401-PHOTO-2026-11-16-22-19-53.jpg",
+      "00018403-PHOTO-2026-11-16-22-20-09.jpg",
+      "00018404-PHOTO-2026-11-16-22-20-19.jpg",
+      "00018407-PHOTO-2026-11-16-22-20-55.jpg"
+    ],
+    "fim": "23:50:33",
+    "ultimo_id": 18666
+  },
+  {
+    "sessao": 140,
+    "data": "2026-11-17",
+    "inicio": "00:30:51",
+    "primeiro_id": 18667,
+    "temas": {
+      "carinho": 6,
+      "humor": 15,
+      "free_fire": 2,
+      "cotidiano": 4,
+      "fe": 2,
+      "amor": 5
+    },
+    "autores": {
+      "Erick": 57,
+      "Larissa": 42
+    },
+    "fotos": [
+      "00018770-PHOTO-2026-11-17-01-08-30.jpg"
+    ],
+    "fim": "01:08:30",
+    "ultimo_id": 18765
+  },
+  {
+    "sessao": 141,
+    "data": "2026-11-17",
+    "inicio": "08:36:24",
+    "primeiro_id": 18766,
+    "temas": {
+      "carinho": 1
+    },
+    "autores": {
+      "Erick": 2,
+      "Larissa": 3
+    },
+    "fotos": [],
+    "fim": "09:05:51",
+    "ultimo_id": 18770
+  },
+  {
+    "sessao": 142,
+    "data": "2026-11-17",
+    "inicio": "09:45:39",
+    "primeiro_id": 18771,
+    "temas": {
+      "carinho": 3,
+      "humor": 6,
+      "amor": 4,
+      "fe": 1,
+      "familia": 1,
+      "aniversario": 1
+    },
+    "autores": {
+      "Erick": 46,
+      "Larissa": 35
+    },
+    "fotos": [
+      "00018779-PHOTO-2026-11-17-09-46-02.jpg",
+      "00018785-PHOTO-2026-11-17-09-54-02.jpg",
+      "00018804-PHOTO-2026-11-17-09-58-35.jpg",
+      "00018834-PHOTO-2026-11-17-10-02-34.jpg"
+    ],
+    "fim": "10:04:33",
+    "ultimo_id": 18851
+  },
+  {
+    "sessao": 143,
+    "data": "2026-11-17",
+    "inicio": "11:42:34",
+    "primeiro_id": 18852,
+    "temas": {
+      "humor": 27,
+      "foto": 7,
+      "encontro_planos": 1,
+      "cotidiano": 3,
+      "familia": 2,
+      "amor": 2,
+      "carinho": 7
+    },
+    "autores": {
+      "Erick": 126,
+      "Larissa": 108
+    },
+    "fotos": [
+      "00018858-PHOTO-2026-11-17-11-51-26.jpg",
+      "00018859-PHOTO-2026-11-17-11-51-27.jpg",
+      "00018914-PHOTO-2026-11-17-11-57-09.jpg",
+      "00018922-PHOTO-2026-11-17-11-58-04.jpg",
+      "00019019-PHOTO-2026-11-17-12-46-22.jpg",
+      "00019021-PHOTO-2026-11-17-12-46-49.jpg",
+      "00019057-PHOTO-2026-11-17-13-10-05.jpg"
+    ],
+    "fim": "13:51:54",
+    "ultimo_id": 19085
+  },
+  {
+    "sessao": 144,
+    "data": "2026-11-17",
+    "inicio": "14:28:42",
+    "primeiro_id": 19086,
+    "temas": {
+      "amor": 1,
+      "carinho": 1
+    },
+    "autores": {
+      "Erick": 3
+    },
+    "fotos": [],
+    "fim": "14:29:26",
+    "ultimo_id": 19088
+  },
+  {
+    "sessao": 145,
+    "data": "2026-11-17",
+    "inicio": "15:37:21",
+    "primeiro_id": 19089,
+    "temas": {
+      "humor": 7,
+      "carinho": 2,
+      "cotidiano": 3,
+      "aniversario": 1,
+      "familia": 1,
+      "encontro_planos": 5
+    },
+    "autores": {
+      "Larissa": 47,
+      "Erick": 75
+    },
+    "fotos": [],
+    "fim": "16:56:22",
+    "ultimo_id": 19210
+  },
+  {
+    "sessao": 146,
+    "data": "2026-11-17",
+    "inicio": "17:35:12",
+    "primeiro_id": 19211,
+    "temas": {
+      "humor": 1,
+      "amor": 2,
+      "carinho": 2,
+      "fe": 1
+    },
+    "autores": {
+      "Larissa": 18,
+      "Erick": 13
+    },
+    "fotos": [
+      "00019223-PHOTO-2026-11-17-17-51-19.jpg",
+      "00019224-PHOTO-2026-11-17-17-51-20.jpg"
+    ],
+    "fim": "18:15:32",
+    "ultimo_id": 19241
+  },
+  {
+    "sessao": 147,
+    "data": "2026-11-17",
+    "inicio": "18:58:43",
+    "primeiro_id": 19242,
+    "temas": {
+      "carinho": 5,
+      "coracao": 1,
+      "humor": 15,
+      "foto": 3,
+      "fe": 1,
+      "free_fire": 2,
+      "encontro_planos": 1,
+      "amor": 2
+    },
+    "autores": {
+      "Erick": 91,
+      "Larissa": 68
+    },
+    "fotos": [
+      "00019258-PHOTO-2026-11-17-19-23-34.jpg",
+      "00019268-PHOTO-2026-11-17-19-28-00.jpg",
+      "00019293-PHOTO-2026-11-17-19-30-11.jpg",
+      "00019359-PHOTO-2026-11-17-19-37-51.jpg",
+      "00019393-PHOTO-2026-11-17-19-42-19.jpg"
+    ],
+    "fim": "19:43:19",
+    "ultimo_id": 19400
+  },
+  {
+    "sessao": 148,
+    "data": "2026-11-17",
+    "inicio": "20:34:49",
+    "primeiro_id": 19401,
+    "temas": {
+      "carinho": 2,
+      "amor": 3,
+      "fe": 1,
+      "free_fire": 1,
+      "humor": 3
+    },
+    "autores": {
+      "Larissa": 14,
+      "Erick": 26
+    },
+    "fotos": [],
+    "fim": "20:46:33",
+    "ultimo_id": 19440
+  },
+  {
+    "sessao": 149,
+    "data": "2026-11-17",
+    "inicio": "21:32:45",
+    "primeiro_id": 19441,
+    "temas": {
+      "humor": 1
+    },
+    "autores": {
+      "Erick": 3,
+      "Larissa": 2
+    },
+    "fotos": [],
+    "fim": "21:33:29",
+    "ultimo_id": 19445
+  },
+  {
+    "sessao": 150,
+    "data": "2026-11-17",
+    "inicio": "22:48:52",
+    "primeiro_id": 19446,
+    "temas": {
+      "carinho": 6,
+      "humor": 21,
+      "cotidiano": 6,
+      "amor": 4,
+      "fe": 2
+    },
+    "autores": {
+      "Erick": 126,
+      "Larissa": 99
+    },
+    "fotos": [],
+    "fim": "23:49:05",
+    "ultimo_id": 19670
+  },
+  {
+    "sessao": 151,
+    "data": "2026-11-18",
+    "inicio": "07:31:09",
+    "primeiro_id": 19671,
+    "temas": {},
+    "autores": {
+      "Erick": 1
+    },
+    "fotos": [],
+    "fim": "07:31:09",
+    "ultimo_id": 19671
+  },
+  {
+    "sessao": 152,
+    "data": "2026-11-18",
+    "inicio": "09:27:18",
+    "primeiro_id": 19672,
+    "temas": {
+      "carinho": 3,
+      "humor": 3
+    },
+    "autores": {
+      "Larissa": 13,
+      "Erick": 13
+    },
+    "fotos": [],
+    "fim": "10:11:20",
+    "ultimo_id": 19697
+  },
+  {
+    "sessao": 153,
+    "data": "2026-11-18",
+    "inicio": "10:44:52",
+    "primeiro_id": 19698,
+    "temas": {
+      "carinho": 7,
+      "aniversario": 2,
+      "amor": 5,
+      "humor": 8,
+      "cotidiano": 5,
+      "fe": 2,
+      "familia": 1,
+      "foto": 1,
+      "coracao": 1
+    },
+    "autores": {
+      "Larissa": 48,
+      "Erick": 87
+    },
+    "fotos": [],
+    "fim": "11:42:19",
+    "ultimo_id": 19832
+  },
+  {
+    "sessao": 154,
+    "data": "2026-11-18",
+    "inicio": "12:21:13",
+    "primeiro_id": 19833,
+    "temas": {},
+    "autores": {
+      "Larissa": 2
+    },
+    "fotos": [],
+    "fim": "12:21:16",
+    "ultimo_id": 19834
+  },
+  {
+    "sessao": 155,
+    "data": "2026-11-18",
+    "inicio": "13:15:22",
+    "primeiro_id": 19835,
+    "temas": {
+      "carinho": 2,
+      "amor": 2,
+      "humor": 1
+    },
+    "autores": {
+      "Erick": 6,
+      "Larissa": 7
+    },
+    "fotos": [
+      "00019848-PHOTO-2026-11-18-13-18-46.jpg"
+    ],
+    "fim": "13:19:39",
+    "ultimo_id": 19847
+  },
+  {
+    "sessao": 156,
+    "data": "2026-11-18",
+    "inicio": "14:10:39",
+    "primeiro_id": 19848,
+    "temas": {
+      "humor": 30,
+      "foto": 5,
+      "carinho": 8,
+      "amor": 6,
+      "fe": 1,
+      "cotidiano": 7,
+      "free_fire": 1
+    },
+    "autores": {
+      "Erick": 130,
+      "Larissa": 112
+    },
+    "fotos": [
+      "00019910-PHOTO-2026-11-18-15-09-08.jpg",
+      "00019938-PHOTO-2026-11-18-15-23-13.jpg",
+      "00020094-PHOTO-2026-11-18-17-42-31.jpg"
+    ],
+    "fim": "17:42:31",
+    "ultimo_id": 20089
+  },
+  {
+    "sessao": 157,
+    "data": "2026-11-18",
+    "inicio": "19:12:41",
+    "primeiro_id": 20090,
+    "temas": {
+      "humor": 3,
+      "foto": 1,
+      "amor": 2,
+      "carinho": 3
+    },
+    "autores": {
+      "Erick": 29,
+      "Larissa": 27
+    },
+    "fotos": [
+      "00020098-PHOTO-2026-11-18-19-16-17.jpg"
+    ],
+    "fim": "19:39:39",
+    "ultimo_id": 20145
+  },
+  {
+    "sessao": 158,
+    "data": "2026-11-18",
+    "inicio": "20:09:47",
+    "primeiro_id": 20146,
+    "temas": {
+      "foto": 2,
+      "humor": 12,
+      "carinho": 2,
+      "amor": 4,
+      "cotidiano": 1
+    },
+    "autores": {
+      "Larissa": 58,
+      "Erick": 69
+    },
+    "fotos": [
+      "00020156-PHOTO-2026-11-18-20-20-42.jpg",
+      "00020157-PHOTO-2026-11-18-20-20-42.jpg",
+      "00020159-PHOTO-2026-11-18-20-20-45.jpg",
+      "00020168-PHOTO-2026-11-18-20-27-02.jpg"
+    ],
+    "fim": "21:08:20",
+    "ultimo_id": 20272
+  },
+  {
+    "sessao": 159,
+    "data": "2026-11-18",
+    "inicio": "22:01:56",
+    "primeiro_id": 20273,
+    "temas": {
+      "carinho": 21,
+      "humor": 26,
+      "cotidiano": 6,
+      "amor": 9,
+      "free_fire": 8,
+      "foto": 1,
+      "encontro_planos": 3,
+      "fe": 3,
+      "familia": 2,
+      "aniversario": 4
+    },
+    "autores": {
+      "Erick": 251,
+      "Larissa": 156
+    },
+    "fotos": [
+      "00020420-PHOTO-2026-11-18-23-21-41.jpg",
+      "00020445-PHOTO-2026-11-18-23-24-32.jpg"
+    ],
+    "fim": "23:59:18",
+    "ultimo_id": 20679
+  },
+  {
+    "sessao": 160,
+    "data": "2026-11-19",
+    "inicio": "00:00:23",
+    "primeiro_id": 20680,
+    "temas": {
+      "carinho": 20,
+      "humor": 30,
+      "amor": 10,
+      "cotidiano": 12,
+      "fe": 3,
+      "coracao": 3,
+      "encontro_planos": 1
+    },
+    "autores": {
+      "Larissa": 154,
+      "Erick": 202
+    },
+    "fotos": [],
+    "fim": "00:54:14",
+    "ultimo_id": 21035
+  },
+  {
+    "sessao": 161,
+    "data": "2026-11-19",
+    "inicio": "08:01:33",
+    "primeiro_id": 21036,
+    "temas": {
+      "carinho": 2
+    },
+    "autores": {
+      "Erick": 3
+    },
+    "fotos": [],
+    "fim": "08:01:44",
+    "ultimo_id": 21038
+  },
+  {
+    "sessao": 162,
+    "data": "2026-11-19",
+    "inicio": "09:10:15",
+    "primeiro_id": 21039,
+    "temas": {
+      "carinho": 3,
+      "humor": 3
+    },
+    "autores": {
+      "Larissa": 16,
+      "Erick": 10
+    },
+    "fotos": [
+      "00021057-PHOTO-2026-11-19-09-22-47.jpg"
+    ],
+    "fim": "09:43:26",
+    "ultimo_id": 21064
+  },
+  {
+    "sessao": 163,
+    "data": "2026-11-19",
+    "inicio": "10:39:33",
+    "primeiro_id": 21065,
+    "temas": {
+      "carinho": 3,
+      "encontro_planos": 1,
+      "humor": 3,
+      "amor": 2,
+      "familia": 1
+    },
+    "autores": {
+      "Erick": 37,
+      "Larissa": 46
+    },
+    "fotos": [
+      "00021100-PHOTO-2026-11-19-11-14-02.jpg",
+      "00021124-PHOTO-2026-11-19-11-38-44.jpg"
+    ],
+    "fim": "12:04:15",
+    "ultimo_id": 21147
+  },
+  {
+    "sessao": 164,
+    "data": "2026-11-19",
+    "inicio": "12:54:51",
+    "primeiro_id": 21148,
+    "temas": {
+      "carinho": 2,
+      "cotidiano": 1,
+      "amor": 1
+    },
+    "autores": {
+      "Erick": 6,
+      "Larissa": 5
+    },
+    "fotos": [],
+    "fim": "12:55:40",
+    "ultimo_id": 21158
+  },
+  {
+    "sessao": 165,
+    "data": "2026-11-19",
+    "inicio": "13:31:34",
+    "primeiro_id": 21159,
+    "temas": {
+      "carinho": 2,
+      "amor": 1,
+      "cotidiano": 1
+    },
+    "autores": {
+      "Larissa": 7,
+      "Erick": 3
+    },
+    "fotos": [],
+    "fim": "14:04:26",
+    "ultimo_id": 21168
+  },
+  {
+    "sessao": 166,
+    "data": "2026-11-19",
+    "inicio": "15:29:15",
+    "primeiro_id": 21169,
+    "temas": {
+      "humor": 6,
+      "carinho": 5,
+      "amor": 5,
+      "encontro_planos": 2,
+      "cotidiano": 1,
+      "fe": 2
+    },
+    "autores": {
+      "Erick": 37,
+      "Larissa": 52
+    },
+    "fotos": [
+      "00021182-PHOTO-2026-11-19-15-32-17.jpg",
+      "00021194-PHOTO-2026-11-19-15-51-44.jpg",
+      "00021248-PHOTO-2026-11-19-16-05-46.jpg"
+    ],
+    "fim": "16:20:59",
+    "ultimo_id": 21257
+  },
+  {
+    "sessao": 167,
+    "data": "2026-11-19",
+    "inicio": "17:11:20",
+    "primeiro_id": 21258,
+    "temas": {
+      "humor": 1
+    },
+    "autores": {
+      "Larissa": 3
+    },
+    "fotos": [
+      "00021263-PHOTO-2026-11-19-17-11-20.jpg"
+    ],
+    "fim": "17:11:40",
+    "ultimo_id": 21260
+  },
+  {
+    "sessao": 168,
+    "data": "2026-11-19",
+    "inicio": "17:55:18",
+    "primeiro_id": 21261,
+    "temas": {},
+    "autores": {
+      "Erick": 5,
+      "Larissa": 4
+    },
+    "fotos": [],
+    "fim": "18:32:43",
+    "ultimo_id": 21269
+  },
+  {
+    "sessao": 169,
+    "data": "2026-11-19",
+    "inicio": "22:19:49",
+    "primeiro_id": 21270,
+    "temas": {
+      "free_fire": 2,
+      "humor": 1
+    },
+    "autores": {
+      "Larissa": 11,
+      "Erick": 4
+    },
+    "fotos": [],
+    "fim": "22:30:05",
+    "ultimo_id": 21284
+  },
+  {
+    "sessao": 170,
+    "data": "2026-11-19",
+    "inicio": "23:06:20",
+    "primeiro_id": 21285,
+    "temas": {
+      "cotidiano": 2,
+      "amor": 1,
+      "carinho": 1
+    },
+    "autores": {
+      "Erick": 2
+    },
+    "fotos": [],
+    "fim": "23:06:40",
+    "ultimo_id": 21286
+  },
+  {
+    "sessao": 171,
+    "data": "2026-11-20",
+    "inicio": "00:38:47",
+    "primeiro_id": 21287,
+    "temas": {
+      "carinho": 1,
+      "encontro_planos": 2,
+      "cotidiano": 3,
+      "familia": 1,
+      "amor": 1
+    },
+    "autores": {
+      "Larissa": 17,
+      "Erick": 14
+    },
+    "fotos": [],
+    "fim": "00:45:42",
+    "ultimo_id": 21317
+  },
+  {
+    "sessao": 172,
+    "data": "2026-11-20",
+    "inicio": "09:01:45",
+    "primeiro_id": 21318,
+    "temas": {
+      "carinho": 2,
+      "amor": 2,
+      "cotidiano": 1
+    },
+    "autores": {
+      "Larissa": 3,
+      "Erick": 6
+    },
+    "fotos": [],
+    "fim": "09:23:10",
+    "ultimo_id": 21326
+  },
+  {
+    "sessao": 173,
+    "data": "2026-11-20",
+    "inicio": "10:57:47",
+    "primeiro_id": 21327,
+    "temas": {},
+    "autores": {
+      "Larissa": 9
+    },
+    "fotos": [],
+    "fim": "11:02:16",
+    "ultimo_id": 21335
+  },
+  {
+    "sessao": 174,
+    "data": "2026-11-20",
+    "inicio": "11:58:21",
+    "primeiro_id": 21336,
+    "temas": {
+      "fe": 1
+    },
+    "autores": {
+      "Erick": 3,
+      "Larissa": 4
+    },
+    "fotos": [],
+    "fim": "12:08:24",
+    "ultimo_id": 21342
+  },
+  {
+    "sessao": 175,
+    "data": "2026-11-20",
+    "inicio": "12:55:51",
+    "primeiro_id": 21343,
+    "temas": {
+      "cotidiano": 1
+    },
+    "autores": {
+      "Erick": 5
+    },
+    "fotos": [],
+    "fim": "12:56:17",
+    "ultimo_id": 21347
+  },
+  {
+    "sessao": 176,
+    "data": "2026-11-20",
+    "inicio": "14:19:17",
+    "primeiro_id": 21348,
+    "temas": {},
+    "autores": {
+      "Erick": 4
+    },
+    "fotos": [
+      "00021353-PHOTO-2026-11-20-14-19-17.jpg"
+    ],
+    "fim": "14:20:16",
+    "ultimo_id": 21351
+  },
+  {
+    "sessao": 177,
+    "data": "2026-11-20",
+    "inicio": "15:25:02",
+    "primeiro_id": 21352,
+    "temas": {
+      "free_fire": 1,
+      "carinho": 3,
+      "amor": 2
+    },
+    "autores": {
+      "Larissa": 39,
+      "Erick": 28
+    },
+    "fotos": [],
+    "fim": "15:44:26",
+    "ultimo_id": 21418
+  },
+  {
+    "sessao": 178,
+    "data": "2026-11-20",
+    "inicio": "20:58:59",
+    "primeiro_id": 21419,
+    "temas": {
+      "carinho": 2,
+      "cotidiano": 1
+    },
+    "autores": {
+      "Erick": 4
+    },
+    "fotos": [
+      "00021427-PHOTO-2026-11-20-21-05-12.jpg"
+    ],
+    "fim": "21:05:12",
+    "ultimo_id": 21422
+  },
+  {
+    "sessao": 179,
+    "data": "2026-11-20",
+    "inicio": "22:16:51",
+    "primeiro_id": 21423,
+    "temas": {
+      "cotidiano": 3,
+      "amor": 2,
+      "carinho": 3,
+      "humor": 1,
+      "fe": 1
+    },
+    "autores": {
+      "Erick": 8,
+      "Larissa": 7
+    },
+    "fotos": [],
+    "fim": "22:40:30",
+    "ultimo_id": 21437
+  },
+  {
+    "sessao": 180,
+    "data": "2026-11-20",
+    "inicio": "23:29:31",
+    "primeiro_id": 21438,
+    "temas": {
+      "humor": 1,
+      "foto": 2,
+      "carinho": 1,
+      "free_fire": 1,
+      "amor": 1
+    },
+    "autores": {
+      "Larissa": 14,
+      "Erick": 20
+    },
+    "fotos": [],
+    "fim": "23:59:44",
+    "ultimo_id": 21471
+  },
+  {
+    "sessao": 181,
+    "data": "2026-11-21",
+    "inicio": "00:00:50",
+    "primeiro_id": 21472,
+    "temas": {
+      "cotidiano": 2,
+      "amor": 1
+    },
+    "autores": {
+      "Erick": 27,
+      "Larissa": 4
+    },
+    "fotos": [],
+    "fim": "00:30:19",
+    "ultimo_id": 21502
+  },
+  {
+    "sessao": 182,
+    "data": "2026-11-21",
+    "inicio": "07:33:59",
+    "primeiro_id": 21503,
+    "temas": {
+      "cotidiano": 2,
+      "amor": 1,
+      "carinho": 1
+    },
+    "autores": {
+      "Erick": 5
+    },
+    "fotos": [],
+    "fim": "07:35:15",
+    "ultimo_id": 21507
+  },
+  {
+    "sessao": 183,
+    "data": "2026-11-21",
+    "inicio": "08:26:21",
+    "primeiro_id": 21508,
+    "temas": {},
+    "autores": {
+      "Erick": 4
+    },
+    "fotos": [],
+    "fim": "08:50:57",
+    "ultimo_id": 21511
+  },
+  {
+    "sessao": 184,
+    "data": "2026-11-21",
+    "inicio": "09:28:45",
+    "primeiro_id": 21512,
+    "temas": {},
+    "autores": {
+      "Erick": 3
+    },
+    "fotos": [],
+    "fim": "09:32:16",
+    "ultimo_id": 21514
+  },
+  {
+    "sessao": 185,
+    "data": "2026-11-21",
+    "inicio": "10:50:20",
+    "primeiro_id": 21515,
+    "temas": {},
+    "autores": {
+      "Erick": 5
+    },
+    "fotos": [],
+    "fim": "10:50:55",
+    "ultimo_id": 21519
+  },
+  {
+    "sessao": 186,
+    "data": "2026-11-21",
+    "inicio": "12:27:30",
+    "primeiro_id": 21520,
+    "temas": {},
+    "autores": {
+      "Erick": 8
+    },
+    "fotos": [],
+    "fim": "12:47:38",
+    "ultimo_id": 21527
+  },
+  {
+    "sessao": 187,
+    "data": "2026-11-21",
+    "inicio": "14:31:26",
+    "primeiro_id": 21528,
+    "temas": {
+      "fe": 1,
+      "amor": 1
+    },
+    "autores": {
+      "Erick": 13
+    },
+    "fotos": [],
+    "fim": "14:34:00",
+    "ultimo_id": 21540
+  },
+  {
+    "sessao": 188,
+    "data": "2026-11-21",
+    "inicio": "15:36:13",
+    "primeiro_id": 21541,
+    "temas": {},
+    "autores": {
+      "Erick": 1
+    },
+    "fotos": [],
+    "fim": "15:36:13",
+    "ultimo_id": 21541
+  },
+  {
+    "sessao": 189,
+    "data": "2026-11-21",
+    "inicio": "17:02:59",
+    "primeiro_id": 21542,
+    "temas": {},
+    "autores": {
+      "Erick": 7
+    },
+    "fotos": [],
+    "fim": "17:03:25",
+    "ultimo_id": 21548
+  },
+  {
+    "sessao": 190,
+    "data": "2026-11-21",
+    "inicio": "17:52:35",
+    "primeiro_id": 21549,
+    "temas": {},
+    "autores": {
+      "Erick": 1
+    },
+    "fotos": [],
+    "fim": "17:52:35",
+    "ultimo_id": 21549
+  },
+  {
+    "sessao": 191,
+    "data": "2026-11-21",
+    "inicio": "18:26:07",
+    "primeiro_id": 21550,
+    "temas": {},
+    "autores": {
+      "Erick": 3
+    },
+    "fotos": [],
+    "fim": "18:26:48",
+    "ultimo_id": 21552
+  },
+  {
+    "sessao": 192,
+    "data": "2026-11-21",
+    "inicio": "19:09:32",
+    "primeiro_id": 21553,
+    "temas": {},
+    "autores": {
+      "Erick": 2
+    },
+    "fotos": [],
+    "fim": "19:35:07",
+    "ultimo_id": 21554
+  },
+  {
+    "sessao": 193,
+    "data": "2026-11-23",
+    "inicio": "08:45:33",
+    "primeiro_id": 21555,
+    "temas": {},
+    "autores": {
+      "Larissa": 2
+    },
+    "fotos": [],
+    "fim": "08:46:08",
+    "ultimo_id": 21556
+  },
+  {
+    "sessao": 194,
+    "data": "2026-11-23",
+    "inicio": "09:37:36",
+    "primeiro_id": 21557,
+    "temas": {
+      "carinho": 8,
+      "humor": 13,
+      "encontro_planos": 2,
+      "cotidiano": 4,
+      "fe": 2,
+      "foto": 1,
+      "amor": 2
+    },
+    "autores": {
+      "Erick": 100,
+      "Larissa": 74
+    },
+    "fotos": [
+      "00021622-PHOTO-2026-11-23-09-51-40.jpg"
+    ],
+    "fim": "10:11:55",
+    "ultimo_id": 21730
+  },
+  {
+    "sessao": 195,
+    "data": "2026-11-23",
+    "inicio": "11:09:22",
+    "primeiro_id": 21731,
+    "temas": {
+      "humor": 1
+    },
+    "autores": {
+      "Larissa": 5,
+      "Erick": 4
+    },
+    "fotos": [
+      "00021741-PHOTO-2026-11-23-11-13-17.jpg"
+    ],
+    "fim": "11:21:29",
+    "ultimo_id": 21739
+  },
+  {
+    "sessao": 196,
+    "data": "2026-11-23",
+    "inicio": "12:25:31",
+    "primeiro_id": 21740,
+    "temas": {
+      "cotidiano": 3,
+      "humor": 6,
+      "familia": 1,
+      "amor": 2,
+      "carinho": 1
+    },
+    "autores": {
+      "Larissa": 26,
+      "Erick": 50
+    },
+    "fotos": [
+      "00021756-PHOTO-2026-11-23-12-34-27.jpg"
+    ],
+    "fim": "12:39:50",
+    "ultimo_id": 21815
+  },
+  {
+    "sessao": 197,
+    "data": "2026-11-23",
+    "inicio": "13:47:32",
+    "primeiro_id": 21816,
+    "temas": {
+      "humor": 1
+    },
+    "autores": {
+      "Erick": 5
+    },
+    "fotos": [
+      "00021821-PHOTO-2026-11-23-13-47-32.jpg"
+    ],
+    "fim": "13:47:49",
+    "ultimo_id": 21820
+  },
+  {
+    "sessao": 198,
+    "data": "2026-11-23",
+    "inicio": "14:29:17",
+    "primeiro_id": 21821,
+    "temas": {
+      "carinho": 10,
+      "encontro_planos": 2,
+      "amor": 6,
+      "humor": 11,
+      "cotidiano": 7,
+      "foto": 2,
+      "fe": 2,
+      "gostamo": 1,
+      "free_fire": 3
+    },
+    "autores": {
+      "Erick": 183,
+      "Larissa": 125
+    },
+    "fotos": [
+      "00021865-PHOTO-2026-11-23-14-49-20.jpg",
+      "00022095-PHOTO-2026-11-23-15-59-48.jpg"
+    ],
+    "fim": "16:06:00",
+    "ultimo_id": 22128
+  },
+  {
+    "sessao": 199,
+    "data": "2026-11-23",
+    "inicio": "19:22:10",
+    "primeiro_id": 22129,
+    "temas": {
+      "aniversario": 13,
+      "fe": 13,
+      "familia": 7,
+      "humor": 45,
+      "foto": 7,
+      "encontro_planos": 3,
+      "cotidiano": 2,
+      "free_fire": 4,
+      "carinho": 5,
+      "amor": 3,
+      "gostamo": 1,
+      "coracao": 1
+    },
+    "autores": {
+      "Erick": 482,
+      "Larissa": 334
+    },
+    "fotos": [
+      "00022195-PHOTO-2026-11-23-19-40-07.jpg",
+      "00022249-PHOTO-2026-11-23-19-47-03.jpg",
+      "00022263-PHOTO-2026-11-23-19-49-10.jpg",
+      "00022401-PHOTO-2026-11-23-20-06-48.jpg",
+      "00022561-PHOTO-2026-11-23-20-43-26.jpg",
+      "00022915-PHOTO-2026-11-23-23-33-39.jpg"
+    ],
+    "fim": "23:59:56",
+    "ultimo_id": 22944
+  },
+  {
+    "sessao": 200,
+    "data": "2026-11-24",
+    "inicio": "00:00:20",
+    "primeiro_id": 22945,
+    "temas": {
+      "humor": 69,
+      "carinho": 17,
+      "fe": 12,
+      "foto": 8,
+      "familia": 4,
+      "cotidiano": 10,
+      "amor": 10,
+      "encontro_planos": 3,
+      "gostamo": 1,
+      "coracao": 4,
+      "aniversario": 1
+    },
+    "autores": {
+      "Erick": 432,
+      "Larissa": 342
+    },
+    "fotos": [],
+    "fim": "02:12:51",
+    "ultimo_id": 23718
+  },
+  {
+    "sessao": 201,
+    "data": "2026-11-24",
+    "inicio": "08:20:47",
+    "primeiro_id": 23719,
+    "temas": {
+      "amor": 1,
+      "carinho": 1,
+      "fe": 1,
+      "cotidiano": 1
+    },
+    "autores": {
+      "Erick": 1
+    },
+    "fotos": [],
+    "fim": "08:20:47",
+    "ultimo_id": 23719
+  },
+  {
+    "sessao": 202,
+    "data": "2026-11-24",
+    "inicio": "09:00:16",
+    "primeiro_id": 23720,
+    "temas": {
+      "carinho": 12,
+      "cotidiano": 2,
+      "amor": 5,
+      "fe": 4,
+      "humor": 19,
+      "foto": 6,
+      "encontro_planos": 1
+    },
+    "autores": {
+      "Larissa": 74,
+      "Erick": 103
+    },
+    "fotos": [
+      "00023743-PHOTO-2026-11-24-09-59-13.jpg"
+    ],
+    "fim": "10:31:30",
+    "ultimo_id": 23896
+  },
+  {
+    "sessao": 203,
+    "data": "2026-11-24",
+    "inicio": "11:56:08",
+    "primeiro_id": 23897,
+    "temas": {
+      "humor": 26,
+      "cotidiano": 7,
+      "carinho": 5,
+      "amor": 7,
+      "fe": 1,
+      "familia": 3
+    },
+    "autores": {
+      "Erick": 151,
+      "Larissa": 111
+    },
+    "fotos": [
+      "00023905-PHOTO-2026-11-24-11-56-33.jpg",
+      "00023908-PHOTO-2026-11-24-11-57-30.jpg",
+      "00023935-PHOTO-2026-11-24-12-05-16.jpg",
+      "00024028-PHOTO-2026-11-24-12-44-18.jpg",
+      "00024058-PHOTO-2026-11-24-12-49-30.jpg",
+      "00024141-PHOTO-2026-11-24-13-10-16.jpg",
+      "00024143-PHOTO-2026-11-24-13-14-10.jpg"
+    ],
+    "fim": "13:29:34",
+    "ultimo_id": 24158
+  },
+  {
+    "sessao": 204,
+    "data": "2026-11-24",
+    "inicio": "14:03:54",
+    "primeiro_id": 24159,
+    "temas": {},
+    "autores": {
+      "Larissa": 2
+    },
+    "fotos": [],
+    "fim": "14:04:01",
+    "ultimo_id": 24160
+  },
+  {
+    "sessao": 205,
+    "data": "2026-11-24",
+    "inicio": "14:58:10",
+    "primeiro_id": 24161,
+    "temas": {
+      "humor": 8,
+      "amor": 3,
+      "cotidiano": 1,
+      "foto": 2
+    },
+    "autores": {
+      "Erick": 64,
+      "Larissa": 46
+    },
+    "fotos": [
+      "00024172-PHOTO-2026-11-24-14-59-12.jpg",
+      "00024177-PHOTO-2026-11-24-15-04-29.jpg",
+      "00024216-PHOTO-2026-11-24-15-45-27.jpg",
+      "00024256-PHOTO-2026-11-24-15-52-03.jpg"
+    ],
+    "fim": "15:55:58",
+    "ultimo_id": 24270
+  },
+  {
+    "sessao": 206,
+    "data": "2026-11-24",
+    "inicio": "16:57:42",
+    "primeiro_id": 24271,
+    "temas": {},
+    "autores": {
+      "Erick": 5
+    },
+    "fotos": [],
+    "fim": "16:58:22",
+    "ultimo_id": 24275
+  },
+  {
+    "sessao": 207,
+    "data": "2026-11-24",
+    "inicio": "17:33:32",
+    "primeiro_id": 24276,
+    "temas": {
+      "carinho": 11,
+      "humor": 28,
+      "foto": 2,
+      "amor": 7,
+      "fe": 5,
+      "coracao": 2,
+      "free_fire": 1
+    },
+    "autores": {
+      "Larissa": 105,
+      "Erick": 130
+    },
+    "fotos": [],
+    "fim": "19:43:55",
+    "ultimo_id": 24510
+  },
+  {
+    "sessao": 208,
+    "data": "2026-11-24",
+    "inicio": "20:26:06",
+    "primeiro_id": 24511,
+    "temas": {
+      "carinho": 14,
+      "cotidiano": 10,
+      "amor": 7,
+      "fe": 3,
+      "coracao": 1,
+      "encontro_planos": 1,
+      "humor": 18
+    },
+    "autores": {
+      "Erick": 127,
+      "Larissa": 97
+    },
+    "fotos": [],
+    "fim": "22:09:39",
+    "ultimo_id": 24734
+  },
+  {
+    "sessao": 209,
+    "data": "2026-11-25",
+    "inicio": "04:55:43",
+    "primeiro_id": 24735,
+    "temas": {
+      "cotidiano": 1
+    },
+    "autores": {
+      "Erick": 1
+    },
+    "fotos": [],
+    "fim": "04:55:43",
+    "ultimo_id": 24735
+  },
+  {
+    "sessao": 210,
+    "data": "2026-11-25",
+    "inicio": "05:28:22",
+    "primeiro_id": 24736,
+    "temas": {
+      "cotidiano": 1,
+      "amor": 1,
+      "carinho": 1
+    },
+    "autores": {
+      "Erick": 3
+    },
+    "fotos": [],
+    "fim": "05:28:46",
+    "ultimo_id": 24738
+  },
+  {
+    "sessao": 211,
+    "data": "2026-11-25",
+    "inicio": "09:25:45",
+    "primeiro_id": 24739,
+    "temas": {
+      "cotidiano": 6,
+      "amor": 6,
+      "carinho": 7,
+      "humor": 5,
+      "fe": 1
+    },
+    "autores": {
+      "Erick": 57,
+      "Larissa": 40
+    },
+    "fotos": [
+      "00024775-PHOTO-2026-11-25-10-04-15.jpg",
+      "00024827-PHOTO-2026-11-25-10-08-28.jpg"
+    ],
+    "fim": "10:09:41",
+    "ultimo_id": 24835
+  },
+  {
+    "sessao": 212,
+    "data": "2026-11-25",
+    "inicio": "11:41:04",
+    "primeiro_id": 24836,
+    "temas": {
+      "foto": 12,
+      "carinho": 27,
+      "humor": 54,
+      "amor": 14,
+      "encontro_planos": 9,
+      "coracao": 6,
+      "cotidiano": 9,
+      "fe": 6,
+      "familia": 2,
+      "free_fire": 8
+    },
+    "autores": {
+      "Larissa": 321,
+      "Erick": 474
+    },
+    "fotos": [
+      "00024901-PHOTO-2026-11-25-12-14-57.jpg",
+      "00024945-PHOTO-2026-11-25-12-29-42.jpg",
+      "00024958-PHOTO-2026-11-25-12-31-54.jpg",
+      "00025156-PHOTO-2026-11-25-15-09-51.jpg",
+      "00025158-PHOTO-2026-11-25-15-23-21.jpg",
+      "00025239-PHOTO-2026-11-25-16-47-10.jpg",
+      "00025259-PHOTO-2026-11-25-16-53-10.jpg",
+      "00025360-PHOTO-2026-11-25-17-52-08.jpg",
+      "00025465-PHOTO-2026-11-25-18-11-05.jpg"
+    ],
+    "fim": "19:39:37",
+    "ultimo_id": 25630
+  },
+  {
+    "sessao": 213,
+    "data": "2026-11-25",
+    "inicio": "22:07:41",
+    "primeiro_id": 25631,
+    "temas": {
+      "humor": 19,
+      "fe": 4,
+      "free_fire": 1,
+      "encontro_planos": 2,
+      "cotidiano": 1,
+      "carinho": 4,
+      "gostamo": 1,
+      "amor": 1,
+      "aniversario": 3,
+      "coracao": 1
+    },
+    "autores": {
+      "Erick": 170,
+      "Larissa": 99
+    },
+    "fotos": [
+      "00025641-PHOTO-2026-11-25-22-09-52.jpg",
+      "00025728-PHOTO-2026-11-25-23-27-43.jpg"
+    ],
+    "fim": "23:59:46",
+    "ultimo_id": 25899
+  },
+  {
+    "sessao": 214,
+    "data": "2026-11-26",
+    "inicio": "00:00:02",
+    "primeiro_id": 25900,
+    "temas": {
+      "carinho": 35,
+      "humor": 44,
+      "fe": 8,
+      "amor": 11,
+      "aniversario": 3,
+      "free_fire": 4,
+      "encontro_planos": 4,
+      "familia": 1,
+      "coracao": 1,
+      "cotidiano": 8,
+      "foto": 2
+    },
+    "autores": {
+      "Erick": 387,
+      "Larissa": 230
+    },
+    "fotos": [],
+    "fim": "01:41:13",
+    "ultimo_id": 26516
+  },
+  {
+    "sessao": 215,
+    "data": "2026-11-26",
+    "inicio": "08:47:47",
+    "primeiro_id": 26517,
+    "temas": {
+      "carinho": 10,
+      "fe": 2,
+      "cotidiano": 3,
+      "amor": 6,
+      "humor": 1
+    },
+    "autores": {
+      "Erick": 53,
+      "Larissa": 40
+    },
+    "fotos": [],
+    "fim": "09:52:46",
+    "ultimo_id": 26609
+  },
+  {
+    "sessao": 216,
+    "data": "2026-11-26",
+    "inicio": "10:23:08",
+    "primeiro_id": 26610,
+    "temas": {
+      "amor": 2,
+      "carinho": 5,
+      "humor": 2,
+      "foto": 1,
+      "encontro_planos": 1
+    },
+    "autores": {
+      "Larissa": 22
+    },
+    "fotos": [
+      "00026635-PHOTO-2026-11-26-10-50-13.jpg"
+    ],
+    "fim": "10:51:12",
+    "ultimo_id": 26631
+  },
+  {
+    "sessao": 217,
+    "data": "2026-11-26",
+    "inicio": "11:57:02",
+    "primeiro_id": 26632,
+    "temas": {
+      "carinho": 11,
+      "fe": 5,
+      "amor": 7,
+      "cotidiano": 5,
+      "humor": 18,
+      "foto": 2,
+      "encontro_planos": 4,
+      "free_fire": 4
+    },
+    "autores": {
+      "Larissa": 100,
+      "Erick": 135
+    },
+    "fotos": [],
+    "fim": "12:56:43",
+    "ultimo_id": 26866
+  },
+  {
+    "sessao": 218,
+    "data": "2026-11-26",
+    "inicio": "14:29:35",
+    "primeiro_id": 26867,
+    "temas": {
+      "carinho": 1,
+      "amor": 1
+    },
+    "autores": {
+      "Erick": 1,
+      "Larissa": 5
+    },
+    "fotos": [],
+    "fim": "13:55:17",
+    "ultimo_id": 26872
+  },
+  {
+    "sessao": 219,
+    "data": "2026-11-26",
+    "inicio": "15:50:50",
+    "primeiro_id": 26873,
+    "temas": {
+      "carinho": 14,
+      "cotidiano": 1,
+      "humor": 8,
+      "amor": 4,
+      "foto": 1,
+      "aniversario": 1
+    },
+    "autores": {
+      "Erick": 92,
+      "Larissa": 70
+    },
+    "fotos": [],
+    "fim": "16:36:20",
+    "ultimo_id": 27034
+  },
+  {
+    "sessao": 220,
+    "data": "2026-11-26",
+    "inicio": "17:22:02",
+    "primeiro_id": 27035,
+    "temas": {
+      "humor": 36,
+      "fe": 8,
+      "carinho": 16,
+      "amor": 5,
+      "cotidiano": 3,
+      "free_fire": 3,
+      "foto": 7,
+      "familia": 1
+    },
+    "autores": {
+      "Erick": 188,
+      "Larissa": 162
+    },
+    "fotos": [
+      "00027071-PHOTO-2026-11-26-17-27-14.jpg",
+      "00027269-PHOTO-2026-11-26-18-49-58.jpg",
+      "00027333-PHOTO-2026-11-26-20-13-26.jpg",
+      "00027344-PHOTO-2026-11-26-20-39-30.jpg",
+      "00027347-PHOTO-2026-11-26-20-50-30.jpg",
+      "00027383-PHOTO-2026-11-26-21-27-25.jpg",
+      "00027386-PHOTO-2026-11-26-21-38-48.jpg"
+    ],
+    "fim": "21:41:14",
+    "ultimo_id": 27384
+  },
+  {
+    "sessao": 221,
+    "data": "2026-11-26",
+    "inicio": "22:20:27",
+    "primeiro_id": 27385,
+    "temas": {
+      "amor": 6,
+      "cotidiano": 5,
+      "carinho": 16,
+      "fe": 3,
+      "humor": 13,
+      "coracao": 2,
+      "aniversario": 1
+    },
+    "autores": {
+      "Erick": 121,
+      "Larissa": 71
+    },
+    "fotos": [],
+    "fim": "23:56:13",
+    "ultimo_id": 27576
+  },
+  {
+    "sessao": 222,
+    "data": "2026-11-27",
+    "inicio": "00:03:09",
+    "primeiro_id": 27577,
+    "temas": {
+      "amor": 10,
+      "humor": 49,
+      "cotidiano": 13,
+      "carinho": 36,
+      "encontro_planos": 3,
+      "fe": 6,
+      "familia": 2,
+      "foto": 6,
+      "coracao": 1
+    },
+    "autores": {
+      "Erick": 386,
+      "Larissa": 273
+    },
+    "fotos": [],
+    "fim": "02:04:04",
+    "ultimo_id": 28235
+  },
+  {
+    "sessao": 223,
+    "data": "2026-11-27",
+    "inicio": "08:26:20",
+    "primeiro_id": 28236,
+    "temas": {
+      "carinho": 1,
+      "amor": 1,
+      "foto": 1
+    },
+    "autores": {
+      "Erick": 8
+    },
+    "fotos": [],
+    "fim": "08:50:53",
+    "ultimo_id": 28243
+  },
+  {
+    "sessao": 224,
+    "data": "2026-11-27",
+    "inicio": "10:17:07",
+    "primeiro_id": 28244,
+    "temas": {
+      "carinho": 9,
+      "amor": 4,
+      "humor": 12,
+      "fe": 1,
+      "cotidiano": 1
+    },
+    "autores": {
+      "Larissa": 45,
+      "Erick": 51
+    },
+    "fotos": [
+      "00028342-PHOTO-2026-11-27-11-07-52.jpg"
+    ],
+    "fim": "11:08:11",
+    "ultimo_id": 28339
+  },
+  {
+    "sessao": 225,
+    "data": "2026-11-27",
+    "inicio": "11:43:28",
+    "primeiro_id": 28340,
+    "temas": {
+      "carinho": 17,
+      "coracao": 1,
+      "foto": 2,
+      "humor": 29,
+      "amor": 7,
+      "free_fire": 5,
+      "encontro_planos": 4,
+      "familia": 1,
+      "fe": 1,
+      "cotidiano": 1
+    },
+    "autores": {
+      "Larissa": 176,
+      "Erick": 216
+    },
+    "fotos": [
+      "00028410-PHOTO-2026-11-27-12-48-35.jpg",
+      "00028607-PHOTO-2026-11-27-14-08-45.jpg",
+      "00028673-PHOTO-2026-11-27-14-19-25.jpg"
+    ],
+    "fim": "14:27:57",
+    "ultimo_id": 28731
+  },
+  {
+    "sessao": 226,
+    "data": "2026-11-27",
+    "inicio": "14:59:09",
+    "primeiro_id": 28732,
+    "temas": {
+      "free_fire": 14,
+      "humor": 6,
+      "carinho": 5,
+      "cotidiano": 2,
+      "amor": 2,
+      "coracao": 1
+    },
+    "autores": {
+      "Erick": 80,
+      "Larissa": 60
+    },
+    "fotos": [],
+    "fim": "17:02:11",
+    "ultimo_id": 28871
+  },
+  {
+    "sessao": 227,
+    "data": "2026-11-27",
+    "inicio": "17:38:07",
+    "primeiro_id": 28872,
+    "temas": {},
+    "autores": {
+      "Erick": 8,
+      "Larissa": 4
+    },
+    "fotos": [],
+    "fim": "17:50:12",
+    "ultimo_id": 28883
+  },
+  {
+    "sessao": 228,
+    "data": "2026-11-27",
+    "inicio": "19:07:16",
+    "primeiro_id": 28884,
+    "temas": {
+      "fe": 10,
+      "amor": 16,
+      "humor": 48,
+      "carinho": 30,
+      "coracao": 2,
+      "aniversario": 4,
+      "cotidiano": 19,
+      "free_fire": 3,
+      "foto": 5,
+      "encontro_planos": 3
+    },
+    "autores": {
+      "Larissa": 494,
+      "Erick": 696
+    },
+    "fotos": [
+      "00029043-PHOTO-2026-11-27-19-47-16.jpg",
+      "00029047-PHOTO-2026-11-27-19-47-44.jpg"
+    ],
+    "fim": "23:10:10",
+    "ultimo_id": 30073
+  },
+  {
+    "sessao": 229,
+    "data": "2026-11-28",
+    "inicio": "06:59:23",
+    "primeiro_id": 30074,
+    "temas": {},
+    "autores": {
+      "Erick": 1
+    },
+    "fotos": [],
+    "fim": "06:59:23",
+    "ultimo_id": 30074
+  },
+  {
+    "sessao": 230,
+    "data": "2026-11-28",
+    "inicio": "08:27:08",
+    "primeiro_id": 30075,
+    "temas": {
+      "coracao": 2,
+      "fe": 5,
+      "cotidiano": 4,
+      "humor": 12,
+      "carinho": 23,
+      "amor": 5,
+      "aniversario": 1,
+      "encontro_planos": 1,
+      "foto": 4
+    },
+    "autores": {
+      "Erick": 151,
+      "Larissa": 85
+    },
+    "fotos": [
+      "00030315-PHOTO-2026-11-28-09-58-30.jpg"
+    ],
+    "fim": "09:58:38",
+    "ultimo_id": 30310
+  },
+  {
+    "sessao": 231,
+    "data": "2026-11-28",
+    "inicio": "10:34:19",
+    "primeiro_id": 30311,
+    "temas": {
+      "carinho": 34,
+      "humor": 62,
+      "amor": 11,
+      "cotidiano": 9,
+      "foto": 11,
+      "encontro_planos": 3,
+      "fe": 7,
+      "coracao": 1,
+      "free_fire": 1
+    },
+    "autores": {
+      "Larissa": 323,
+      "Erick": 353
+    },
+    "fotos": [
+      "00030473-PHOTO-2026-11-28-11-34-12.jpg",
+      "00030515-PHOTO-2026-11-28-11-41-35.jpg",
+      "00030758-PHOTO-2026-11-28-13-20-29.jpg",
+      "00030882-PHOTO-2026-11-28-14-34-34.jpg",
+      "00030919-PHOTO-2026-11-28-14-41-15.jpg",
+      "00030963-PHOTO-2026-11-28-14-51-50.jpg"
+    ],
+    "fim": "14:56:59",
+    "ultimo_id": 30986
+  },
+  {
+    "sessao": 232,
+    "data": "2026-11-28",
+    "inicio": "16:01:03",
+    "primeiro_id": 30987,
+    "temas": {
+      "familia": 1,
+      "humor": 11,
+      "amor": 3,
+      "carinho": 6,
+      "foto": 2,
+      "fe": 2,
+      "free_fire": 4
+    },
+    "autores": {
+      "Erick": 108,
+      "Larissa": 79
+    },
+    "fotos": [
+      "00031066-PHOTO-2026-11-28-16-29-22.jpg",
+      "00031113-PHOTO-2026-11-28-16-35-46.jpg"
+    ],
+    "fim": "17:17:55",
+    "ultimo_id": 31173
+  },
+  {
+    "sessao": 233,
+    "data": "2026-11-28",
+    "inicio": "18:33:43",
+    "primeiro_id": 31174,
+    "temas": {
+      "carinho": 31,
+      "humor": 41,
+      "foto": 14,
+      "encontro_planos": 3,
+      "amor": 7,
+      "coracao": 3,
+      "fe": 6,
+      "free_fire": 2
+    },
+    "autores": {
+      "Erick": 298,
+      "Larissa": 223
+    },
+    "fotos": [
+      "00031217-PHOTO-2026-11-28-19-39-28.jpg",
+      "00031230-PHOTO-2026-11-28-19-40-49.jpg",
+      "00031278-PHOTO-2026-11-28-20-34-41.jpg",
+      "00031399-PHOTO-2026-11-28-21-21-23.jpg",
+      "00031403-PHOTO-2026-11-28-21-21-49.jpg",
+      "00031417-PHOTO-2026-11-28-21-24-55.jpg",
+      "00031420-PHOTO-2026-11-28-21-27-43.jpg",
+      "00031424-PHOTO-2026-11-28-21-49-23.jpg",
+      "00031472-PHOTO-2026-11-28-22-02-02.jpg",
+      "00031476-PHOTO-2026-11-28-22-03-01.jpg",
+      "00031490-PHOTO-2026-11-28-22-05-40.jpg",
+      "00031511-PHOTO-2026-11-28-22-10-31.jpg",
+      "00031563-PHOTO-2026-11-28-22-17-08.jpg",
+      "00031686-PHOTO-2026-11-28-22-53-38.jpg"
+    ],
+    "fim": "22:58:20",
+    "ultimo_id": 31694
+  },
+  {
+    "sessao": 234,
+    "data": "2026-11-29",
+    "inicio": "00:32:06",
+    "primeiro_id": 31695,
+    "temas": {
+      "carinho": 20,
+      "free_fire": 2,
+      "humor": 43,
+      "amor": 8,
+      "encontro_planos": 3,
+      "cotidiano": 7,
+      "fe": 1
+    },
+    "autores": {
+      "Erick": 216,
+      "Larissa": 175
+    },
+    "fotos": [],
+    "fim": "01:38:28",
+    "ultimo_id": 32085
+  },
+  {
+    "sessao": 235,
+    "data": "2026-11-29",
+    "inicio": "07:39:35",
+    "primeiro_id": 32086,
+    "temas": {
+      "carinho": 3,
+      "amor": 1,
+      "fe": 2
+    },
+    "autores": {
+      "Larissa": 9
+    },
+    "fotos": [
+      "00032100-PHOTO-2026-11-29-07-48-02.jpg"
+    ],
+    "fim": "07:48:02",
+    "ultimo_id": 32094
+  },
+  {
+    "sessao": 236,
+    "data": "2026-11-29",
+    "inicio": "08:48:33",
+    "primeiro_id": 32095,
+    "temas": {
+      "carinho": 15,
+      "cotidiano": 4,
+      "humor": 15,
+      "amor": 6,
+      "encontro_planos": 7
+    },
+    "autores": {
+      "Erick": 86,
+      "Larissa": 54
+    },
+    "fotos": [
+      "00032205-PHOTO-2026-11-29-09-39-42.jpg",
+      "00032232-PHOTO-2026-11-29-09-44-06.jpg"
+    ],
+    "fim": "09:45:06",
+    "ultimo_id": 32234
+  },
+  {
+    "sessao": 237,
+    "data": "2026-11-29",
+    "inicio": "10:18:39",
+    "primeiro_id": 32235,
+    "temas": {
+      "carinho": 11,
+      "humor": 25,
+      "familia": 3,
+      "encontro_planos": 3,
+      "cotidiano": 2,
+      "free_fire": 2,
+      "amor": 4
+    },
+    "autores": {
+      "Larissa": 128,
+      "Erick": 155
+    },
+    "fotos": [
+      "00032259-PHOTO-2026-11-29-10-23-27.jpg",
+      "00032407-PHOTO-2026-11-29-11-04-02.jpg",
+      "00032466-PHOTO-2026-11-29-12-07-24.jpg"
+    ],
+    "fim": "12:52:05",
+    "ultimo_id": 32517
+  },
+  {
+    "sessao": 238,
+    "data": "2026-11-29",
+    "inicio": "13:23:24",
+    "primeiro_id": 32518,
+    "temas": {
+      "humor": 1,
+      "carinho": 1
+    },
+    "autores": {
+      "Erick": 4,
+      "Larissa": 5
+    },
+    "fotos": [],
+    "fim": "13:54:21",
+    "ultimo_id": 32526
+  },
+  {
+    "sessao": 239,
+    "data": "2026-11-29",
+    "inicio": "14:32:29",
+    "primeiro_id": 32527,
+    "temas": {
+      "carinho": 1
+    },
+    "autores": {
+      "Erick": 2
+    },
+    "fotos": [],
+    "fim": "14:34:09",
+    "ultimo_id": 32528
+  },
+  {
+    "sessao": 240,
+    "data": "2026-11-29",
+    "inicio": "17:11:53",
+    "primeiro_id": 32529,
+    "temas": {
+      "humor": 75,
+      "carinho": 81,
+      "cotidiano": 18,
+      "amor": 26,
+      "encontro_planos": 8,
+      "foto": 7,
+      "fe": 8,
+      "coracao": 2
+    },
+    "autores": {
+      "Larissa": 519,
+      "Erick": 657
+    },
+    "fotos": [
+      "00032618-PHOTO-2026-11-29-18-02-28.jpg",
+      "00032636-PHOTO-2026-11-29-18-07-44.jpg",
+      "00032646-PHOTO-2026-11-29-18-09-03.jpg",
+      "00032790-PHOTO-2026-11-29-19-31-46.jpg",
+      "00032811-PHOTO-2026-11-29-19-43-21.jpg",
+      "00033046-PHOTO-2026-11-29-21-06-40.jpg",
+      "00033080-PHOTO-2026-11-29-21-19-25.jpg",
+      "00033567-PHOTO-2026-11-29-23-35-18.jpg"
+    ],
+    "fim": "23:59:45",
+    "ultimo_id": 33704
+  },
+  {
+    "sessao": 241,
+    "data": "2026-11-30",
+    "inicio": "00:00:01",
+    "primeiro_id": 33705,
+    "temas": {
+      "cotidiano": 8,
+      "humor": 14,
+      "carinho": 19,
+      "fe": 4,
+      "foto": 2,
+      "aniversario": 1,
+      "amor": 4,
+      "free_fire": 1
+    },
+    "autores": {
+      "Erick": 111,
+      "Larissa": 95
+    },
+    "fotos": [
+      "00033811-PHOTO-2026-11-30-00-17-38.jpg"
+    ],
+    "fim": "00:36:10",
+    "ultimo_id": 33910
+  },
+  {
+    "sessao": 242,
+    "data": "2026-11-30",
+    "inicio": "05:20:12",
+    "primeiro_id": 33911,
+    "temas": {
+      "amor": 2,
+      "fe": 3,
+      "carinho": 1
+    },
+    "autores": {
+      "Erick": 1,
+      "Larissa": 9
+    },
+    "fotos": [],
+    "fim": "05:57:19",
+    "ultimo_id": 33920
+  },
+  {
+    "sessao": 243,
+    "data": "2026-11-30",
+    "inicio": "08:49:38",
+    "primeiro_id": 33921,
+    "temas": {
+      "carinho": 1
+    },
+    "autores": {
+      "Erick": 5
+    },
+    "fotos": [],
+    "fim": "09:26:45",
+    "ultimo_id": 33925
+  },
+  {
+    "sessao": 244,
+    "data": "2026-11-30",
+    "inicio": "10:10:29",
+    "primeiro_id": 33926,
+    "temas": {
+      "amor": 1
+    },
+    "autores": {
+      "Erick": 3
+    },
+    "fotos": [],
+    "fim": "10:10:40",
+    "ultimo_id": 33928
+  },
+  {
+    "sessao": 245,
+    "data": "2026-11-30",
+    "inicio": "10:44:27",
+    "primeiro_id": 33929,
+    "temas": {
+      "fe": 1
+    },
+    "autores": {
+      "Erick": 5
+    },
+    "fotos": [
+      "00033940-PHOTO-2026-11-30-10-50-21.jpg"
+    ],
+    "fim": "10:50:21",
+    "ultimo_id": 33933
+  },
+  {
+    "sessao": 246,
+    "data": "2026-11-30",
+    "inicio": "11:24:03",
+    "primeiro_id": 33934,
+    "temas": {
+      "amor": 1,
+      "carinho": 1,
+      "cotidiano": 1
+    },
+    "autores": {
+      "Erick": 3
+    },
+    "fotos": [],
+    "fim": "11:24:29",
+    "ultimo_id": 33936
+  },
+  {
+    "sessao": 247,
+    "data": "2026-11-30",
+    "inicio": "11:55:13",
+    "primeiro_id": 33937,
+    "temas": {
+      "humor": 11,
+      "cotidiano": 5,
+      "carinho": 14,
+      "amor": 8,
+      "fe": 2,
+      "coracao": 1,
+      "foto": 4
+    },
+    "autores": {
+      "Larissa": 101,
+      "Erick": 70
+    },
+    "fotos": [
+      "00033985-PHOTO-2026-11-30-12-24-33.jpg",
+      "00034003-PHOTO-2026-11-30-12-37-16.jpg",
+      "00034005-PHOTO-2026-11-30-12-37-36.jpg",
+      "00034006-PHOTO-2026-11-30-12-37-36.jpg",
+      "00034007-PHOTO-2026-11-30-12-37-36.jpg",
+      "00034008-PHOTO-2026-11-30-12-37-36.jpg",
+      "00034009-PHOTO-2026-11-30-12-37-37.jpg",
+      "00034033-PHOTO-2026-11-30-13-04-01.jpg"
+    ],
+    "fim": "13:32:28",
+    "ultimo_id": 34107
+  },
+  {
+    "sessao": 248,
+    "data": "2026-11-30",
+    "inicio": "15:08:38",
+    "primeiro_id": 34108,
+    "temas": {
+      "carinho": 1
+    },
+    "autores": {
+      "Erick": 2
+    },
+    "fotos": [],
+    "fim": "15:08:44",
+    "ultimo_id": 34109
+  },
+  {
+    "sessao": 249,
+    "data": "2026-11-30",
+    "inicio": "17:07:21",
+    "primeiro_id": 34110,
+    "temas": {
+      "carinho": 15,
+      "humor": 28,
+      "foto": 5,
+      "cotidiano": 4,
+      "amor": 6,
+      "fe": 2,
+      "encontro_planos": 1,
+      "free_fire": 1
+    },
+    "autores": {
+      "Larissa": 131,
+      "Erick": 166
+    },
+    "fotos": [
+      "00034187-PHOTO-2026-11-30-17-24-16.jpg",
+      "00034220-PHOTO-2026-11-30-17-33-11.jpg",
+      "00034250-PHOTO-2026-11-30-17-38-44.jpg",
+      "00034409-PHOTO-2026-11-30-18-24-53.jpg"
+    ],
+    "fim": "18:29:32",
+    "ultimo_id": 34406
+  },
+  {
+    "sessao": 250,
+    "data": "2026-11-30",
+    "inicio": "19:03:46",
+    "primeiro_id": 34407,
+    "temas": {
+      "humor": 28,
+      "amor": 5,
+      "carinho": 21,
+      "fe": 4,
+      "cotidiano": 5,
+      "free_fire": 6,
+      "foto": 1
+    },
+    "autores": {
+      "Erick": 209,
+      "Larissa": 133
+    },
+    "fotos": [
+      "00034438-PHOTO-2026-11-30-19-15-34.jpg",
+      "00034447-PHOTO-2026-11-30-19-16-56.jpg",
+      "00034479-PHOTO-2026-11-30-19-27-03.jpg",
+      "00034500-PHOTO-2026-11-30-20-01-21.jpg",
+      "00034536-PHOTO-2026-11-30-20-43-57.jpg",
+      "00034608-PHOTO-2026-11-30-21-03-05.jpg",
+      "00034633-PHOTO-2026-11-30-21-05-31.jpg"
+    ],
+    "fim": "21:18:38",
+    "ultimo_id": 34748
+  },
+  {
+    "sessao": 251,
+    "data": "2026-11-30",
+    "inicio": "22:31:58",
+    "primeiro_id": 34749,
+    "temas": {},
+    "autores": {
+      "Erick": 3
+    },
+    "fotos": [],
+    "fim": "22:38:00",
+    "ultimo_id": 34751
+  },
+  {
+    "sessao": 252,
+    "data": "2026-11-30",
+    "inicio": "23:18:46",
+    "primeiro_id": 34752,
+    "temas": {
+      "carinho": 5,
+      "humor": 1,
+      "foto": 1
+    },
+    "autores": {
+      "Larissa": 11,
+      "Erick": 16
+    },
+    "fotos": [],
+    "fim": "23:45:33",
+    "ultimo_id": 34778
+  },
+  {
+    "sessao": 253,
+    "data": "2026-12-01",
+    "inicio": "04:10:50",
+    "primeiro_id": 34779,
+    "temas": {
+      "amor": 5,
+      "carinho": 6,
+      "humor": 8,
+      "foto": 1,
+      "cotidiano": 1
+    },
+    "autores": {
+      "Erick": 41,
+      "Larissa": 24
+    },
+    "fotos": [],
+    "fim": "04:18:55",
+    "ultimo_id": 34843
+  },
+  {
+    "sessao": 254,
+    "data": "2026-12-01",
+    "inicio": "06:15:33",
+    "primeiro_id": 34844,
+    "temas": {
+      "cotidiano": 1
+    },
+    "autores": {
+      "Larissa": 2
+    },
+    "fotos": [],
+    "fim": "06:15:44",
+    "ultimo_id": 34845
+  },
+  {
+    "sessao": 255,
+    "data": "2026-12-01",
+    "inicio": "07:11:27",
+    "primeiro_id": 34846,
+    "temas": {
+      "humor": 1,
+      "carinho": 2,
+      "fe": 1
+    },
+    "autores": {
+      "Erick": 6,
+      "Larissa": 12
+    },
+    "fotos": [
+      "00034870-PHOTO-2026-12-01-08-26-46.jpg"
+    ],
+    "fim": "08:26:46",
+    "ultimo_id": 34863
+  },
+  {
+    "sessao": 256,
+    "data": "2026-12-01",
+    "inicio": "09:23:07",
+    "primeiro_id": 34864,
+    "temas": {
+      "carinho": 1
+    },
+    "autores": {
+      "Erick": 4
+    },
+    "fotos": [],
+    "fim": "09:23:19",
+    "ultimo_id": 34867
+  },
+  {
+    "sessao": 257,
+    "data": "2026-12-01",
+    "inicio": "11:05:02",
+    "primeiro_id": 34868,
+    "temas": {
+      "carinho": 1,
+      "free_fire": 1
+    },
+    "autores": {
+      "Erick": 3
+    },
+    "fotos": [],
+    "fim": "11:05:24",
+    "ultimo_id": 34870
+  },
+  {
+    "sessao": 258,
+    "data": "2026-12-01",
+    "inicio": "11:47:15",
+    "primeiro_id": 34871,
+    "temas": {
+      "carinho": 11,
+      "humor": 4,
+      "amor": 3,
+      "coracao": 1,
+      "cotidiano": 4,
+      "free_fire": 1,
+      "fe": 1
+    },
+    "autores": {
+      "Erick": 53,
+      "Larissa": 64
+    },
+    "fotos": [
+      "00034886-PHOTO-2026-12-01-11-49-23.jpg",
+      "00034941-PHOTO-2026-12-01-12-20-52.jpg"
+    ],
+    "fim": "13:01:57",
+    "ultimo_id": 34987
+  },
+  {
+    "sessao": 259,
+    "data": "2026-12-01",
+    "inicio": "14:05:26",
+    "primeiro_id": 34988,
+    "temas": {
+      "amor": 1
+    },
+    "autores": {
+      "Erick": 6
+    },
+    "fotos": [],
+    "fim": "14:05:57",
+    "ultimo_id": 34993
+  },
+  {
+    "sessao": 260,
+    "data": "2026-12-01",
+    "inicio": "14:41:35",
+    "primeiro_id": 34994,
+    "temas": {
+      "humor": 1
+    },
+    "autores": {
+      "Erick": 2
+    },
+    "fotos": [
+      "00035001-PHOTO-2026-12-01-14-41-35.jpg"
+    ],
+    "fim": "14:41:37",
+    "ultimo_id": 34995
+  },
+  {
+    "sessao": 261,
+    "data": "2026-12-01",
+    "inicio": "16:33:38",
+    "primeiro_id": 34996,
+    "temas": {
+      "carinho": 21,
+      "humor": 34,
+      "fe": 8,
+      "cotidiano": 4,
+      "amor": 10,
+      "coracao": 1,
+      "foto": 1,
+      "free_fire": 2
+    },
+    "autores": {
+      "Erick": 193,
+      "Larissa": 174
+    },
+    "fotos": [
+      "00035070-PHOTO-2026-12-01-16-58-01.jpg",
+      "00035090-PHOTO-2026-12-01-17-27-30.jpg",
+      "00035122-PHOTO-2026-12-01-17-37-35.jpg",
+      "00035170-PHOTO-2026-12-01-17-51-18.jpg",
+      "00035198-PHOTO-2026-12-01-17-56-31.jpg",
+      "00035216-PHOTO-2026-12-01-17-59-43.jpg",
+      "00035269-PHOTO-2026-12-01-18-15-36.jpg",
+      "00035290-PHOTO-2026-12-01-18-33-23.jpg"
+    ],
+    "fim": "18:41:57",
+    "ultimo_id": 35362
+  },
+  {
+    "sessao": 262,
+    "data": "2026-12-01",
+    "inicio": "19:28:14",
+    "primeiro_id": 35363,
+    "temas": {
+      "fe": 5,
+      "humor": 17,
+      "coracao": 1,
+      "carinho": 19,
+      "amor": 8,
+      "cotidiano": 4,
+      "aniversario": 1,
+      "foto": 3
+    },
+    "autores": {
+      "Erick": 154,
+      "Larissa": 122
+    },
+    "fotos": [
+      "00035378-PHOTO-2026-12-01-19-30-47.jpg",
+      "00035543-PHOTO-2026-12-01-20-12-51.jpg"
+    ],
+    "fim": "20:53:41",
+    "ultimo_id": 35638
+  },
+  {
+    "sessao": 263,
+    "data": "2026-12-01",
+    "inicio": "22:04:23",
+    "primeiro_id": 35639,
+    "temas": {
+      "foto": 1
+    },
+    "autores": {
+      "Erick": 9,
+      "Larissa": 6
+    },
+    "fotos": [
+      "00035646-PHOTO-2026-12-01-22-04-23.jpg",
+      "00035647-PHOTO-2026-12-01-22-11-19.jpg",
+      "00035649-PHOTO-2026-12-01-22-16-23.jpg"
+    ],
+    "fim": "22:31:50",
+    "ultimo_id": 35653
+  },
+  {
+    "sessao": 264,
+    "data": "2026-12-01",
+    "inicio": "23:34:00",
+    "primeiro_id": 35654,
+    "temas": {},
+    "autores": {
+      "Erick": 2,
+      "Larissa": 1
+    },
+    "fotos": [
+      "00035662-PHOTO-2026-12-01-23-45-47.jpg"
+    ],
+    "fim": "23:46:27",
+    "ultimo_id": 35656
+  },
+  {
+    "sessao": 265,
+    "data": "2026-12-02",
+    "inicio": "01:40:38",
+    "primeiro_id": 35657,
+    "temas": {
+      "carinho": 8,
+      "foto": 1,
+      "amor": 4,
+      "humor": 3,
+      "cotidiano": 2
+    },
+    "autores": {
+      "Larissa": 18,
+      "Erick": 16
+    },
+    "fotos": [],
+    "fim": "01:49:23",
+    "ultimo_id": 35690
+  },
+  {
+    "sessao": 266,
+    "data": "2026-12-02",
+    "inicio": "06:11:38",
+    "primeiro_id": 35691,
+    "temas": {},
+    "autores": {
+      "Larissa": 1
+    },
+    "fotos": [],
+    "fim": "06:11:38",
+    "ultimo_id": 35691
+  },
+  {
+    "sessao": 267,
+    "data": "2026-12-02",
+    "inicio": "06:50:46",
+    "primeiro_id": 35692,
+    "temas": {
+      "cotidiano": 3,
+      "carinho": 6,
+      "fe": 2,
+      "amor": 4
+    },
+    "autores": {
+      "Erick": 16,
+      "Larissa": 15
+    },
+    "fotos": [],
+    "fim": "07:24:55",
+    "ultimo_id": 35722
+  },
+  {
+    "sessao": 268,
+    "data": "2026-12-02",
+    "inicio": "08:42:59",
+    "primeiro_id": 35723,
+    "temas": {
+      "carinho": 3,
+      "amor": 2,
+      "fe": 1
+    },
+    "autores": {
+      "Erick": 10
+    },
+    "fotos": [],
+    "fim": "08:46:01",
+    "ultimo_id": 35732
+  },
+  {
+    "sessao": 269,
+    "data": "2026-12-02",
+    "inicio": "09:31:22",
+    "primeiro_id": 35733,
+    "temas": {
+      "amor": 1
+    },
+    "autores": {
+      "Erick": 3
+    },
+    "fotos": [],
+    "fim": "09:31:31",
+    "ultimo_id": 35735
+  },
+  {
+    "sessao": 270,
+    "data": "2026-12-02",
+    "inicio": "10:20:14",
+    "primeiro_id": 35736,
+    "temas": {
+      "humor": 1,
+      "amor": 1,
+      "foto": 1
+    },
+    "autores": {
+      "Erick": 9
+    },
+    "fotos": [],
+    "fim": "10:22:48",
+    "ultimo_id": 35744
+  },
+  {
+    "sessao": 271,
+    "data": "2026-12-02",
+    "inicio": "11:11:27",
+    "primeiro_id": 35745,
+    "temas": {},
+    "autores": {
+      "Erick": 2
+    },
+    "fotos": [
+      "00035752-PHOTO-2026-12-02-11-11-27.jpg",
+      "00035753-PHOTO-2026-12-02-11-33-29.jpg"
+    ],
+    "fim": "11:33:29",
+    "ultimo_id": 35746
+  },
+  {
+    "sessao": 272,
+    "data": "2026-12-02",
+    "inicio": "12:34:33",
+    "primeiro_id": 35747,
+    "temas": {
+      "cotidiano": 1,
+      "carinho": 4,
+      "humor": 2
+    },
+    "autores": {
+      "Larissa": 28
+    },
+    "fotos": [],
+    "fim": "12:50:41",
+    "ultimo_id": 35774
+  },
+  {
+    "sessao": 273,
+    "data": "2026-12-02",
+    "inicio": "15:32:30",
+    "primeiro_id": 35775,
+    "temas": {
+      "humor": 3
+    },
+    "autores": {
+      "Erick": 15
+    },
+    "fotos": [
+      "00035795-PHOTO-2026-12-02-15-35-58.jpg"
+    ],
+    "fim": "15:36:08",
+    "ultimo_id": 35789
+  },
+  {
+    "sessao": 274,
+    "data": "2026-12-02",
+    "inicio": "16:21:11",
+    "primeiro_id": 35790,
+    "temas": {},
+    "autores": {
+      "Erick": 2
+    },
+    "fotos": [],
+    "fim": "16:21:15",
+    "ultimo_id": 35791
+  },
+  {
+    "sessao": 275,
+    "data": "2026-12-02",
+    "inicio": "17:03:44",
+    "primeiro_id": 35792,
+    "temas": {},
+    "autores": {
+      "Erick": 1
+    },
+    "fotos": [],
+    "fim": "17:03:44",
+    "ultimo_id": 35792
+  },
+  {
+    "sessao": 276,
+    "data": "2026-12-02",
+    "inicio": "17:45:41",
+    "primeiro_id": 35793,
+    "temas": {
+      "humor": 7,
+      "cotidiano": 1,
+      "carinho": 6,
+      "free_fire": 3,
+      "foto": 1,
+      "fe": 1,
+      "amor": 2
+    },
+    "autores": {
+      "Larissa": 50,
+      "Erick": 31
+    },
+    "fotos": [
+      "00035825-PHOTO-2026-12-02-18-01-18.jpg",
+      "00035826-PHOTO-2026-12-02-18-01-18.jpg",
+      "00035828-PHOTO-2026-12-02-18-01-50.jpg",
+      "00035830-PHOTO-2026-12-02-18-14-52.jpg"
+    ],
+    "fim": "18:26:20",
+    "ultimo_id": 35873
+  },
+  {
+    "sessao": 277,
+    "data": "2026-12-02",
+    "inicio": "18:57:45",
+    "primeiro_id": 35874,
+    "temas": {
+      "humor": 31,
+      "carinho": 27,
+      "cotidiano": 7,
+      "free_fire": 3,
+      "fe": 3,
+      "amor": 8,
+      "encontro_planos": 2,
+      "coracao": 2,
+      "foto": 1
+    },
+    "autores": {
+      "Larissa": 159,
+      "Erick": 222
+    },
+    "fotos": [
+      "00035890-PHOTO-2026-12-02-19-10-41.jpg",
+      "00035899-PHOTO-2026-12-02-19-13-20.jpg",
+      "00035918-PHOTO-2026-12-02-19-20-38.jpg",
+      "00036079-PHOTO-2026-12-02-20-34-18.jpg",
+      "00036090-PHOTO-2026-12-02-20-36-30.jpg",
+      "00036115-PHOTO-2026-12-02-20-54-25.jpg",
+      "00036163-PHOTO-2026-12-02-21-12-08.jpg",
+      "00036190-PHOTO-2026-12-02-21-14-58.jpg",
+      "00036209-PHOTO-2026-12-02-21-17-45.jpg",
+      "00036245-PHOTO-2026-12-02-21-23-14.jpg"
+    ],
+    "fim": "21:27:24",
+    "ultimo_id": 36254
+  },
+  {
+    "sessao": 278,
+    "data": "2026-12-02",
+    "inicio": "22:21:21",
+    "primeiro_id": 36255,
+    "temas": {
+      "carinho": 2,
+      "free_fire": 1,
+      "foto": 2,
+      "humor": 1,
+      "amor": 1
+    },
+    "autores": {
+      "Larissa": 8,
+      "Erick": 16
+    },
+    "fotos": [],
+    "fim": "22:26:03",
+    "ultimo_id": 36278
+  },
+  {
+    "sessao": 279,
+    "data": "2026-12-02",
+    "inicio": "23:26:19",
+    "primeiro_id": 36279,
+    "temas": {
+      "foto": 1
+    },
+    "autores": {
+      "Larissa": 1,
+      "Erick": 1
+    },
+    "fotos": [],
+    "fim": "23:26:26",
+    "ultimo_id": 36280
+  },
+  {
+    "sessao": 280,
+    "data": "2026-12-03",
+    "inicio": "00:23:32",
+    "primeiro_id": 36281,
+    "temas": {
+      "amor": 12,
+      "humor": 8,
+      "fe": 3,
+      "carinho": 14,
+      "cotidiano": 2
+    },
+    "autores": {
+      "Erick": 73,
+      "Larissa": 64
+    },
+    "fotos": [],
+    "fim": "00:43:28",
+    "ultimo_id": 36417
+  },
+  {
+    "sessao": 281,
+    "data": "2026-12-03",
+    "inicio": "05:01:35",
+    "primeiro_id": 36418,
+    "temas": {},
+    "autores": {
+      "Erick": 1
+    },
+    "fotos": [],
+    "fim": "05:01:35",
+    "ultimo_id": 36418
+  },
+  {
+    "sessao": 282,
+    "data": "2026-12-03",
+    "inicio": "06:11:03",
+    "primeiro_id": 36419,
+    "temas": {
+      "carinho": 2,
+      "fe": 1,
+      "amor": 1
+    },
+    "autores": {
+      "Larissa": 8
+    },
+    "fotos": [],
+    "fim": "06:18:48",
+    "ultimo_id": 36426
+  },
+  {
+    "sessao": 283,
+    "data": "2026-12-03",
+    "inicio": "06:56:30",
+    "primeiro_id": 36427,
+    "temas": {
+      "cotidiano": 1,
+      "carinho": 2,
+      "amor": 1
+    },
+    "autores": {
+      "Larissa": 9
+    },
+    "fotos": [
+      "00036434-PHOTO-2026-12-03-06-56-30.jpg"
+    ],
+    "fim": "07:21:15",
+    "ultimo_id": 36435
+  },
+  {
+    "sessao": 284,
+    "data": "2026-12-03",
+    "inicio": "08:45:47",
+    "primeiro_id": 36436,
+    "temas": {
+      "cotidiano": 1,
+      "carinho": 3,
+      "fe": 1,
+      "humor": 1
+    },
+    "autores": {
+      "Erick": 11
+    },
+    "fotos": [],
+    "fim": "09:23:41",
+    "ultimo_id": 36446
+  },
+  {
+    "sessao": 285,
+    "data": "2026-12-03",
+    "inicio": "10:13:44",
+    "primeiro_id": 36447,
+    "temas": {},
+    "autores": {
+      "Erick": 4
+    },
+    "fotos": [],
+    "fim": "10:14:29",
+    "ultimo_id": 36450
+  },
+  {
+    "sessao": 286,
+    "data": "2026-12-03",
+    "inicio": "10:48:14",
+    "primeiro_id": 36451,
+    "temas": {},
+    "autores": {
+      "Erick": 2
+    },
+    "fotos": [],
+    "fim": "10:48:22",
+    "ultimo_id": 36452
+  },
+  {
+    "sessao": 287,
+    "data": "2026-12-03",
+    "inicio": "11:29:40",
+    "primeiro_id": 36453,
+    "temas": {
+      "carinho": 11,
+      "humor": 20,
+      "cotidiano": 2,
+      "familia": 1,
+      "fe": 1,
+      "foto": 2,
+      "encontro_planos": 2,
+      "amor": 4,
+      "free_fire": 3
+    },
+    "autores": {
+      "Larissa": 77,
+      "Erick": 72
+    },
+    "fotos": [
+      "00036470-PHOTO-2026-12-03-11-38-08.jpg",
+      "00036480-PHOTO-2026-12-03-11-42-25.jpg",
+      "00036513-PHOTO-2026-12-03-11-55-45.jpg",
+      "00036523-PHOTO-2026-12-03-11-58-27.jpg",
+      "00036552-PHOTO-2026-12-03-12-23-21.jpg",
+      "00036562-PHOTO-2026-12-03-12-30-21.jpg",
+      "00036589-PHOTO-2026-12-03-12-38-49.jpg",
+      "00036593-PHOTO-2026-12-03-12-39-54.jpg"
+    ],
+    "fim": "12:45:06",
+    "ultimo_id": 36601
+  },
+  {
+    "sessao": 288,
+    "data": "2026-12-03",
+    "inicio": "14:32:33",
+    "primeiro_id": 36602,
+    "temas": {
+      "carinho": 5,
+      "amor": 6,
+      "familia": 2,
+      "humor": 5
+    },
+    "autores": {
+      "Erick": 45,
+      "Larissa": 51
+    },
+    "fotos": [
+      "00036697-PHOTO-2026-12-03-15-02-12.jpg",
+      "00036700-PHOTO-2026-12-03-15-21-48.jpg"
+    ],
+    "fim": "15:27:53",
+    "ultimo_id": 36697
+  },
+  {
+    "sessao": 289,
+    "data": "2026-12-03",
+    "inicio": "16:49:12",
+    "primeiro_id": 36698,
+    "temas": {
+      "carinho": 1
+    },
+    "autores": {
+      "Larissa": 2
+    },
+    "fotos": [],
+    "fim": "16:49:15",
+    "ultimo_id": 36699
+  },
+  {
+    "sessao": 290,
+    "data": "2026-12-03",
+    "inicio": "17:36:57",
+    "primeiro_id": 36700,
+    "temas": {
+      "carinho": 28,
+      "humor": 57,
+      "aniversario": 7,
+      "familia": 1,
+      "amor": 9,
+      "coracao": 3,
+      "cotidiano": 6,
+      "foto": 6,
+      "fe": 2,
+      "free_fire": 8,
+      "encontro_planos": 5
+    },
+    "autores": {
+      "Erick": 343,
+      "Larissa": 240
+    },
+    "fotos": [
+      "00036798-PHOTO-2026-12-03-18-20-06.jpg",
+      "00036799-PHOTO-2026-12-03-18-20-06.jpg",
+      "00036809-PHOTO-2026-12-03-18-27-11.jpg",
+      "00036837-PHOTO-2026-12-03-18-54-27.jpg",
+      "00036843-PHOTO-2026-12-03-18-57-15.jpg",
+      "00036883-PHOTO-2026-12-03-19-23-00.jpg",
+      "00037066-PHOTO-2026-12-03-20-17-03.jpg",
+      "00037092-PHOTO-2026-12-03-20-29-31.jpg",
+      "00037093-PHOTO-2026-12-03-20-29-44.jpg",
+      "00037094-PHOTO-2026-12-03-20-29-54.jpg",
+      "00037116-PHOTO-2026-12-03-20-53-19.jpg",
+      "00037117-PHOTO-2026-12-03-20-54-17.jpg",
+      "00037165-PHOTO-2026-12-03-21-08-16.jpg",
+      "00037249-PHOTO-2026-12-03-21-37-04.jpg"
+    ],
+    "fim": "22:29:44",
+    "ultimo_id": 37282
+  },
+  {
+    "sessao": 291,
+    "data": "2026-12-03",
+    "inicio": "23:03:22",
+    "primeiro_id": 37283,
+    "temas": {},
+    "autores": {
+      "Erick": 1
+    },
+    "fotos": [],
+    "fim": "23:03:22",
+    "ultimo_id": 37283
+  },
+  {
+    "sessao": 292,
+    "data": "2026-12-03",
+    "inicio": "23:51:24",
+    "primeiro_id": 37284,
+    "temas": {
+      "foto": 1
+    },
+    "autores": {
+      "Erick": 1
+    },
+    "fotos": [],
+    "fim": "23:51:24",
+    "ultimo_id": 37284
+  },
+  {
+    "sessao": 293,
+    "data": "2026-12-04",
+    "inicio": "00:24:15",
+    "primeiro_id": 37285,
+    "temas": {},
+    "autores": {
+      "Erick": 1,
+      "Larissa": 1
+    },
+    "fotos": [],
+    "fim": "00:24:55",
+    "ultimo_id": 37286
+  },
+  {
+    "sessao": 294,
+    "data": "2026-12-04",
+    "inicio": "02:37:17",
+    "primeiro_id": 37287,
+    "temas": {
+      "humor": 3,
+      "foto": 2,
+      "amor": 5,
+      "carinho": 5,
+      "aniversario": 1,
+      "cotidiano": 1
+    },
+    "autores": {
+      "Erick": 24,
+      "Larissa": 20
+    },
+    "fotos": [],
+    "fim": "03:18:22",
+    "ultimo_id": 37330
+  },
+  {
+    "sessao": 295,
+    "data": "2026-12-04",
+    "inicio": "08:37:37",
+    "primeiro_id": 37331,
+    "temas": {
+      "carinho": 10,
+      "fe": 2,
+      "amor": 4,
+      "cotidiano": 1,
+      "encontro_planos": 2
+    },
+    "autores": {
+      "Larissa": 19,
+      "Erick": 11
+    },
+    "fotos": [],
+    "fim": "09:10:54",
+    "ultimo_id": 37360
+  },
+  {
+    "sessao": 296,
+    "data": "2026-12-04",
+    "inicio": "09:46:25",
+    "primeiro_id": 37361,
+    "temas": {},
+    "autores": {
+      "Erick": 1
+    },
+    "fotos": [],
+    "fim": "09:46:25",
+    "ultimo_id": 37361
+  },
+  {
+    "sessao": 297,
+    "data": "2026-12-04",
+    "inicio": "10:21:19",
+    "primeiro_id": 37362,
+    "temas": {
+      "humor": 49,
+      "carinho": 12,
+      "fe": 4,
+      "amor": 5,
+      "encontro_planos": 5,
+      "coracao": 1,
+      "familia": 4,
+      "foto": 3,
+      "aniversario": 1,
+      "cotidiano": 1
+    },
+    "autores": {
+      "Larissa": 166,
+      "Erick": 161
+    },
+    "fotos": [
+      "00037397-PHOTO-2026-12-04-10-58-00.jpg",
+      "00037537-PHOTO-2026-12-04-12-34-49.jpg",
+      "00037543-PHOTO-2026-12-04-12-44-11.jpg"
+    ],
+    "fim": "14:19:43",
+    "ultimo_id": 37688
+  },
+  {
+    "sessao": 298,
+    "data": "2026-12-04",
+    "inicio": "14:58:48",
+    "primeiro_id": 37689,
+    "temas": {
+      "aniversario": 1,
+      "humor": 12,
+      "cotidiano": 3,
+      "carinho": 6,
+      "fe": 2,
+      "encontro_planos": 2,
+      "familia": 1
+    },
+    "autores": {
+      "Erick": 62,
+      "Larissa": 58
+    },
+    "fotos": [
+      "00037775-PHOTO-2026-12-04-16-14-10.jpg"
+    ],
+    "fim": "17:12:12",
+    "ultimo_id": 37808
+  },
+  {
+    "sessao": 299,
+    "data": "2026-12-04",
+    "inicio": "17:49:17",
+    "primeiro_id": 37809,
+    "temas": {
+      "humor": 80,
+      "carinho": 29,
+      "encontro_planos": 2,
+      "foto": 10,
+      "fe": 9,
+      "familia": 9,
+      "amor": 12,
+      "aniversario": 9,
+      "free_fire": 3,
+      "cotidiano": 6
+    },
+    "autores": {
+      "Erick": 428,
+      "Larissa": 357
+    },
+    "fotos": [
+      "00037818-PHOTO-2026-12-04-17-49-59.jpg",
+      "00037900-PHOTO-2026-12-04-18-28-46.jpg",
+      "00037986-PHOTO-2026-12-04-19-04-35.jpg",
+      "00037994-PHOTO-2026-12-04-19-05-21.jpg",
+      "00038029-PHOTO-2026-12-04-19-09-53.jpg",
+      "00038031-PHOTO-2026-12-04-19-10-15.jpg",
+      "00038047-PHOTO-2026-12-04-19-23-38.jpg",
+      "00038060-PHOTO-2026-12-04-19-28-34.jpg",
+      "00038189-PHOTO-2026-12-04-21-06-50.jpg",
+      "00038354-PHOTO-2026-12-04-21-58-22.jpg",
+      "00038482-PHOTO-2026-12-04-22-39-03.jpg",
+      "00038513-PHOTO-2026-12-04-22-54-27.jpg",
+      "00038549-PHOTO-2026-12-04-23-17-36.jpg",
+      "00038599-PHOTO-2026-12-04-23-28-35.jpg"
+    ],
+    "fim": "23:28:40",
+    "ultimo_id": 38593
+  },
+  {
+    "sessao": 300,
+    "data": "2026-12-05",
+    "inicio": "07:43:28",
+    "primeiro_id": 38594,
+    "temas": {
+      "amor": 1,
+      "carinho": 1,
+      "fe": 1,
+      "foto": 2
+    },
+    "autores": {
+      "Erick": 5
+    },
+    "fotos": [],
+    "fim": "07:47:13",
+    "ultimo_id": 38598
+  },
+  {
+    "sessao": 301,
+    "data": "2026-12-05",
+    "inicio": "09:41:59",
+    "primeiro_id": 38599,
+    "temas": {
+      "amor": 5,
+      "cotidiano": 7,
+      "humor": 11,
+      "carinho": 14,
+      "fe": 6,
+      "foto": 2,
+      "familia": 1,
+      "free_fire": 2
+    },
+    "autores": {
+      "Larissa": 71,
+      "Erick": 80
+    },
+    "fotos": [
+      "00038691-PHOTO-2026-12-05-10-24-21.jpg"
+    ],
+    "fim": "10:46:21",
+    "ultimo_id": 38749
+  },
+  {
+    "sessao": 302,
+    "data": "2026-12-05",
+    "inicio": "11:23:32",
+    "primeiro_id": 38750,
+    "temas": {
+      "carinho": 3,
+      "humor": 16,
+      "familia": 1,
+      "cotidiano": 5,
+      "free_fire": 1
+    },
+    "autores": {
+      "Larissa": 58,
+      "Erick": 52
+    },
+    "fotos": [
+      "00038770-PHOTO-2026-12-05-11-42-14.jpg"
+    ],
+    "fim": "12:27:16",
+    "ultimo_id": 38859
+  },
+  {
+    "sessao": 303,
+    "data": "2026-12-05",
+    "inicio": "12:59:45",
+    "primeiro_id": 38860,
+    "temas": {
+      "humor": 4,
+      "carinho": 5,
+      "free_fire": 2,
+      "encontro_planos": 1,
+      "familia": 1,
+      "foto": 1,
+      "amor": 2
+    },
+    "autores": {
+      "Erick": 65,
+      "Larissa": 38
+    },
+    "fotos": [
+      "00038919-PHOTO-2026-12-05-13-23-55.jpg"
+    ],
+    "fim": "14:17:29",
+    "ultimo_id": 38962
+  },
+  {
+    "sessao": 304,
+    "data": "2026-12-05",
+    "inicio": "15:13:58",
+    "primeiro_id": 38963,
+    "temas": {
+      "carinho": 11,
+      "free_fire": 1,
+      "cotidiano": 3,
+      "humor": 12,
+      "encontro_planos": 1,
+      "familia": 3,
+      "foto": 1,
+      "amor": 4
+    },
+    "autores": {
+      "Erick": 77,
+      "Larissa": 68
+    },
+    "fotos": [
+      "00038981-PHOTO-2026-12-05-15-15-20.jpg"
+    ],
+    "fim": "16:06:38",
+    "ultimo_id": 39107
+  },
+  {
+    "sessao": 305,
+    "data": "2026-12-05",
+    "inicio": "17:34:15",
+    "primeiro_id": 39108,
+    "temas": {
+      "carinho": 2,
+      "coracao": 1,
+      "amor": 3,
+      "humor": 3
+    },
+    "autores": {
+      "Larissa": 13,
+      "Erick": 20
+    },
+    "fotos": [
+      "00039132-PHOTO-2026-12-05-18-07-53.jpg",
+      "00039138-PHOTO-2026-12-05-18-20-41.jpg"
+    ],
+    "fim": "18:42:06",
+    "ultimo_id": 39140
+  },
+  {
+    "sessao": 306,
+    "data": "2026-12-05",
+    "inicio": "19:26:16",
+    "primeiro_id": 39141,
+    "temas": {
+      "carinho": 20,
+      "humor": 52,
+      "foto": 5,
+      "fe": 1,
+      "encontro_planos": 1,
+      "aniversario": 4,
+      "familia": 3,
+      "cotidiano": 1,
+      "amor": 2
+    },
+    "autores": {
+      "Larissa": 210,
+      "Erick": 259
+    },
+    "fotos": [
+      "00039163-PHOTO-2026-12-05-19-31-55.jpg",
+      "00039167-PHOTO-2026-12-05-19-36-27.jpg",
+      "00039224-PHOTO-2026-12-05-20-00-07.jpg",
+      "00039268-PHOTO-2026-12-05-20-08-28.jpg",
+      "00039346-PHOTO-2026-12-05-20-19-25.jpg",
+      "00039408-PHOTO-2026-12-05-20-53-05.jpg",
+      "00039414-PHOTO-2026-12-05-20-59-22.jpg",
+      "00039609-PHOTO-2026-12-05-22-11-52.jpg"
+    ],
+    "fim": "22:14:20",
+    "ultimo_id": 39609
+  },
+  {
+    "sessao": 307,
+    "data": "2026-12-06",
+    "inicio": "00:03:26",
+    "primeiro_id": 39610,
+    "temas": {
+      "foto": 1
+    },
+    "autores": {
+      "Larissa": 4,
+      "Erick": 1
+    },
+    "fotos": [],
+    "fim": "00:05:30",
+    "ultimo_id": 39614
+  },
+  {
+    "sessao": 308,
+    "data": "2026-12-06",
+    "inicio": "01:00:04",
+    "primeiro_id": 39615,
+    "temas": {
+      "carinho": 5,
+      "amor": 4,
+      "cotidiano": 2,
+      "humor": 1
+    },
+    "autores": {
+      "Erick": 15,
+      "Larissa": 18
+    },
+    "fotos": [],
+    "fim": "01:14:48",
+    "ultimo_id": 39647
+  },
+  {
+    "sessao": 309,
+    "data": "2026-12-06",
+    "inicio": "10:13:20",
+    "primeiro_id": 39648,
+    "temas": {},
+    "autores": {
+      "Erick": 1
+    },
+    "fotos": [],
+    "fim": "10:13:20",
+    "ultimo_id": 39648
+  },
+  {
+    "sessao": 310,
+    "data": "2026-12-06",
+    "inicio": "10:53:16",
+    "primeiro_id": 39649,
+    "temas": {
+      "carinho": 2,
+      "humor": 1
+    },
+    "autores": {
+      "Erick": 7
+    },
+    "fotos": [],
+    "fim": "11:03:30",
+    "ultimo_id": 39655
+  },
+  {
+    "sessao": 311,
+    "data": "2026-12-06",
+    "inicio": "11:51:29",
+    "primeiro_id": 39656,
+    "temas": {
+      "carinho": 16,
+      "cotidiano": 5,
+      "humor": 9,
+      "fe": 5,
+      "amor": 4
+    },
+    "autores": {
+      "Erick": 45,
+      "Larissa": 47
+    },
+    "fotos": [
+      "00039691-PHOTO-2026-12-06-12-12-14.jpg"
+    ],
+    "fim": "12:25:53",
+    "ultimo_id": 39747
+  },
+  {
+    "sessao": 312,
+    "data": "2026-12-06",
+    "inicio": "13:13:06",
+    "primeiro_id": 39748,
+    "temas": {
+      "humor": 6,
+      "cotidiano": 2,
+      "carinho": 1
+    },
+    "autores": {
+      "Erick": 23,
+      "Larissa": 24
+    },
+    "fotos": [
+      "00039762-PHOTO-2026-12-06-13-29-50.jpg"
+    ],
+    "fim": "13:40:47",
+    "ultimo_id": 39794
+  },
+  {
+    "sessao": 313,
+    "data": "2026-12-06",
+    "inicio": "14:13:28",
+    "primeiro_id": 39795,
+    "temas": {
+      "cotidiano": 4,
+      "carinho": 17,
+      "humor": 23,
+      "foto": 3,
+      "amor": 9,
+      "fe": 2,
+      "familia": 2,
+      "coracao": 1
+    },
+    "autores": {
+      "Erick": 202,
+      "Larissa": 141
+    },
+    "fotos": [
+      "00039834-PHOTO-2026-12-06-14-47-25.jpg",
+      "00039870-PHOTO-2026-12-06-15-05-33.jpg",
+      "00039876-PHOTO-2026-12-06-15-13-30.jpg",
+      "00039909-PHOTO-2026-12-06-15-20-05.jpg",
+      "00039941-PHOTO-2026-12-06-15-59-10.jpg",
+      "00040086-PHOTO-2026-12-06-16-51-43.jpg",
+      "00040098-PHOTO-2026-12-06-16-53-41.jpg",
+      "00040108-PHOTO-2026-12-06-16-56-52.jpg",
+      "00040138-PHOTO-2026-12-06-17-01-48.jpg"
+    ],
+    "fim": "17:08:43",
+    "ultimo_id": 40137
+  },
+  {
+    "sessao": 314,
+    "data": "2026-12-06",
+    "inicio": "17:50:31",
+    "primeiro_id": 40138,
+    "temas": {
+      "amor": 3,
+      "foto": 3,
+      "carinho": 7,
+      "humor": 2,
+      "fe": 2
+    },
+    "autores": {
+      "Erick": 22,
+      "Larissa": 22
+    },
+    "fotos": [
+      "00040157-PHOTO-2026-12-06-18-01-07.jpg"
+    ],
+    "fim": "18:34:35",
+    "ultimo_id": 40181
+  },
+  {
+    "sessao": 315,
+    "data": "2026-12-06",
+    "inicio": "20:49:16",
+    "primeiro_id": 40182,
+    "temas": {
+      "humor": 1,
+      "carinho": 1
+    },
+    "autores": {
+      "Larissa": 11
+    },
+    "fotos": [
+      "00040191-PHOTO-2026-12-06-20-49-20.jpg",
+      "00040195-PHOTO-2026-12-06-20-53-43.jpg",
+      "00040196-PHOTO-2026-12-06-20-53-43.jpg",
+      "00040197-PHOTO-2026-12-06-20-53-43.jpg",
+      "00040198-PHOTO-2026-12-06-20-54-03.jpg",
+      "00040199-PHOTO-2026-12-06-20-54-34.jpg"
+    ],
+    "fim": "20:54:37",
+    "ultimo_id": 40192
+  },
+  {
+    "sessao": 316,
+    "data": "2026-12-06",
+    "inicio": "21:56:05",
+    "primeiro_id": 40193,
+    "temas": {},
+    "autores": {
+      "Larissa": 1
+    },
+    "fotos": [],
+    "fim": "21:56:05",
+    "ultimo_id": 40193
+  },
+  {
+    "sessao": 317,
+    "data": "2026-12-06",
+    "inicio": "22:42:35",
+    "primeiro_id": 40194,
+    "temas": {
+      "humor": 24,
+      "carinho": 25,
+      "fe": 15,
+      "foto": 4,
+      "familia": 3,
+      "aniversario": 2,
+      "amor": 4,
+      "encontro_planos": 2,
+      "cotidiano": 2
+    },
+    "autores": {
+      "Erick": 185,
+      "Larissa": 135
+    },
+    "fotos": [
+      "00040246-PHOTO-2026-12-06-22-50-51.jpg",
+      "00040261-PHOTO-2026-12-06-22-52-23.jpg",
+      "00040369-PHOTO-2026-12-06-23-19-46.jpg",
+      "00040508-PHOTO-2026-12-06-23-56-51.jpg"
+    ],
+    "fim": "23:59:56",
+    "ultimo_id": 40513
+  },
+  {
+    "sessao": 318,
+    "data": "2026-12-07",
+    "inicio": "00:00:14",
+    "primeiro_id": 40514,
+    "temas": {
+      "carinho": 13,
+      "fe": 3,
+      "encontro_planos": 3,
+      "humor": 6,
+      "aniversario": 1,
+      "amor": 7,
+      "cotidiano": 4
+    },
+    "autores": {
+      "Larissa": 58,
+      "Erick": 60
+    },
+    "fotos": [],
+    "fim": "00:42:52",
+    "ultimo_id": 40631
+  },
+  {
+    "sessao": 319,
+    "data": "2026-12-07",
+    "inicio": "06:37:22",
+    "primeiro_id": 40632,
+    "temas": {
+      "carinho": 2,
+      "cotidiano": 2,
+      "amor": 1,
+      "fe": 2,
+      "foto": 1
+    },
+    "autores": {
+      "Erick": 28
+    },
+    "fotos": [],
+    "fim": "07:08:32",
+    "ultimo_id": 40659
+  },
+  {
+    "sessao": 320,
+    "data": "2026-12-07",
+    "inicio": "08:02:26",
+    "primeiro_id": 40660,
+    "temas": {},
+    "autores": {
+      "Erick": 2
+    },
+    "fotos": [
+      "00040668-PHOTO-2026-12-07-08-02-26.jpg"
+    ],
+    "fim": "08:02:32",
+    "ultimo_id": 40661
+  },
+  {
+    "sessao": 321,
+    "data": "2026-12-07",
+    "inicio": "09:15:42",
+    "primeiro_id": 40662,
+    "temas": {
+      "familia": 1,
+      "amor": 1
+    },
+    "autores": {
+      "Erick": 6
+    },
+    "fotos": [],
+    "fim": "09:37:00",
+    "ultimo_id": 40667
+  },
+  {
+    "sessao": 322,
+    "data": "2026-12-07",
+    "inicio": "10:07:10",
+    "primeiro_id": 40668,
+    "temas": {
+      "carinho": 12,
+      "cotidiano": 3,
+      "humor": 14,
+      "amor": 4,
+      "fe": 1
+    },
+    "autores": {
+      "Larissa": 68,
+      "Erick": 76
+    },
+    "fotos": [
+      "00040713-PHOTO-2026-12-07-10-30-21.jpg",
+      "00040796-PHOTO-2026-12-07-10-39-12.jpg"
+    ],
+    "fim": "10:41:47",
+    "ultimo_id": 40811
+  },
+  {
+    "sessao": 323,
+    "data": "2026-12-07",
+    "inicio": "11:23:28",
+    "primeiro_id": 40812,
+    "temas": {
+      "foto": 1,
+      "carinho": 11,
+      "free_fire": 4,
+      "humor": 14,
+      "encontro_planos": 1,
+      "fe": 1,
+      "aniversario": 1,
+      "amor": 3,
+      "cotidiano": 1
+    },
+    "autores": {
+      "Larissa": 121,
+      "Erick": 149
+    },
+    "fotos": [
+      "00040828-PHOTO-2026-12-07-11-38-38.jpg",
+      "00040854-PHOTO-2026-12-07-11-54-12.jpg",
+      "00040856-PHOTO-2026-12-07-11-56-02.jpg"
+    ],
+    "fim": "12:56:20",
+    "ultimo_id": 41081
+  },
+  {
+    "sessao": 324,
+    "data": "2026-12-07",
+    "inicio": "13:26:43",
+    "primeiro_id": 41082,
+    "temas": {
+      "cotidiano": 2,
+      "humor": 10,
+      "carinho": 11,
+      "foto": 2,
+      "free_fire": 1,
+      "familia": 1,
+      "aniversario": 2,
+      "encontro_planos": 1,
+      "amor": 4
+    },
+    "autores": {
+      "Erick": 67,
+      "Larissa": 50
+    },
+    "fotos": [
+      "00041111-PHOTO-2026-12-07-13-36-09.jpg"
+    ],
+    "fim": "13:49:42",
+    "ultimo_id": 41198
+  },
+  {
+    "sessao": 325,
+    "data": "2026-12-07",
+    "inicio": "16:20:57",
+    "primeiro_id": 41199,
+    "temas": {
+      "carinho": 5,
+      "free_fire": 1,
+      "humor": 5,
+      "amor": 2
+    },
+    "autores": {
+      "Larissa": 25,
+      "Erick": 34
+    },
+    "fotos": [],
+    "fim": "16:31:38",
+    "ultimo_id": 41257
+  },
+  {
+    "sessao": 326,
+    "data": "2026-12-07",
+    "inicio": "17:14:40",
+    "primeiro_id": 41258,
+    "temas": {
+      "fe": 5,
+      "humor": 11,
+      "carinho": 17,
+      "amor": 10,
+      "foto": 1,
+      "aniversario": 1
+    },
+    "autores": {
+      "Larissa": 63,
+      "Erick": 88
+    },
+    "fotos": [
+      "00041267-PHOTO-2026-12-07-17-20-25.jpg",
+      "00041274-PHOTO-2026-12-07-17-42-10.jpg",
+      "00041346-PHOTO-2026-12-07-18-05-34.jpg",
+      "00041353-PHOTO-2026-12-07-18-07-03.jpg"
+    ],
+    "fim": "19:09:01",
+    "ultimo_id": 41408
+  },
+  {
+    "sessao": 327,
+    "data": "2026-12-07",
+    "inicio": "19:46:59",
+    "primeiro_id": 41409,
+    "temas": {
+      "carinho": 1,
+      "cotidiano": 1
+    },
+    "autores": {
+      "Erick": 7
+    },
+    "fotos": [],
+    "fim": "19:49:35",
+    "ultimo_id": 41415
+  },
+  {
+    "sessao": 328,
+    "data": "2026-12-07",
+    "inicio": "20:36:58",
+    "primeiro_id": 41416,
+    "temas": {
+      "carinho": 23,
+      "humor": 23,
+      "aniversario": 3,
+      "familia": 1,
+      "amor": 7,
+      "cotidiano": 10,
+      "fe": 2,
+      "encontro_planos": 2,
+      "foto": 3
+    },
+    "autores": {
+      "Larissa": 156,
+      "Erick": 167
+    },
+    "fotos": [],
+    "fim": "22:28:14",
+    "ultimo_id": 41738
+  },
+  {
+    "sessao": 329,
+    "data": "2026-12-08",
+    "inicio": "00:07:27",
+    "primeiro_id": 41739,
+    "temas": {
+      "carinho": 14,
+      "humor": 17,
+      "amor": 5,
+      "fe": 4,
+      "encontro_planos": 3,
+      "cotidiano": 3,
+      "aniversario": 1,
+      "free_fire": 1
+    },
+    "autores": {
+      "Erick": 64,
+      "Larissa": 57
+    },
+    "fotos": [],
+    "fim": "00:30:37",
+    "ultimo_id": 41859
+  },
+  {
+    "sessao": 330,
+    "data": "2026-12-08",
+    "inicio": "08:32:01",
+    "primeiro_id": 41860,
+    "temas": {
+      "carinho": 2,
+      "coracao": 1,
+      "fe": 1,
+      "amor": 1
+    },
+    "autores": {
+      "Erick": 7
+    },
+    "fotos": [],
+    "fim": "09:01:28",
+    "ultimo_id": 41866
+  },
+  {
+    "sessao": 331,
+    "data": "2026-12-08",
+    "inicio": "09:35:29",
+    "primeiro_id": 41867,
+    "temas": {
+      "carinho": 13,
+      "humor": 7,
+      "fe": 5,
+      "amor": 4,
+      "encontro_planos": 1,
+      "cotidiano": 1
+    },
+    "autores": {
+      "Larissa": 38,
+      "Erick": 49
+    },
+    "fotos": [],
+    "fim": "10:45:48",
+    "ultimo_id": 41953
+  },
+  {
+    "sessao": 332,
+    "data": "2026-12-08",
+    "inicio": "11:41:20",
+    "primeiro_id": 41954,
+    "temas": {
+      "humor": 1
+    },
+    "autores": {
+      "Erick": 11,
+      "Larissa": 5
+    },
+    "fotos": [
+      "00041965-PHOTO-2026-12-08-11-41-40.jpg"
+    ],
+    "fim": "11:50:38",
+    "ultimo_id": 41969
+  },
+  {
+    "sessao": 333,
+    "data": "2026-12-08",
+    "inicio": "12:21:19",
+    "primeiro_id": 41970,
+    "temas": {
+      "humor": 22,
+      "cotidiano": 2,
+      "foto": 3,
+      "encontro_planos": 1,
+      "fe": 1,
+      "carinho": 4,
+      "amor": 2
+    },
+    "autores": {
+      "Larissa": 70,
+      "Erick": 97
+    },
+    "fotos": [
+      "00042064-PHOTO-2026-12-08-13-25-24.jpg"
+    ],
+    "fim": "13:35:19",
+    "ultimo_id": 42136
+  },
+  {
+    "sessao": 334,
+    "data": "2026-12-08",
+    "inicio": "14:49:09",
+    "primeiro_id": 42137,
+    "temas": {
+      "aniversario": 3,
+      "carinho": 1,
+      "humor": 6,
+      "fe": 1,
+      "foto": 1
+    },
+    "autores": {
+      "Larissa": 31,
+      "Erick": 43
+    },
+    "fotos": [
+      "00042183-PHOTO-2026-12-08-15-26-51.jpg"
+    ],
+    "fim": "15:32:16",
+    "ultimo_id": 42210
+  },
+  {
+    "sessao": 335,
+    "data": "2026-12-08",
+    "inicio": "17:12:14",
+    "primeiro_id": 42211,
+    "temas": {
+      "carinho": 19,
+      "humor": 29,
+      "amor": 7,
+      "aniversario": 3,
+      "encontro_planos": 4,
+      "familia": 1,
+      "foto": 5,
+      "fe": 3,
+      "cotidiano": 2
+    },
+    "autores": {
+      "Erick": 251,
+      "Larissa": 156
+    },
+    "fotos": [
+      "00042224-PHOTO-2026-12-08-17-13-12.jpg",
+      "00042271-PHOTO-2026-12-08-17-52-29.jpg",
+      "00042309-PHOTO-2026-12-08-17-57-48.jpg",
+      "00042584-PHOTO-2026-12-08-19-36-50.jpg",
+      "00042594-PHOTO-2026-12-08-19-42-56.jpg",
+      "00042608-PHOTO-2026-12-08-19-57-17.jpg"
+    ],
+    "fim": "20:01:38",
+    "ultimo_id": 42617
+  },
+  {
+    "sessao": 336,
+    "data": "2026-12-08",
+    "inicio": "20:54:23",
+    "primeiro_id": 42618,
+    "temas": {
+      "humor": 3,
+      "amor": 1,
+      "foto": 1
+    },
+    "autores": {
+      "Larissa": 5,
+      "Erick": 8
+    },
+    "fotos": [
+      "00042633-PHOTO-2026-12-08-21-12-10.jpg"
+    ],
+    "fim": "21:21:58",
+    "ultimo_id": 42630
+  },
+  {
+    "sessao": 337,
+    "data": "2026-12-08",
+    "inicio": "22:41:04",
+    "primeiro_id": 42631,
+    "temas": {
+      "carinho": 24,
+      "humor": 20,
+      "coracao": 2,
+      "foto": 2,
+      "fe": 5,
+      "encontro_planos": 1,
+      "aniversario": 3,
+      "amor": 6,
+      "free_fire": 1
+    },
+    "autores": {
+      "Erick": 150,
+      "Larissa": 128
+    },
+    "fotos": [
+      "00042650-PHOTO-2026-12-08-22-44-30.jpg",
+      "00042721-PHOTO-2026-12-08-23-04-56.jpg",
+      "00042895-PHOTO-2026-12-08-23-48-36.jpg",
+      "00042896-PHOTO-2026-12-08-23-48-54.jpg"
+    ],
+    "fim": "23:53:15",
+    "ultimo_id": 42908
+  },
+  {
+    "sessao": 338,
+    "data": "2026-12-09",
+    "inicio": "00:10:20",
+    "primeiro_id": 42909,
+    "temas": {
+      "fe": 1,
+      "humor": 2,
+      "foto": 1
+    },
+    "autores": {
+      "Larissa": 11
+    },
+    "fotos": [
+      "00042917-PHOTO-2026-12-09-00-10-20.jpg",
+      "00042919-PHOTO-2026-12-09-00-13-29.jpg",
+      "00042922-PHOTO-2026-12-09-00-18-19.jpg"
+    ],
+    "fim": "00:37:00",
+    "ultimo_id": 42919
+  },
+  {
+    "sessao": 339,
+    "data": "2026-12-09",
+    "inicio": "03:25:19",
+    "primeiro_id": 42920,
+    "temas": {
+      "carinho": 2,
+      "encontro_planos": 1,
+      "foto": 1,
+      "cotidiano": 2,
+      "free_fire": 1,
+      "amor": 1
+    },
+    "autores": {
+      "Erick": 25
+    },
+    "fotos": [],
+    "fim": "03:37:03",
+    "ultimo_id": 42944
+  },
+  {
+    "sessao": 340,
+    "data": "2026-12-09",
+    "inicio": "08:22:31",
+    "primeiro_id": 42945,
+    "temas": {
+      "amor": 1,
+      "carinho": 1,
+      "fe": 1,
+      "cotidiano": 1
+    },
+    "autores": {
+      "Erick": 1
+    },
+    "fotos": [],
+    "fim": "08:22:31",
+    "ultimo_id": 42945
+  },
+  {
+    "sessao": 341,
+    "data": "2026-12-09",
+    "inicio": "09:17:34",
+    "primeiro_id": 42946,
+    "temas": {
+      "cotidiano": 8,
+      "free_fire": 2,
+      "carinho": 30,
+      "fe": 5,
+      "humor": 44,
+      "amor": 10,
+      "aniversario": 5,
+      "coracao": 1,
+      "foto": 1,
+      "encontro_planos": 1
+    },
+    "autores": {
+      "Erick": 255,
+      "Larissa": 241
+    },
+    "fotos": [
+      "00043007-PHOTO-2026-12-09-09-50-38.jpg",
+      "00043056-PHOTO-2026-12-09-10-21-52.jpg",
+      "00043112-PHOTO-2026-12-09-10-46-44.jpg",
+      "00043167-PHOTO-2026-12-09-11-59-23.jpg",
+      "00043255-PHOTO-2026-12-09-12-27-02.jpg",
+      "00043290-PHOTO-2026-12-09-12-42-45.jpg",
+      "00043313-PHOTO-2026-12-09-13-06-48.jpg"
+    ],
+    "fim": "14:19:00",
+    "ultimo_id": 43441
+  },
+  {
+    "sessao": 342,
+    "data": "2026-12-09",
+    "inicio": "15:26:19",
+    "primeiro_id": 43442,
+    "temas": {
+      "carinho": 24,
+      "encontro_planos": 5,
+      "free_fire": 1,
+      "humor": 32,
+      "aniversario": 2,
+      "foto": 3,
+      "fe": 6,
+      "amor": 6,
+      "familia": 3,
+      "cotidiano": 3
+    },
+    "autores": {
+      "Larissa": 161,
+      "Erick": 249
+    },
+    "fotos": [
+      "00043456-PHOTO-2026-12-09-15-39-19.jpg",
+      "00043474-PHOTO-2026-12-09-16-15-11.jpg",
+      "00043688-PHOTO-2026-12-09-17-45-44.jpg"
+    ],
+    "fim": "18:30:29",
+    "ultimo_id": 43851
+  },
+  {
+    "sessao": 343,
+    "data": "2026-12-09",
+    "inicio": "19:22:54",
+    "primeiro_id": 43852,
+    "temas": {
+      "carinho": 1,
+      "familia": 1,
+      "humor": 1
+    },
+    "autores": {
+      "Larissa": 16
+    },
+    "fotos": [],
+    "fim": "19:28:49",
+    "ultimo_id": 43867
+  },
+  {
+    "sessao": 344,
+    "data": "2026-12-09",
+    "inicio": "20:02:35",
+    "primeiro_id": 43868,
+    "temas": {
+      "humor": 3,
+      "free_fire": 2,
+      "carinho": 2,
+      "cotidiano": 1
+    },
+    "autores": {
+      "Erick": 15,
+      "Larissa": 10
+    },
+    "fotos": [],
+    "fim": "20:33:12",
+    "ultimo_id": 43892
+  },
+  {
+    "sessao": 345,
+    "data": "2026-12-09",
+    "inicio": "21:11:17",
+    "primeiro_id": 43893,
+    "temas": {
+      "free_fire": 2,
+      "carinho": 24,
+      "humor": 17,
+      "amor": 9,
+      "cotidiano": 5,
+      "fe": 3,
+      "familia": 4,
+      "aniversario": 1,
+      "encontro_planos": 1,
+      "foto": 2
+    },
+    "autores": {
+      "Erick": 167,
+      "Larissa": 119
+    },
+    "fotos": [
+      "00044119-PHOTO-2026-12-09-22-01-57.jpg"
+    ],
+    "fim": "23:22:57",
+    "ultimo_id": 44178
+  },
+  {
+    "sessao": 346,
+    "data": "2026-12-10",
+    "inicio": "00:01:27",
+    "primeiro_id": 44179,
+    "temas": {
+      "free_fire": 1,
+      "amor": 7,
+      "carinho": 30,
+      "fe": 17,
+      "aniversario": 16,
+      "encontro_planos": 2,
+      "familia": 2,
+      "humor": 20,
+      "cotidiano": 15,
+      "coracao": 3,
+      "foto": 1
+    },
+    "autores": {
+      "Erick": 349,
+      "Larissa": 192
+    },
+    "fotos": [
+      "00044662-PHOTO-2026-12-10-02-15-53.jpg"
+    ],
+    "fim": "02:39:20",
+    "ultimo_id": 44719
+  },
+  {
+    "sessao": 347,
+    "data": "2026-12-10",
+    "inicio": "06:11:07",
+    "primeiro_id": 44720,
+    "temas": {
+      "amor": 1,
+      "carinho": 1,
+      "cotidiano": 1
+    },
+    "autores": {
+      "Erick": 1
+    },
+    "fotos": [],
+    "fim": "06:11:07",
+    "ultimo_id": 44720
+  },
+  {
+    "sessao": 348,
+    "data": "2026-12-10",
+    "inicio": "07:15:40",
+    "primeiro_id": 44721,
+    "temas": {
+      "cotidiano": 1,
+      "fe": 1,
+      "aniversario": 1
+    },
+    "autores": {
+      "Erick": 8
+    },
+    "fotos": [],
+    "fim": "07:19:59",
+    "ultimo_id": 44728
+  },
+  {
+    "sessao": 349,
+    "data": "2026-12-10",
+    "inicio": "09:42:20",
+    "primeiro_id": 44729,
+    "temas": {
+      "carinho": 4,
+      "amor": 2,
+      "cotidiano": 4,
+      "fe": 2
+    },
+    "autores": {
+      "Erick": 9,
+      "Larissa": 9
+    },
+    "fotos": [],
+    "fim": "10:16:06",
+    "ultimo_id": 44746
+  },
+  {
+    "sessao": 350,
+    "data": "2026-12-10",
+    "inicio": "10:58:14",
+    "primeiro_id": 44747,
+    "temas": {
+      "amor": 10,
+      "carinho": 54,
+      "fe": 14,
+      "humor": 43,
+      "aniversario": 30,
+      "foto": 15,
+      "familia": 8,
+      "cotidiano": 3,
+      "encontro_planos": 5,
+      "free_fire": 1,
+      "coracao": 1
+    },
+    "autores": {
+      "Erick": 558,
+      "Larissa": 369
+    },
+    "fotos": [
+      "00045019-PHOTO-2026-12-10-13-33-55.jpg",
+      "00045038-PHOTO-2026-12-10-13-35-54.jpg",
+      "00045090-PHOTO-2026-12-10-13-42-20.jpg",
+      "00045208-PHOTO-2026-12-10-14-12-22.jpg"
+    ],
+    "fim": "16:41:54",
+    "ultimo_id": 45673
+  },
+  {
+    "sessao": 351,
+    "data": "2026-12-10",
+    "inicio": "17:12:26",
+    "primeiro_id": 45674,
+    "temas": {
+      "carinho": 35,
+      "humor": 26,
+      "cotidiano": 1,
+      "amor": 6,
+      "aniversario": 8,
+      "foto": 8,
+      "fe": 2,
+      "encontro_planos": 2,
+      "coracao": 2
+    },
+    "autores": {
+      "Erick": 204,
+      "Larissa": 158
+    },
+    "fotos": [
+      "00045724-PHOTO-2026-12-10-17-55-13.jpg",
+      "00045734-PHOTO-2026-12-10-18-01-54.jpg",
+      "00045952-PHOTO-2026-12-10-20-25-18.jpg"
+    ],
+    "fim": "20:48:54",
+    "ultimo_id": 46035
+  }
+]
